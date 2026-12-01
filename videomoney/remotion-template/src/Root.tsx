@@ -11,6 +11,7 @@ import { StyleBoard } from "./StyleBoard";
 import { VIDEO } from "./theme";
 import { WarEnd1, WAREND1_FPS, WAREND1_FRAMES } from "./warend1/WarEnd1";
 import { WarEnd2, WAREND2_FPS, WAREND2_FRAMES } from "./warend2/WarEnd2";
+import { WarEnd3, WAREND3_FPS, WAREND3_FRAMES } from "./warend3/WarEnd3";
 
 const { fps, width, height } = VIDEO;
 
@@ -74,6 +75,21 @@ export const RemotionRoot: React.FC = () => {
           component={WarEnd2}
           durationInFrames={WAREND2_FRAMES}
           fps={WAREND2_FPS}
+          width={width}
+          height={height}
+          defaultProps={{
+            captions: true,
+            grain: true,
+            guides: false,
+            audio: true,
+            picture: true,
+          }}
+        />
+        <Composition
+          id="WarEnd3"
+          component={WarEnd3}
+          durationInFrames={WAREND3_FRAMES}
+          fps={WAREND3_FPS}
           width={width}
           height={height}
           defaultProps={{

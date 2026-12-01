@@ -21,6 +21,8 @@ export type MirrorRoomProps = {
   readonly breath?: number;
   /** Slides the light patches along the glass, in px. */
   readonly beamShift?: number;
+  /** Drawn in the mirror behind the timer and the reflection: whoever stands behind the hero. */
+  readonly reflections?: React.ReactNode;
 };
 
 export const MIRROR_ROOM = { width: 720, height: 1280 } as const;
@@ -32,6 +34,7 @@ export const MirrorRoom: React.FC<MirrorRoomProps> = ({
   blink = 0,
   breath = 0,
   beamShift = 0,
+  reflections,
 }) => (
   <>
     <Bathroom />
@@ -51,6 +54,7 @@ export const MirrorRoom: React.FC<MirrorRoomProps> = ({
       ]}
       beamShift={beamShift}
     >
+      {reflections}
       <TimerDisplay x={336.5} y={412.5} value={timer} colon={colon} />
       <Character
         x={304.5}

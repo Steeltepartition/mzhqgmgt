@@ -44,6 +44,8 @@
     "warend1:edl": "tsx scripts/dump-edl-warend1.tsx",
     "warend2:render": "node scripts/render-part1.mjs out/warend2_picture.mp4 12 - WarEnd2",
     "warend2:edl": "tsx scripts/dump-edl-warend2.tsx",
+    "warend3:render": "node scripts/render-part1.mjs out/warend3_picture.mp4 12 - WarEnd3",
+    "warend3:edl": "tsx scripts/dump-edl-warend3.tsx",
     "export:pngs": "node scripts/export-pngs.mjs"
   },
   "allowScripts": {

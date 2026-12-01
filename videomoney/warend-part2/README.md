@@ -2,7 +2,7 @@
 
 Vertical film for TikTok, YouTube Shorts and Reels: 1080 × 1920, 30 fps, 39.6 s, Russian karaoke captions, picture keyed word by word to the voiceover. Same machinery, captions and look as part 1 (`../warend-part1`); it picks up where part 1 ends and closes on the plate «ЧАСТЬ 3».
 
-The film is a hypothetical: nothing in it states that the event happened. The full script of all three parts is `../warend-part1/script.all-parts.ru.txt`; part 3 is not built yet.
+The film is a hypothetical: nothing in it states that the event happened. The full script of all three parts is `../warend-part1/script.all-parts.ru.txt`; part 3 is in `../warend-part3`.
 
 ## Files
 
@@ -95,4 +95,4 @@ H.264 High 4.2, yuv420p, BT.709, 6.6 Mbit/s two-pass with x264 grain tuning, fas
 
 - `src/warend/Film.tsx` is new: the composition body that part 1 had inline. `WarEnd1` now uses it too; its shots, timing and edit decision list are unchanged.
 - `scripts/warend-edl.ts` is new and shared by `dump-edl-warend1.tsx` and `dump-edl-warend2.tsx`.
-- Part 3 needs a `warend-part3/` folder like this one, `src/warend3` with its scenes and a third `<Composition>` in `src/Root.tsx`.
+- Part 3 was added the same way: `../warend-part3`, `src/warend3` and a third `<Composition>` in `src/Root.tsx`.

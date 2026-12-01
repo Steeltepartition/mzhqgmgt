@@ -37,13 +37,19 @@ export const CAPTION = {
   linger: 0.6,
 } as const;
 
+/**
+ * Same tolerance as frameAt() in Shot.tsx: a word that starts exactly on a
+ * frame must not slip to the next one through float rounding.
+ */
+const EPS = 1e-6;
+
 const visibleChunk = (
   t: number,
   chunks: readonly CaptionChunk[],
 ): CaptionChunk | null => {
   let current: CaptionChunk | null = null;
   for (const chunk of chunks) {
-    if (t >= chunk.start - CAPTION.lead) {
+    if (t >= chunk.start - CAPTION.lead - EPS) {
       current = chunk;
     } else {
       break;
@@ -109,7 +115,7 @@ export const KaraokeCaption: React.FC<KaraokeCaptionProps> = ({
               const from = word.start - CAPTION.lead;
               const until =
                 next === undefined ? Infinity : words[next].start - CAPTION.lead;
-              const active = t >= from && t < until;
+              const active = t >= from - EPS && t < until - EPS;
               const pop = active
                 ? interpolate(t - from, [0, 0.08], [0, 1], {
                     ...clamp,

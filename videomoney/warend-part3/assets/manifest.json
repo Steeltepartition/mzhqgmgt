@@ -1,0 +1,166 @@
+{
+ "style": "Flat Noir Grain",
+ "count": 20,
+ "sprites": [
+  {
+   "name": "we3-arm-pen",
+   "png": "png/we3-arm-pen.png",
+   "svg": "svg/we3-arm-pen.svg",
+   "width": 760,
+   "height": 170,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-barrack",
+   "png": "png/we3-barrack.png",
+   "svg": "svg/we3-barrack.svg",
+   "width": 660,
+   "height": 260,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-bed-top",
+   "png": "png/we3-bed-top.png",
+   "svg": "svg/we3-bed-top.svg",
+   "width": 1080,
+   "height": 1700,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-bird-flying",
+   "png": "png/we3-bird-flying.png",
+   "svg": "svg/we3-bird-flying.svg",
+   "width": 110,
+   "height": 100,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-bird",
+   "png": "png/we3-bird.png",
+   "svg": "svg/we3-bird.svg",
+   "width": 110,
+   "height": 70,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-calendar-one-day",
+   "png": "png/we3-calendar-one-day.png",
+   "svg": "svg/we3-calendar-one-day.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-calendar-year-1",
+   "png": "png/we3-calendar-year-1.png",
+   "svg": "svg/we3-calendar-year-1.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-calendar-year-2",
+   "png": "png/we3-calendar-year-2.png",
+   "svg": "svg/we3-calendar-year-2.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-calendar-year-3",
+   "png": "png/we3-calendar-year-3.png",
+   "svg": "svg/we3-calendar-year-3.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-cell-window-bars",
+   "png": "png/we3-cell-window-bars.png",
+   "svg": "svg/we3-cell-window-bars.svg",
+   "width": 400,
+   "height": 490,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-cell-window-open",
+   "png": "png/we3-cell-window-open.png",
+   "svg": "svg/we3-cell-window-open.svg",
+   "width": 400,
+   "height": 490,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-hospital",
+   "png": "png/we3-hospital.png",
+   "svg": "svg/we3-hospital.svg",
+   "width": 920,
+   "height": 590,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-paper-pile",
+   "png": "png/we3-paper-pile.png",
+   "svg": "svg/we3-paper-pile.svg",
+   "width": 230,
+   "height": 190,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-photo-frame",
+   "png": "png/we3-photo-frame.png",
+   "svg": "svg/we3-photo-frame.svg",
+   "width": 290,
+   "height": 350,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-prison-fence",
+   "png": "png/we3-prison-fence.png",
+   "svg": "svg/we3-prison-fence.svg",
+   "width": 1080,
+   "height": 400,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-scene-mirror-final",
+   "png": "png/we3-scene-mirror-final.png",
+   "svg": "svg/we3-scene-mirror-final.svg",
+   "width": 720,
+   "height": 1280,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-sheet-contract",
+   "png": "png/we3-sheet-contract.png",
+   "svg": "svg/we3-sheet-contract.svg",
+   "width": 270,
+   "height": 340,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-sheet-problem",
+   "png": "png/we3-sheet-problem.png",
+   "svg": "svg/we3-sheet-problem.svg",
+   "width": 270,
+   "height": 340,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-sheet-term",
+   "png": "png/we3-sheet-term.png",
+   "svg": "svg/we3-sheet-term.svg",
+   "width": 270,
+   "height": 340,
+   "pngScale": 2
+  },
+  {
+   "name": "we3-watchtower",
+   "png": "png/we3-watchtower.png",
+   "svg": "svg/we3-watchtower.svg",
+   "width": 290,
+   "height": 600,
+   "pngScale": 2
+  }
+ ]
+}

@@ -7,6 +7,7 @@ import { TimerDisplay } from "./art/TimerDisplay";
 import { PART1_SPRITES } from "./part1/sprites";
 import { WAREND1_SPRITES } from "./warend1/sprites";
 import { WAREND2_SPRITES } from "./warend2/sprites";
+import { WAREND3_SPRITES } from "./warend3/sprites";
 
 /**
  * Stand-alone drawings on a transparent canvas. Used by the Sprite still
@@ -120,4 +121,5 @@ export const SPRITES: Record<string, Sprite> = {
   ...PART1_SPRITES,
   ...WAREND1_SPRITES,
   ...WAREND2_SPRITES,
+  ...WAREND3_SPRITES,
 };

@@ -2,7 +2,7 @@
 
 Vertical film for TikTok, YouTube Shorts and Reels: 1080 × 1920, 30 fps, 34.8 s, Russian karaoke captions, picture keyed word by word to the voiceover. Built on the same machinery as `../part1` (shots, captions, grain, tools); only the scenes, the drawings and the timing are new.
 
-The film is a hypothetical: nothing in it states that the event happened. The full script of all three parts is `script.all-parts.ru.txt`; part 2 is in `../warend-part2`, part 3 is not built yet.
+The film is a hypothetical: nothing in it states that the event happened. The full script of all three parts is `script.all-parts.ru.txt`; part 2 is in `../warend-part2`, part 3 in `../warend-part3`.
 
 ## Files
 

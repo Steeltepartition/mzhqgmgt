@@ -1,0 +1,347 @@
+{
+ "film": "War ends tomorrow, part 3",
+ "status": "FINAL_FORCED_ALIGNED",
+ "frame": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1288
+ },
+ "safeZone": {
+  "captions": {
+   "centerX": 520,
+   "centerY": 1282,
+   "maxWidth": 760,
+   "xRange": [
+    140,
+    900
+   ],
+   "note": "three-line captions span about y 1146-1418"
+  },
+  "reserved": {
+   "top": 210,
+   "bottom": 480,
+   "rightRail": 150
+  }
+ },
+ "captions": {
+  "chunks": 43,
+  "words": 103,
+  "wordsPerChunk": [
+   2,
+   4
+  ]
+ },
+ "shots": [
+  {
+   "index": 1,
+   "id": "peace",
+   "start": 0,
+   "end": 1.675,
+   "startFrame": 0,
+   "endFrame": 51,
+   "seconds": 1.7,
+   "transition": "cut",
+   "narration": "Война закончилась.",
+   "picture": [
+    "«Война» — the front of part 1 at dawn: the tank with its gun down, the helmet, thin smoke",
+    "«закончилась.» — a bird lands on the barrel"
+   ]
+  },
+  {
+   "index": 2,
+   "id": "not-begun",
+   "start": 1.675,
+   "end": 3.6,
+   "startFrame": 51,
+   "endFrame": 108,
+   "seconds": 1.9,
+   "transition": "cut",
+   "narration": "Но мир ещё не начался.",
+   "picture": [
+    "«Но мир» — the hero from behind, looking up at the plate «МИР»",
+    "«ещё» — under it a counter at 00:00:00",
+    "«не начался.» — the counter does not start; its digits dim"
+   ]
+  },
+  {
+   "index": 3,
+   "id": "contract",
+   "start": 3.6,
+   "end": 6.663,
+   "startFrame": 108,
+   "endFrame": 200,
+   "seconds": 3.07,
+   "transition": "cut",
+   "narration": "Бывшие заключённые, которым срок заменили контрактом,",
+   "picture": [
+    "«Бывшие заключённые,» — a dark figure behind the bars of a cell window",
+    "«которым срок» — the sheet «СРОК»",
+    "«заменили» — the sheet «КОНТРАКТ» slides over it",
+    "«контрактом,» — the stamp comes down on the contract; the bars go up"
+   ]
+  },
+  {
+   "index": 4,
+   "id": "colony",
+   "start": 6.663,
+   "end": 8.185,
+   "startFrame": 200,
+   "endFrame": 246,
+   "seconds": 1.53,
+   "transition": "cut",
+   "narration": "вчера сидели в колонии.",
+   "picture": [
+    "«вчера сидели в колонии.» — plate «ВЧЕРА»: three men behind the fence of a colony, barrack and guard tower, the searchlight sweeps"
+   ]
+  },
+  {
+   "index": 5,
+   "id": "landing",
+   "start": 8.185,
+   "end": 10.515,
+   "startFrame": 246,
+   "endFrame": 316,
+   "seconds": 2.33,
+   "transition": "cut",
+   "narration": "Сегодня — стоят в твоём подъезде.",
+   "picture": [
+    "«Сегодня —» — plate «СЕГОДНЯ»: the landing and the door of flat 47",
+    "«стоят» — two dark figures by the door",
+    "«в твоём подъезде.» — the peephole lights up: someone is looking out"
+   ]
+  },
+  {
+   "index": 6,
+   "id": "boss",
+   "start": 10.515,
+   "end": 13.155,
+   "startFrame": 316,
+   "endFrame": 395,
+   "seconds": 2.63,
+   "transition": "cut",
+   "narration": "Завтра — могут решать, кто здесь главный.",
+   "picture": [
+    "«Завтра — могут» — plate «ЗАВТРА»: one of them on the steps of the entrance, two neighbours in front of him",
+    "«решать,» — he puts his hands on his hips, the lamp over the door brightens",
+    "«кто здесь главный.» — the neighbours step aside, heads down"
+   ]
+  },
+  {
+   "index": 7,
+   "id": "waiting",
+   "start": 13.155,
+   "end": 15.13,
+   "startFrame": 395,
+   "endFrame": 454,
+   "seconds": 1.97,
+   "transition": "cut",
+   "narration": "Семьи ждут одного человека.",
+   "picture": [
+    "«Семьи ждут» — the wife and the child look at a framed photo of a smiling soldier",
+    "«одного человека.» — the light gathers on the photo"
+   ]
+  },
+  {
+   "index": 8,
+   "id": "another",
+   "start": 15.13,
+   "end": 17.08,
+   "startFrame": 454,
+   "endFrame": 513,
+   "seconds": 1.97,
+   "transition": "cut",
+   "narration": "А возвращается совсем другой.",
+   "picture": [
+    "«А возвращается» — the door opens: a dark figure against the light, the photo on the wall next to it",
+    "«совсем другой.» — the sign «≠» between the photo and the figure"
+   ]
+  },
+  {
+   "index": 9,
+   "id": "sleepless",
+   "start": 17.08,
+   "end": 19.5,
+   "startFrame": 513,
+   "endFrame": 585,
+   "seconds": 2.4,
+   "transition": "cut",
+   "narration": "Тот, кто не может спать без звука выстрелов.",
+   "picture": [
+    "«Тот, кто» — a bed from above at night, the clock at 03:17, eyes wide open",
+    "«не может спать» — the eyes dart; the clock turns to 03:18",
+    "«без звука» — a thought bubble, empty",
+    "«выстрелов.» — three bursts flash in it"
+   ]
+  },
+  {
+   "index": 10,
+   "id": "snap",
+   "start": 19.5,
+   "end": 22.265,
+   "startFrame": 585,
+   "endFrame": 668,
+   "seconds": 2.77,
+   "transition": "cut",
+   "narration": "Тот, кто срывается от любого громкого хлопка.",
+   "picture": [
+    "«Тот, кто срывается от любого» — a man in a room, a door moving in the draught behind him",
+    "«громкого» — the door slams: bursts along its edge, he flinches",
+    "«хлопка.» — he turns on it, fist raised, face angry"
+   ]
+  },
+  {
+   "index": 11,
+   "id": "overload",
+   "start": 22.265,
+   "end": 23.891,
+   "startFrame": 668,
+   "endFrame": 717,
+   "seconds": 1.63,
+   "transition": "cut",
+   "narration": "Полиция уже не успевает.",
+   "picture": [
+    "«Полиция уже» — an officer at a desk between piles of reports",
+    "«не успевает.» — the piles grow past his shoulders, his eyes dart, his face turns scared"
+   ]
+  },
+  {
+   "index": 12,
+   "id": "hospitals",
+   "start": 23.891,
+   "end": 25.255,
+   "startFrame": 717,
+   "endFrame": 758,
+   "seconds": 1.37,
+   "transition": "cut",
+   "narration": "Больницы — тоже.",
+   "picture": [
+    "«Больницы — тоже.» — a hospital at night; the crowd at its doors grows row by row, as at the station in part 1"
+   ]
+  },
+  {
+   "index": 13,
+   "id": "silence",
+   "start": 25.255,
+   "end": 26.785,
+   "startFrame": 758,
+   "endFrame": 804,
+   "seconds": 1.53,
+   "transition": "cut",
+   "narration": "А государство молчит.",
+   "picture": [
+    "«А государство» — the empty state lectern with the flag; a speech bubble with three dots",
+    "«молчит.» — the dots go out one by one"
+   ]
+  },
+  {
+   "index": 14,
+   "id": "admit",
+   "start": 26.785,
+   "end": 29.274,
+   "startFrame": 804,
+   "endFrame": 879,
+   "seconds": 2.5,
+   "transition": "cut",
+   "narration": "Потому что признать проблему — значит признать,",
+   "picture": [
+    "«Потому что» — on the official's desk, the sheet «ПРОБЛЕМА» with an empty signature line",
+    "«признать проблему —» — a hand with a pen reaches for the line",
+    "«значит признать,» — the hand draws back"
+   ]
+  },
+  {
+   "index": 15,
+   "id": "made-it",
+   "start": 29.274,
+   "end": 31.11,
+   "startFrame": 879,
+   "endFrame": 934,
+   "seconds": 1.83,
+   "transition": "cut",
+   "narration": "что оно само её создало.",
+   "picture": [
+    "«что оно» — the sheet slides aside: under it the «КОНТРАКТ» of the first act",
+    "«само» — the state seal on the contract grows",
+    "«её создало.» — the stamp that put it there stands on the desk"
+   ]
+  },
+  {
+   "index": 16,
+   "id": "one-day",
+   "start": 31.11,
+   "end": 33.135,
+   "startFrame": 934,
+   "endFrame": 995,
+   "seconds": 2.03,
+   "transition": "cut",
+   "narration": "Война закончилась за один день.",
+   "picture": [
+    "«Война закончилась» — the stamped decree «УКАЗ» of part 1",
+    "«за один день.» — one calendar leaf, «ДЕНЬ 1»"
+   ]
+  },
+  {
+   "index": 17,
+   "id": "after",
+   "start": 33.135,
+   "end": 35.03,
+   "startFrame": 995,
+   "endFrame": 1051,
+   "seconds": 1.87,
+   "transition": "cut",
+   "narration": "А то, что начнётся после неё…",
+   "picture": [
+    "«А то, что начнётся» — the house of part 1 at night, the hero in his window; three dark figures appear in the yard, facing us",
+    "«после неё…» — the windows of the house go dark one after another"
+   ]
+  },
+  {
+   "index": 18,
+   "id": "years",
+   "start": 35.03,
+   "end": 36.48,
+   "startFrame": 1051,
+   "endFrame": 1095,
+   "seconds": 1.47,
+   "transition": "cut",
+   "narration": "будет длиться годами.",
+   "picture": [
+    "«будет длиться» — calendar leaves «ГОД 1», «ГОД 2»",
+    "«годами.» — «ГОД 3», 4, 5, going off into the distance"
+   ]
+  },
+  {
+   "index": 19,
+   "id": "question",
+   "start": 36.48,
+   "end": 39.535,
+   "startFrame": 1095,
+   "endFrame": 1187,
+   "seconds": 3.07,
+   "transition": "cut",
+   "narration": "И главный вопрос теперь не «когда закончится война».",
+   "picture": [
+    "«И главный вопрос» — a large accent question mark",
+    "«теперь не» — a picture card: the first frame of part 1, the tank and the leaf «ЗАВТРА ?»",
+    "«когда закончится война».» — the cross lands on the card"
+   ]
+  },
+  {
+   "index": 20,
+   "id": "mirror",
+   "start": 39.535,
+   "end": 42.933,
+   "startFrame": 1187,
+   "endFrame": 1288,
+   "seconds": 3.37,
+   "transition": "cut",
+   "narration": "А «сможем ли мы пережить то, что придёт вместо неё».",
+   "picture": [
+    "«А «сможем ли мы пережить то,» — the reference frame of the style: the hero at the mirror, his scared reflection, the counter still at 00:00:00",
+    "«что придёт» — two dark figures appear in the glass behind him; his reflection looks at them",
+    "«вместо неё».» — hold"
+   ]
+  }
+ ]
+}
