@@ -1,0 +1,224 @@
+{
+  "status": "PROVISIONAL_REVIEW_REQUIRED",
+  "scenes": [
+    {
+      "start": 0,
+      "id": "vacancy",
+      "chapter": 0,
+      "title": [
+        "ПОСЛЕ ПУТИНА"
+      ],
+      "end": 1.15
+    },
+    {
+      "start": 1.15,
+      "id": "prices",
+      "chapter": 0,
+      "title": [
+        "ЦЕНЫ НЕ ОБЯЗАНЫ",
+        "ВЗЛЕТЕТЬ ЗА НОЧЬ"
+      ],
+      "end": 3.57
+    },
+    {
+      "start": 3.57,
+      "id": "uncertainty",
+      "chapter": 0,
+      "title": [
+        "НЕОПРЕДЕЛЁННОСТЬ",
+        "КАСАЕТСЯ ТЕБЯ"
+      ],
+      "end": 8.47
+    },
+    {
+      "start": 8.47,
+      "id": "authority",
+      "chapter": 0,
+      "title": [
+        "КТО УПРАВЛЯЕТ?"
+      ],
+      "end": 10.58
+    },
+    {
+      "start": 10.58,
+      "id": "currency",
+      "chapter": 0,
+      "title": [
+        "СПРОС НА ВАЛЮТУ"
+      ],
+      "end": 11.98
+    },
+    {
+      "start": 11.98,
+      "id": "business",
+      "chapter": 0,
+      "title": [
+        "СДЕЛКИ НА ПАУЗЕ"
+      ],
+      "end": 13.84
+    },
+    {
+      "start": 13.84,
+      "id": "bank",
+      "chapter": 0,
+      "title": [
+        "БАНКИ СЧИТАЮТ РИСКИ"
+      ],
+      "end": 15.37
+    },
+    {
+      "start": 15.37,
+      "id": "volatility",
+      "chapter": 0,
+      "title": [
+        "КУРС МОЖЕТ КОЛЕБАТЬСЯ"
+      ],
+      "end": 17.01
+    },
+    {
+      "start": 17.01,
+      "id": "notcollapse",
+      "chapter": 0,
+      "title": [
+        "НЕ НЕИЗБЕЖНЫЙ ОБВАЛ"
+      ],
+      "end": 18.63
+    },
+    {
+      "start": 18.63,
+      "id": "transfer",
+      "chapter": 0,
+      "title": [
+        "ВАЖНО, КАК ПЕРЕЙДЁТ",
+        "ВЛАСТЬ"
+      ],
+      "end": 22.47
+    },
+    {
+      "start": 22.47,
+      "id": "metro",
+      "chapter": 1,
+      "title": [
+        "ОБЫЧНОЕ УТРО"
+      ],
+      "end": 24.87
+    },
+    {
+      "start": 24.87,
+      "id": "shop",
+      "chapter": 1,
+      "title": [
+        "МАГАЗИНЫ ОТКРЫТЫ"
+      ],
+      "end": 26.82
+    },
+    {
+      "start": 26.82,
+      "id": "office",
+      "chapter": 1,
+      "title": [
+        "«ПОЧЕМУ ОПОЗДАЛ?»"
+      ],
+      "end": 29.02
+    },
+    {
+      "start": 29.02,
+      "id": "city",
+      "chapter": 1,
+      "title": [
+        "СТРАНА НЕ ВЫКЛЮЧАЕТСЯ"
+      ],
+      "end": 31.75
+    },
+    {
+      "start": 31.75,
+      "id": "problem",
+      "chapter": 2,
+      "title": [
+        "ДРУГАЯ ПРОБЛЕМА"
+      ],
+      "end": 33.59
+    },
+    {
+      "start": 33.59,
+      "id": "rumors",
+      "chapter": 2,
+      "title": [
+        "СЛУХОВ МНОГО.",
+        "ПРОВЕРЕННОГО — МАЛО"
+      ],
+      "end": 36.24
+    },
+    {
+      "start": 36.24,
+      "id": "forward",
+      "chapter": 2,
+      "title": [
+        "«МНЕ ПЕРЕСЛАЛИ…»"
+      ],
+      "end": 39.53
+    },
+    {
+      "start": 39.53,
+      "id": "official",
+      "chapter": 2,
+      "title": [
+        "ЧТО КАЖЕТСЯ УБЕДИТЕЛЬНЕЕ?"
+      ],
+      "end": 41.23
+    },
+    {
+      "start": 41.23,
+      "id": "silence",
+      "chapter": 2,
+      "title": [
+        "НЕТ ОБЪЯСНЕНИЙ"
+      ],
+      "end": 44.22
+    },
+    {
+      "start": 44.22,
+      "id": "trust",
+      "chapter": 2,
+      "title": [
+        "ПЕРВЫЕ ЧАСЫ —",
+        "ПРОВЕРКА ДОВЕРИЯ"
+      ],
+      "end": 49.77
+    },
+    {
+      "start": 49.77,
+      "id": "bigger",
+      "chapter": 3,
+      "title": [
+        "ЕСТЬ ВОПРОС ВАЖНЕЕ"
+      ],
+      "end": 51.91
+    },
+    {
+      "start": 51.91,
+      "id": "war",
+      "chapter": 3,
+      "title": [
+        "ОДИН ЧЕЛОВЕК УХОДИТ…"
+      ],
+      "end": 55.83
+    },
+    {
+      "start": 55.83,
+      "id": "ending",
+      "chapter": 3,
+      "title": [
+        "ПОЧЕМУ ВОЙНА",
+        "МОЖЕТ ПРОДОЛЖИТЬСЯ?"
+      ],
+      "end": 58.2
+    }
+  ],
+  "safeZone": {
+    "top": 220,
+    "bottom": 400,
+    "left": 96,
+    "right": 200
+  }
+}

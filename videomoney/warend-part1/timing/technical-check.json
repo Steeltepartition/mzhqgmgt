@@ -1,0 +1,588 @@
+{
+ "sound": {
+  "offset_ms": 0.0,
+  "correlation": 0.9997
+ },
+ "karaoke": {
+  "frames_read": 1043,
+  "words": 81,
+  "words_located": 81,
+  "not_located": [],
+  "frame_exact": 81,
+  "picture_minus_sound_ms": {
+   "mean": -12.0,
+   "min": -29.7,
+   "max": 1.7
+  },
+  "note": "negative = the highlight appears before the sound; one frame is 33.3 ms"
+ },
+ "per_word": [
+  {
+   "word": "Что",
+   "onset": 0.11,
+   "frame_expected": 3,
+   "frame_seen": 3,
+   "picture_minus_sound_ms": -10.0
+  },
+  {
+   "word": "будет,",
+   "onset": 0.41,
+   "frame_expected": 12,
+   "frame_seen": 12,
+   "picture_minus_sound_ms": -10.0
+  },
+  {
+   "word": "если",
+   "onset": 1.091,
+   "frame_expected": 32,
+   "frame_seen": 32,
+   "picture_minus_sound_ms": -24.3
+  },
+  {
+   "word": "война",
+   "onset": 1.311,
+   "frame_expected": 39,
+   "frame_seen": 39,
+   "picture_minus_sound_ms": -11.0
+  },
+  {
+   "word": "закончится",
+   "onset": 1.671,
+   "frame_expected": 50,
+   "frame_seen": 50,
+   "picture_minus_sound_ms": -4.3
+  },
+  {
+   "word": "завтра?",
+   "onset": 2.291,
+   "frame_expected": 68,
+   "frame_seen": 68,
+   "picture_minus_sound_ms": -24.3
+  },
+  {
+   "word": "Не",
+   "onset": 3.165,
+   "frame_expected": 95,
+   "frame_seen": 95,
+   "picture_minus_sound_ms": 1.7
+  },
+  {
+   "word": "через",
+   "onset": 3.292,
+   "frame_expected": 98,
+   "frame_seen": 98,
+   "picture_minus_sound_ms": -25.3
+  },
+  {
+   "word": "год.",
+   "onset": 3.632,
+   "frame_expected": 109,
+   "frame_seen": 109,
+   "picture_minus_sound_ms": 1.3
+  },
+  {
+   "word": "Не",
+   "onset": 4.28,
+   "frame_expected": 128,
+   "frame_seen": 128,
+   "picture_minus_sound_ms": -13.3
+  },
+  {
+   "word": "после",
+   "onset": 4.453,
+   "frame_expected": 133,
+   "frame_seen": 133,
+   "picture_minus_sound_ms": -19.7
+  },
+  {
+   "word": "долгих",
+   "onset": 4.813,
+   "frame_expected": 144,
+   "frame_seen": 144,
+   "picture_minus_sound_ms": -13.0
+  },
+  {
+   "word": "переговоров.",
+   "onset": 5.173,
+   "frame_expected": 155,
+   "frame_seen": 155,
+   "picture_minus_sound_ms": -6.3
+  },
+  {
+   "word": "А",
+   "onset": 6.22,
+   "frame_expected": 186,
+   "frame_seen": 186,
+   "picture_minus_sound_ms": -20.0
+  },
+  {
+   "word": "внезапно.",
+   "onset": 6.314,
+   "frame_expected": 189,
+   "frame_seen": 189,
+   "picture_minus_sound_ms": -14.0
+  },
+  {
+   "word": "Одним",
+   "onset": 7.27,
+   "frame_expected": 218,
+   "frame_seen": 218,
+   "picture_minus_sound_ms": -3.3
+  },
+  {
+   "word": "указом.",
+   "onset": 7.574,
+   "frame_expected": 227,
+   "frame_seen": 227,
+   "picture_minus_sound_ms": -7.3
+  },
+  {
+   "word": "Первые",
+   "onset": 8.505,
+   "frame_expected": 255,
+   "frame_seen": 255,
+   "picture_minus_sound_ms": -5.0
+  },
+  {
+   "word": "часы —",
+   "onset": 8.875,
+   "frame_expected": 266,
+   "frame_seen": 266,
+   "picture_minus_sound_ms": -8.3
+  },
+  {
+   "word": "эйфория.",
+   "onset": 9.636,
+   "frame_expected": 289,
+   "frame_seen": 289,
+   "picture_minus_sound_ms": -2.7
+  },
+  {
+   "word": "Люди",
+   "onset": 10.605,
+   "frame_expected": 318,
+   "frame_seen": 318,
+   "picture_minus_sound_ms": -5.0
+  },
+  {
+   "word": "плачут",
+   "onset": 10.97,
+   "frame_expected": 329,
+   "frame_seen": 329,
+   "picture_minus_sound_ms": -3.3
+  },
+  {
+   "word": "на",
+   "onset": 11.377,
+   "frame_expected": 341,
+   "frame_seen": 341,
+   "picture_minus_sound_ms": -10.3
+  },
+  {
+   "word": "улицах.",
+   "onset": 11.537,
+   "frame_expected": 346,
+   "frame_seen": 346,
+   "picture_minus_sound_ms": -3.7
+  },
+  {
+   "word": "Звонят",
+   "onset": 12.14,
+   "frame_expected": 364,
+   "frame_seen": 364,
+   "picture_minus_sound_ms": -6.7
+  },
+  {
+   "word": "родным.",
+   "onset": 12.557,
+   "frame_expected": 376,
+   "frame_seen": 376,
+   "picture_minus_sound_ms": -23.7
+  },
+  {
+   "word": "«Он",
+   "onset": 13.305,
+   "frame_expected": 399,
+   "frame_seen": 399,
+   "picture_minus_sound_ms": -5.0
+  },
+  {
+   "word": "живой.",
+   "onset": 13.478,
+   "frame_expected": 404,
+   "frame_seen": 404,
+   "picture_minus_sound_ms": -11.3
+  },
+  {
+   "word": "Он",
+   "onset": 14.18,
+   "frame_expected": 425,
+   "frame_seen": 425,
+   "picture_minus_sound_ms": -13.3
+  },
+  {
+   "word": "едет».",
+   "onset": 14.478,
+   "frame_expected": 434,
+   "frame_seen": 434,
+   "picture_minus_sound_ms": -11.3
+  },
+  {
+   "word": "Но",
+   "onset": 15.285,
+   "frame_expected": 458,
+   "frame_seen": 458,
+   "picture_minus_sound_ms": -18.3
+  },
+  {
+   "word": "уже",
+   "onset": 15.479,
+   "frame_expected": 464,
+   "frame_seen": 464,
+   "picture_minus_sound_ms": -12.3
+  },
+  {
+   "word": "на",
+   "onset": 15.679,
+   "frame_expected": 470,
+   "frame_seen": 470,
+   "picture_minus_sound_ms": -12.3
+  },
+  {
+   "word": "третий",
+   "onset": 15.819,
+   "frame_expected": 474,
+   "frame_seen": 474,
+   "picture_minus_sound_ms": -19.0
+  },
+  {
+   "word": "день",
+   "onset": 16.179,
+   "frame_expected": 485,
+   "frame_seen": 485,
+   "picture_minus_sound_ms": -12.3
+  },
+  {
+   "word": "вокзалы",
+   "onset": 16.64,
+   "frame_expected": 499,
+   "frame_seen": 499,
+   "picture_minus_sound_ms": -6.7
+  },
+  {
+   "word": "перестают",
+   "onset": 17.08,
+   "frame_expected": 512,
+   "frame_seen": 512,
+   "picture_minus_sound_ms": -13.3
+  },
+  {
+   "word": "справляться.",
+   "onset": 17.54,
+   "frame_expected": 526,
+   "frame_seen": 526,
+   "picture_minus_sound_ms": -6.7
+  },
+  {
+   "word": "Поезда",
+   "onset": 18.435,
+   "frame_expected": 553,
+   "frame_seen": 553,
+   "picture_minus_sound_ms": -1.7
+  },
+  {
+   "word": "идут",
+   "onset": 18.821,
+   "frame_expected": 564,
+   "frame_seen": 564,
+   "picture_minus_sound_ms": -21.0
+  },
+  {
+   "word": "один",
+   "onset": 19.141,
+   "frame_expected": 574,
+   "frame_seen": 574,
+   "picture_minus_sound_ms": -7.7
+  },
+  {
+   "word": "за",
+   "onset": 19.501,
+   "frame_expected": 585,
+   "frame_seen": 585,
+   "picture_minus_sound_ms": -1.0
+  },
+  {
+   "word": "другим.",
+   "onset": 19.601,
+   "frame_expected": 588,
+   "frame_seen": 588,
+   "picture_minus_sound_ms": -1.0
+  },
+  {
+   "word": "В",
+   "onset": 20.315,
+   "frame_expected": 609,
+   "frame_seen": 609,
+   "picture_minus_sound_ms": -15.0
+  },
+  {
+   "word": "них —",
+   "onset": 20.482,
+   "frame_expected": 614,
+   "frame_seen": 614,
+   "picture_minus_sound_ms": -15.3
+  },
+  {
+   "word": "не",
+   "onset": 20.922,
+   "frame_expected": 627,
+   "frame_seen": 627,
+   "picture_minus_sound_ms": -22.0
+  },
+  {
+   "word": "только",
+   "onset": 21.042,
+   "frame_expected": 631,
+   "frame_seen": 631,
+   "picture_minus_sound_ms": -8.7
+  },
+  {
+   "word": "те,",
+   "onset": 21.362,
+   "frame_expected": 640,
+   "frame_seen": 640,
+   "picture_minus_sound_ms": -28.7
+  },
+  {
+   "word": "кого",
+   "onset": 21.522,
+   "frame_expected": 645,
+   "frame_seen": 645,
+   "picture_minus_sound_ms": -22.0
+  },
+  {
+   "word": "ждали.",
+   "onset": 21.763,
+   "frame_expected": 652,
+   "frame_seen": 652,
+   "picture_minus_sound_ms": -29.7
+  },
+  {
+   "word": "В",
+   "onset": 22.405,
+   "frame_expected": 672,
+   "frame_seen": 672,
+   "picture_minus_sound_ms": -5.0
+  },
+  {
+   "word": "них —",
+   "onset": 22.523,
+   "frame_expected": 675,
+   "frame_seen": 675,
+   "picture_minus_sound_ms": -23.0
+  },
+  {
+   "word": "те,",
+   "onset": 22.743,
+   "frame_expected": 682,
+   "frame_seen": 682,
+   "picture_minus_sound_ms": -9.7
+  },
+  {
+   "word": "кого",
+   "onset": 23.205,
+   "frame_expected": 696,
+   "frame_seen": 696,
+   "picture_minus_sound_ms": -5.0
+  },
+  {
+   "word": "ещё",
+   "onset": 23.423,
+   "frame_expected": 702,
+   "frame_seen": 702,
+   "picture_minus_sound_ms": -23.0
+  },
+  {
+   "word": "вчера",
+   "onset": 23.624,
+   "frame_expected": 708,
+   "frame_seen": 708,
+   "picture_minus_sound_ms": -24.0
+  },
+  {
+   "word": "держали",
+   "onset": 23.984,
+   "frame_expected": 719,
+   "frame_seen": 719,
+   "picture_minus_sound_ms": -17.3
+  },
+  {
+   "word": "за",
+   "onset": 24.404,
+   "frame_expected": 732,
+   "frame_seen": 732,
+   "picture_minus_sound_ms": -4.0
+  },
+  {
+   "word": "решёткой.",
+   "onset": 24.504,
+   "frame_expected": 735,
+   "frame_seen": 735,
+   "picture_minus_sound_ms": -4.0
+  },
+  {
+   "word": "И",
+   "onset": 25.41,
+   "frame_expected": 762,
+   "frame_seen": 762,
+   "picture_minus_sound_ms": -10.0
+  },
+  {
+   "word": "пока",
+   "onset": 25.505,
+   "frame_expected": 765,
+   "frame_seen": 765,
+   "picture_minus_sound_ms": -5.0
+  },
+  {
+   "word": "все",
+   "onset": 25.765,
+   "frame_expected": 773,
+   "frame_seen": 773,
+   "picture_minus_sound_ms": 1.7
+  },
+  {
+   "word": "обнимаются",
+   "onset": 26.005,
+   "frame_expected": 780,
+   "frame_seen": 780,
+   "picture_minus_sound_ms": -5.0
+  },
+  {
+   "word": "на",
+   "onset": 26.605,
+   "frame_expected": 798,
+   "frame_seen": 798,
+   "picture_minus_sound_ms": -5.0
+  },
+  {
+   "word": "перронах…",
+   "onset": 26.725,
+   "frame_expected": 801,
+   "frame_seen": 801,
+   "picture_minus_sound_ms": -25.0
+  },
+  {
+   "word": "никто",
+   "onset": 27.52,
+   "frame_expected": 825,
+   "frame_seen": 825,
+   "picture_minus_sound_ms": -20.0
+  },
+  {
+   "word": "не",
+   "onset": 27.906,
+   "frame_expected": 837,
+   "frame_seen": 837,
+   "picture_minus_sound_ms": -6.0
+  },
+  {
+   "word": "задаёт",
+   "onset": 28.066,
+   "frame_expected": 842,
+   "frame_seen": 842,
+   "picture_minus_sound_ms": 0.7
+  },
+  {
+   "word": "главный",
+   "onset": 28.486,
+   "frame_expected": 854,
+   "frame_seen": 854,
+   "picture_minus_sound_ms": -19.3
+  },
+  {
+   "word": "вопрос.",
+   "onset": 28.907,
+   "frame_expected": 867,
+   "frame_seen": 867,
+   "picture_minus_sound_ms": -7.0
+  },
+  {
+   "word": "Что",
+   "onset": 29.795,
+   "frame_expected": 893,
+   "frame_seen": 893,
+   "picture_minus_sound_ms": -28.3
+  },
+  {
+   "word": "будет,",
+   "onset": 30.167,
+   "frame_expected": 905,
+   "frame_seen": 905,
+   "picture_minus_sound_ms": -0.3
+  },
+  {
+   "word": "когда",
+   "onset": 30.71,
+   "frame_expected": 921,
+   "frame_seen": 921,
+   "picture_minus_sound_ms": -10.0
+  },
+  {
+   "word": "эти",
+   "onset": 30.988,
+   "frame_expected": 929,
+   "frame_seen": 929,
+   "picture_minus_sound_ms": -21.3
+  },
+  {
+   "word": "люди",
+   "onset": 31.188,
+   "frame_expected": 935,
+   "frame_seen": 935,
+   "picture_minus_sound_ms": -21.3
+  },
+  {
+   "word": "окажутся",
+   "onset": 31.468,
+   "frame_expected": 944,
+   "frame_seen": 944,
+   "picture_minus_sound_ms": -1.3
+  },
+  {
+   "word": "дома?",
+   "onset": 31.988,
+   "frame_expected": 959,
+   "frame_seen": 959,
+   "picture_minus_sound_ms": -21.3
+  },
+  {
+   "word": "Продолжение —",
+   "onset": 32.745,
+   "frame_expected": 982,
+   "frame_seen": 982,
+   "picture_minus_sound_ms": -11.7
+  },
+  {
+   "word": "во",
+   "onset": 33.65,
+   "frame_expected": 1009,
+   "frame_seen": 1009,
+   "picture_minus_sound_ms": -16.7
+  },
+  {
+   "word": "второй",
+   "onset": 33.789,
+   "frame_expected": 1013,
+   "frame_seen": 1013,
+   "picture_minus_sound_ms": -22.3
+  },
+  {
+   "word": "части.",
+   "onset": 34.15,
+   "frame_expected": 1024,
+   "frame_seen": 1024,
+   "picture_minus_sound_ms": -16.7
+  }
+ ]
+}

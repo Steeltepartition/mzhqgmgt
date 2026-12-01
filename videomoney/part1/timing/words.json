@@ -1,0 +1,2345 @@
+{
+ "audio": "voiceover-part1.mp3",
+ "duration": 58.16,
+ "fps": 30,
+ "status": "FORCED_ALIGNED",
+ "method": "CTC forced alignment (wav2vec2-xlsr-53-russian, cross-checked with MMS-300m), pause boundaries snapped to the energy envelope",
+ "words": [
+  {
+   "i": 0,
+   "text": "Что",
+   "start": 0.11,
+   "snapped": false,
+   "end": 0.45,
+   "pause_after": 0.0,
+   "chunk": 0,
+   "display": "Что"
+  },
+  {
+   "i": 1,
+   "text": "будет,",
+   "start": 0.45,
+   "snapped": false,
+   "end": 0.97,
+   "pause_after": 0.0,
+   "chunk": 0,
+   "display": "будет"
+  },
+  {
+   "i": 2,
+   "text": "если",
+   "start": 0.97,
+   "snapped": false,
+   "end": 1.27,
+   "pause_after": 0.1,
+   "chunk": 1,
+   "display": "если"
+  },
+  {
+   "i": 3,
+   "text": "Путин",
+   "start": 1.37,
+   "snapped": true,
+   "end": 1.751,
+   "pause_after": 0.0,
+   "chunk": 1,
+   "display": "Путин"
+  },
+  {
+   "i": 4,
+   "text": "умрёт?",
+   "start": 1.751,
+   "snapped": false,
+   "end": 2.25,
+   "pause_after": 0.415,
+   "chunk": 1,
+   "display": "умрёт?"
+  },
+  {
+   "i": 5,
+   "text": "Допустим,",
+   "start": 2.665,
+   "snapped": true,
+   "end": 3.29,
+   "pause_after": 0.12,
+   "chunk": 2,
+   "display": "Допустим,"
+  },
+  {
+   "i": 6,
+   "text": "этой",
+   "start": 3.41,
+   "snapped": true,
+   "end": 3.671,
+   "pause_after": 0.0,
+   "chunk": 2,
+   "display": "этой"
+  },
+  {
+   "i": 7,
+   "text": "ночью.",
+   "start": 3.671,
+   "snapped": false,
+   "end": 4.11,
+   "pause_after": 0.485,
+   "chunk": 2,
+   "display": "ночью"
+  },
+  {
+   "i": 8,
+   "text": "Утром",
+   "start": 4.595,
+   "snapped": true,
+   "end": 5.012,
+   "pause_after": 0.0,
+   "chunk": 3,
+   "display": "Утром"
+  },
+  {
+   "i": 9,
+   "text": "ты",
+   "start": 5.012,
+   "snapped": false,
+   "end": 5.152,
+   "pause_after": 0.0,
+   "chunk": 3,
+   "display": "ты"
+  },
+  {
+   "i": 10,
+   "text": "откроешь",
+   "start": 5.152,
+   "snapped": false,
+   "end": 5.592,
+   "pause_after": 0.0,
+   "chunk": 4,
+   "display": "откроешь"
+  },
+  {
+   "i": 11,
+   "text": "телефон.",
+   "start": 5.592,
+   "snapped": false,
+   "end": 6.125,
+   "pause_after": 0.255,
+   "chunk": 4,
+   "display": "телефон"
+  },
+  {
+   "i": 12,
+   "text": "В",
+   "start": 6.38,
+   "snapped": true,
+   "end": 6.452,
+   "pause_after": 0.0,
+   "chunk": 5,
+   "display": "В"
+  },
+  {
+   "i": 13,
+   "text": "одном",
+   "start": 6.452,
+   "snapped": false,
+   "end": 6.752,
+   "pause_after": 0.0,
+   "chunk": 5,
+   "display": "одном"
+  },
+  {
+   "i": 14,
+   "text": "канале",
+   "start": 6.752,
+   "snapped": false,
+   "end": 7.273,
+   "pause_after": 0.0,
+   "chunk": 5,
+   "display": "канале"
+  },
+  {
+   "i": 15,
+   "text": "сообщение",
+   "start": 7.273,
+   "snapped": false,
+   "end": 7.873,
+   "pause_after": 0.0,
+   "chunk": 6,
+   "display": "сообщение"
+  },
+  {
+   "i": 16,
+   "text": "о",
+   "start": 7.873,
+   "snapped": false,
+   "end": 7.973,
+   "pause_after": 0.0,
+   "chunk": 6,
+   "display": "о"
+  },
+  {
+   "i": 17,
+   "text": "смерти,",
+   "start": 7.973,
+   "snapped": false,
+   "end": 8.475,
+   "pause_after": 0.195,
+   "chunk": 6,
+   "display": "смерти"
+  },
+  {
+   "i": 18,
+   "text": "в",
+   "start": 8.67,
+   "snapped": true,
+   "end": 8.773,
+   "pause_after": 0.0,
+   "chunk": 7,
+   "display": "в"
+  },
+  {
+   "i": 19,
+   "text": "другом —",
+   "start": 8.773,
+   "snapped": false,
+   "end": 9.255,
+   "pause_after": 0.145,
+   "chunk": 7,
+   "display": "другом —"
+  },
+  {
+   "i": 20,
+   "text": "опровержение.",
+   "start": 9.4,
+   "snapped": true,
+   "end": 10.2,
+   "pause_after": 0.18,
+   "chunk": 7,
+   "display": "опровержение"
+  },
+  {
+   "i": 21,
+   "text": "Официального",
+   "start": 10.38,
+   "snapped": true,
+   "end": 10.974,
+   "pause_after": 0.0,
+   "chunk": 8,
+   "display": "Официального"
+  },
+  {
+   "i": 22,
+   "text": "заявления",
+   "start": 10.974,
+   "snapped": false,
+   "end": 11.534,
+   "pause_after": 0.0,
+   "chunk": 8,
+   "display": "заявления"
+  },
+  {
+   "i": 23,
+   "text": "пока",
+   "start": 11.534,
+   "snapped": false,
+   "end": 11.834,
+   "pause_after": 0.0,
+   "chunk": 9,
+   "display": "пока"
+  },
+  {
+   "i": 24,
+   "text": "нет.",
+   "start": 11.834,
+   "snapped": false,
+   "end": 12.085,
+   "pause_after": 0.26,
+   "chunk": 9,
+   "display": "нет"
+  },
+  {
+   "i": 25,
+   "text": "Но",
+   "start": 12.345,
+   "snapped": true,
+   "end": 12.514,
+   "pause_after": 0.0,
+   "chunk": 10,
+   "display": "Но"
+  },
+  {
+   "i": 26,
+   "text": "за",
+   "start": 12.514,
+   "snapped": false,
+   "end": 12.634,
+   "pause_after": 0.0,
+   "chunk": 10,
+   "display": "за"
+  },
+  {
+   "i": 27,
+   "text": "закрытыми",
+   "start": 12.634,
+   "snapped": false,
+   "end": 13.115,
+   "pause_after": 0.0,
+   "chunk": 10,
+   "display": "закрытыми"
+  },
+  {
+   "i": 28,
+   "text": "дверями",
+   "start": 13.115,
+   "snapped": false,
+   "end": 13.615,
+   "pause_after": 0.0,
+   "chunk": 10,
+   "display": "дверями"
+  },
+  {
+   "i": 29,
+   "text": "главный",
+   "start": 13.615,
+   "snapped": false,
+   "end": 14.015,
+   "pause_after": 0.0,
+   "chunk": 11,
+   "display": "главный"
+  },
+  {
+   "i": 30,
+   "text": "вопрос",
+   "start": 14.015,
+   "snapped": false,
+   "end": 14.415,
+   "pause_after": 0.0,
+   "chunk": 11,
+   "display": "вопрос"
+  },
+  {
+   "i": 31,
+   "text": "уже",
+   "start": 14.415,
+   "snapped": false,
+   "end": 14.655,
+   "pause_after": 0.0,
+   "chunk": 12,
+   "display": "уже"
+  },
+  {
+   "i": 32,
+   "text": "другой.",
+   "start": 14.655,
+   "snapped": false,
+   "end": 15.15,
+   "pause_after": 0.255,
+   "chunk": 12,
+   "display": "другой"
+  },
+  {
+   "i": 33,
+   "text": "Кто",
+   "start": 15.405,
+   "snapped": true,
+   "end": 15.715,
+   "pause_after": 0.0,
+   "chunk": 13,
+   "display": "Кто"
+  },
+  {
+   "i": 34,
+   "text": "теперь",
+   "start": 15.715,
+   "snapped": false,
+   "end": 16.196,
+   "pause_after": 0.0,
+   "chunk": 13,
+   "display": "теперь"
+  },
+  {
+   "i": 35,
+   "text": "отдаёт",
+   "start": 16.196,
+   "snapped": false,
+   "end": 16.616,
+   "pause_after": 0.0,
+   "chunk": 14,
+   "display": "отдаёт"
+  },
+  {
+   "i": 36,
+   "text": "приказы?",
+   "start": 16.616,
+   "snapped": false,
+   "end": 17.175,
+   "pause_after": 0.28,
+   "chunk": 14,
+   "display": "приказы?"
+  },
+  {
+   "i": 37,
+   "text": "По",
+   "start": 17.455,
+   "snapped": true,
+   "end": 17.536,
+   "pause_after": 0.0,
+   "chunk": 15,
+   "display": "По"
+  },
+  {
+   "i": 38,
+   "text": "Конституции",
+   "start": 17.536,
+   "snapped": false,
+   "end": 18.376,
+   "pause_after": 0.0,
+   "chunk": 15,
+   "display": "Конституции"
+  },
+  {
+   "i": 39,
+   "text": "обязанности",
+   "start": 18.376,
+   "snapped": false,
+   "end": 18.977,
+   "pause_after": 0.0,
+   "chunk": 16,
+   "display": "обязанности"
+  },
+  {
+   "i": 40,
+   "text": "президента",
+   "start": 18.977,
+   "snapped": false,
+   "end": 19.597,
+   "pause_after": 0.0,
+   "chunk": 16,
+   "display": "президента"
+  },
+  {
+   "i": 41,
+   "text": "временно",
+   "start": 19.597,
+   "snapped": false,
+   "end": 20.037,
+   "pause_after": 0.0,
+   "chunk": 17,
+   "display": "временно"
+  },
+  {
+   "i": 42,
+   "text": "исполняет",
+   "start": 20.037,
+   "snapped": false,
+   "end": 20.495,
+   "pause_after": 0.09,
+   "chunk": 17,
+   "display": "исполняет"
+  },
+  {
+   "i": 43,
+   "text": "председатель",
+   "start": 20.585,
+   "snapped": true,
+   "end": 21.157,
+   "pause_after": 0.0,
+   "chunk": 18,
+   "display": "председатель"
+  },
+  {
+   "i": 44,
+   "text": "правительства.",
+   "start": 21.157,
+   "snapped": false,
+   "end": 21.87,
+   "pause_after": 0.2,
+   "chunk": 18,
+   "display": "правительства"
+  },
+  {
+   "i": 45,
+   "text": "Досрочные",
+   "start": 22.07,
+   "snapped": true,
+   "end": 22.678,
+   "pause_after": 0.0,
+   "chunk": 19,
+   "display": "Досрочные"
+  },
+  {
+   "i": 46,
+   "text": "выборы",
+   "start": 22.678,
+   "snapped": false,
+   "end": 23.038,
+   "pause_after": 0.0,
+   "chunk": 19,
+   "display": "выборы"
+  },
+  {
+   "i": 47,
+   "text": "должны",
+   "start": 23.038,
+   "snapped": false,
+   "end": 23.358,
+   "pause_after": 0.0,
+   "chunk": 20,
+   "display": "должны"
+  },
+  {
+   "i": 48,
+   "text": "пройти",
+   "start": 23.358,
+   "snapped": false,
+   "end": 23.718,
+   "pause_after": 0.0,
+   "chunk": 20,
+   "display": "пройти"
+  },
+  {
+   "i": 49,
+   "text": "не",
+   "start": 23.718,
+   "snapped": false,
+   "end": 23.818,
+   "pause_after": 0.0,
+   "chunk": 21,
+   "display": "не"
+  },
+  {
+   "i": 50,
+   "text": "позднее",
+   "start": 23.818,
+   "snapped": false,
+   "end": 24.298,
+   "pause_after": 0.0,
+   "chunk": 21,
+   "display": "позднее"
+  },
+  {
+   "i": 51,
+   "text": "трёх",
+   "start": 24.298,
+   "snapped": false,
+   "end": 24.598,
+   "pause_after": 0.0,
+   "chunk": 21,
+   "display": "трёх"
+  },
+  {
+   "i": 52,
+   "text": "месяцев.",
+   "start": 24.598,
+   "snapped": false,
+   "end": 25.05,
+   "pause_after": 0.285,
+   "chunk": 21,
+   "display": "месяцев"
+  },
+  {
+   "i": 53,
+   "text": "Кажется,",
+   "start": 25.335,
+   "snapped": true,
+   "end": 25.839,
+   "pause_after": 0.0,
+   "chunk": 22,
+   "display": "Кажется,"
+  },
+  {
+   "i": 54,
+   "text": "порядок",
+   "start": 25.839,
+   "snapped": false,
+   "end": 26.279,
+   "pause_after": 0.0,
+   "chunk": 22,
+   "display": "порядок"
+  },
+  {
+   "i": 55,
+   "text": "понятен.",
+   "start": 26.279,
+   "snapped": false,
+   "end": 26.785,
+   "pause_after": 0.205,
+   "chunk": 22,
+   "display": "понятен"
+  },
+  {
+   "i": 56,
+   "text": "Но",
+   "start": 26.99,
+   "snapped": true,
+   "end": 27.139,
+   "pause_after": 0.0,
+   "chunk": 23,
+   "display": "Но"
+  },
+  {
+   "i": 57,
+   "text": "получить",
+   "start": 27.139,
+   "snapped": false,
+   "end": 27.539,
+   "pause_after": 0.0,
+   "chunk": 23,
+   "display": "получить"
+  },
+  {
+   "i": 58,
+   "text": "полномочия",
+   "start": 27.539,
+   "snapped": false,
+   "end": 28.4,
+   "pause_after": 0.0,
+   "chunk": 23,
+   "display": "полномочия"
+  },
+  {
+   "i": 59,
+   "text": "ещё",
+   "start": 28.4,
+   "snapped": false,
+   "end": 28.62,
+   "pause_after": 0.0,
+   "chunk": 24,
+   "display": "ещё"
+  },
+  {
+   "i": 60,
+   "text": "не",
+   "start": 28.62,
+   "snapped": false,
+   "end": 28.76,
+   "pause_after": 0.0,
+   "chunk": 24,
+   "display": "не"
+  },
+  {
+   "i": 61,
+   "text": "значит",
+   "start": 28.76,
+   "snapped": false,
+   "end": 29.12,
+   "pause_after": 0.09,
+   "chunk": 24,
+   "display": "значит"
+  },
+  {
+   "i": 62,
+   "text": "получить",
+   "start": 29.21,
+   "snapped": true,
+   "end": 29.6,
+   "pause_after": 0.0,
+   "chunk": 24,
+   "display": "получить"
+  },
+  {
+   "i": 63,
+   "text": "бесспорную",
+   "start": 29.6,
+   "snapped": false,
+   "end": 30.24,
+   "pause_after": 0.0,
+   "chunk": 25,
+   "display": "бесспорную"
+  },
+  {
+   "i": 64,
+   "text": "власть.",
+   "start": 30.24,
+   "snapped": false,
+   "end": 30.645,
+   "pause_after": 0.225,
+   "chunk": 25,
+   "display": "власть"
+  },
+  {
+   "i": 65,
+   "text": "Нужно,",
+   "start": 30.87,
+   "snapped": true,
+   "end": 31.281,
+   "pause_after": 0.0,
+   "chunk": 26,
+   "display": "Нужно,"
+  },
+  {
+   "i": 66,
+   "text": "чтобы",
+   "start": 31.281,
+   "snapped": false,
+   "end": 31.541,
+   "pause_after": 0.0,
+   "chunk": 26,
+   "display": "чтобы"
+  },
+  {
+   "i": 67,
+   "text": "решения",
+   "start": 31.541,
+   "snapped": false,
+   "end": 32.061,
+   "pause_after": 0.0,
+   "chunk": 27,
+   "display": "решения"
+  },
+  {
+   "i": 68,
+   "text": "нового",
+   "start": 32.061,
+   "snapped": false,
+   "end": 32.401,
+   "pause_after": 0.0,
+   "chunk": 27,
+   "display": "нового"
+  },
+  {
+   "i": 69,
+   "text": "руководителя",
+   "start": 32.401,
+   "snapped": false,
+   "end": 33.121,
+   "pause_after": 0.0,
+   "chunk": 28,
+   "display": "руководителя"
+  },
+  {
+   "i": 70,
+   "text": "выполняли,",
+   "start": 33.121,
+   "snapped": false,
+   "end": 33.865,
+   "pause_after": 0.15,
+   "chunk": 28,
+   "display": "выполняли"
+  },
+  {
+   "i": 71,
+   "text": "чтобы",
+   "start": 34.015,
+   "snapped": true,
+   "end": 34.322,
+   "pause_after": 0.0,
+   "chunk": 29,
+   "display": "чтобы"
+  },
+  {
+   "i": 72,
+   "text": "его",
+   "start": 34.322,
+   "snapped": false,
+   "end": 34.462,
+   "pause_after": 0.0,
+   "chunk": 29,
+   "display": "его"
+  },
+  {
+   "i": 73,
+   "text": "признали",
+   "start": 34.462,
+   "snapped": false,
+   "end": 35.002,
+   "pause_after": 0.0,
+   "chunk": 29,
+   "display": "признали"
+  },
+  {
+   "i": 74,
+   "text": "те,",
+   "start": 35.002,
+   "snapped": false,
+   "end": 35.262,
+   "pause_after": 0.0,
+   "chunk": 29,
+   "display": "те"
+  },
+  {
+   "i": 75,
+   "text": "кто",
+   "start": 35.262,
+   "snapped": false,
+   "end": 35.442,
+   "pause_after": 0.0,
+   "chunk": 30,
+   "display": "кто"
+  },
+  {
+   "i": 76,
+   "text": "контролирует",
+   "start": 35.442,
+   "snapped": false,
+   "end": 36.042,
+   "pause_after": 0.0,
+   "chunk": 30,
+   "display": "контролирует"
+  },
+  {
+   "i": 77,
+   "text": "силовые",
+   "start": 36.042,
+   "snapped": false,
+   "end": 36.463,
+   "pause_after": 0.0,
+   "chunk": 31,
+   "display": "силовые"
+  },
+  {
+   "i": 78,
+   "text": "структуры,",
+   "start": 36.463,
+   "snapped": false,
+   "end": 37.163,
+   "pause_after": 0.0,
+   "chunk": 31,
+   "display": "структуры"
+  },
+  {
+   "i": 79,
+   "text": "государственный",
+   "start": 37.163,
+   "snapped": false,
+   "end": 37.803,
+   "pause_after": 0.0,
+   "chunk": 32,
+   "display": "государственный"
+  },
+  {
+   "i": 80,
+   "text": "аппарат",
+   "start": 37.803,
+   "snapped": false,
+   "end": 38.215,
+   "pause_after": 0.085,
+   "chunk": 32,
+   "display": "аппарат"
+  },
+  {
+   "i": 81,
+   "text": "и",
+   "start": 38.3,
+   "snapped": true,
+   "end": 38.403,
+   "pause_after": 0.0,
+   "chunk": 33,
+   "display": "и"
+  },
+  {
+   "i": 82,
+   "text": "регионы.",
+   "start": 38.403,
+   "snapped": false,
+   "end": 39.0,
+   "pause_after": 0.205,
+   "chunk": 33,
+   "display": "регионы"
+  },
+  {
+   "i": 83,
+   "text": "Передача",
+   "start": 39.205,
+   "snapped": true,
+   "end": 39.664,
+   "pause_after": 0.0,
+   "chunk": 34,
+   "display": "Передача"
+  },
+  {
+   "i": 84,
+   "text": "власти",
+   "start": 39.664,
+   "snapped": false,
+   "end": 40.084,
+   "pause_after": 0.0,
+   "chunk": 34,
+   "display": "власти"
+  },
+  {
+   "i": 85,
+   "text": "может",
+   "start": 40.084,
+   "snapped": false,
+   "end": 40.364,
+   "pause_after": 0.0,
+   "chunk": 35,
+   "display": "может"
+  },
+  {
+   "i": 86,
+   "text": "пройти",
+   "start": 40.364,
+   "snapped": false,
+   "end": 40.664,
+   "pause_after": 0.0,
+   "chunk": 35,
+   "display": "пройти"
+  },
+  {
+   "i": 87,
+   "text": "спокойно,",
+   "start": 40.664,
+   "snapped": false,
+   "end": 41.324,
+   "pause_after": 0.0,
+   "chunk": 35,
+   "display": "спокойно"
+  },
+  {
+   "i": 88,
+   "text": "если",
+   "start": 41.324,
+   "snapped": false,
+   "end": 41.544,
+   "pause_after": 0.0,
+   "chunk": 36,
+   "display": "если"
+  },
+  {
+   "i": 89,
+   "text": "ключевые",
+   "start": 41.544,
+   "snapped": false,
+   "end": 42.024,
+   "pause_after": 0.0,
+   "chunk": 36,
+   "display": "ключевые"
+  },
+  {
+   "i": 90,
+   "text": "группы",
+   "start": 42.024,
+   "snapped": false,
+   "end": 42.365,
+   "pause_after": 0.0,
+   "chunk": 37,
+   "display": "группы"
+  },
+  {
+   "i": 91,
+   "text": "договорятся.",
+   "start": 42.365,
+   "snapped": false,
+   "end": 43.12,
+   "pause_after": 0.175,
+   "chunk": 37,
+   "display": "договорятся"
+  },
+  {
+   "i": 92,
+   "text": "Но",
+   "start": 43.295,
+   "snapped": true,
+   "end": 43.465,
+   "pause_after": 0.0,
+   "chunk": 38,
+   "display": "Но"
+  },
+  {
+   "i": 93,
+   "text": "если",
+   "start": 43.465,
+   "snapped": false,
+   "end": 43.725,
+   "pause_after": 0.0,
+   "chunk": 38,
+   "display": "если"
+  },
+  {
+   "i": 94,
+   "text": "договорённости",
+   "start": 43.725,
+   "snapped": false,
+   "end": 44.485,
+   "pause_after": 0.0,
+   "chunk": 39,
+   "display": "договорённости"
+  },
+  {
+   "i": 95,
+   "text": "нет,",
+   "start": 44.485,
+   "snapped": false,
+   "end": 44.76,
+   "pause_after": 0.145,
+   "chunk": 39,
+   "display": "нет"
+  },
+  {
+   "i": 96,
+   "text": "одного",
+   "start": 44.905,
+   "snapped": true,
+   "end": 45.306,
+   "pause_after": 0.0,
+   "chunk": 40,
+   "display": "одного"
+  },
+  {
+   "i": 97,
+   "text": "официального",
+   "start": 45.306,
+   "snapped": false,
+   "end": 45.866,
+   "pause_after": 0.0,
+   "chunk": 40,
+   "display": "официального"
+  },
+  {
+   "i": 98,
+   "text": "назначения",
+   "start": 45.866,
+   "snapped": false,
+   "end": 46.546,
+   "pause_after": 0.0,
+   "chunk": 40,
+   "display": "назначения"
+  },
+  {
+   "i": 99,
+   "text": "может",
+   "start": 46.546,
+   "snapped": false,
+   "end": 46.846,
+   "pause_after": 0.0,
+   "chunk": 41,
+   "display": "может"
+  },
+  {
+   "i": 100,
+   "text": "оказаться",
+   "start": 46.846,
+   "snapped": false,
+   "end": 47.446,
+   "pause_after": 0.0,
+   "chunk": 41,
+   "display": "оказаться"
+  },
+  {
+   "i": 101,
+   "text": "недостаточно.",
+   "start": 47.446,
+   "snapped": false,
+   "end": 48.255,
+   "pause_after": 0.32,
+   "chunk": 41,
+   "display": "недостаточно"
+  },
+  {
+   "i": 102,
+   "text": "И",
+   "start": 48.575,
+   "snapped": true,
+   "end": 48.667,
+   "pause_after": 0.0,
+   "chunk": 42,
+   "display": "И"
+  },
+  {
+   "i": 103,
+   "text": "пока",
+   "start": 48.667,
+   "snapped": false,
+   "end": 48.927,
+   "pause_after": 0.0,
+   "chunk": 42,
+   "display": "пока"
+  },
+  {
+   "i": 104,
+   "text": "наверху",
+   "start": 48.927,
+   "snapped": false,
+   "end": 49.347,
+   "pause_after": 0.0,
+   "chunk": 42,
+   "display": "наверху"
+  },
+  {
+   "i": 105,
+   "text": "выясняют,",
+   "start": 49.347,
+   "snapped": false,
+   "end": 50.007,
+   "pause_after": 0.0,
+   "chunk": 43,
+   "display": "выясняют,"
+  },
+  {
+   "i": 106,
+   "text": "кто",
+   "start": 50.007,
+   "snapped": false,
+   "end": 50.287,
+   "pause_after": 0.0,
+   "chunk": 43,
+   "display": "кто"
+  },
+  {
+   "i": 107,
+   "text": "руководит,",
+   "start": 50.287,
+   "snapped": false,
+   "end": 51.035,
+   "pause_after": 0.095,
+   "chunk": 43,
+   "display": "руководит"
+  },
+  {
+   "i": 108,
+   "text": "ты",
+   "start": 51.13,
+   "snapped": true,
+   "end": 51.248,
+   "pause_after": 0.0,
+   "chunk": 44,
+   "display": "ты"
+  },
+  {
+   "i": 109,
+   "text": "просыпаешься",
+   "start": 51.248,
+   "snapped": false,
+   "end": 52.128,
+   "pause_after": 0.0,
+   "chunk": 44,
+   "display": "просыпаешься"
+  },
+  {
+   "i": 110,
+   "text": "и",
+   "start": 52.128,
+   "snapped": false,
+   "end": 52.228,
+   "pause_after": 0.0,
+   "chunk": 45,
+   "display": "и"
+  },
+  {
+   "i": 111,
+   "text": "собираешься",
+   "start": 52.228,
+   "snapped": false,
+   "end": 52.848,
+   "pause_after": 0.0,
+   "chunk": 45,
+   "display": "собираешься"
+  },
+  {
+   "i": 112,
+   "text": "на",
+   "start": 52.848,
+   "snapped": false,
+   "end": 52.948,
+   "pause_after": 0.0,
+   "chunk": 45,
+   "display": "на"
+  },
+  {
+   "i": 113,
+   "text": "работу.",
+   "start": 52.948,
+   "snapped": false,
+   "end": 53.405,
+   "pause_after": 0.24,
+   "chunk": 45,
+   "display": "работу"
+  },
+  {
+   "i": 114,
+   "text": "Что",
+   "start": 53.645,
+   "snapped": true,
+   "end": 53.909,
+   "pause_after": 0.0,
+   "chunk": 46,
+   "display": "Что"
+  },
+  {
+   "i": 115,
+   "text": "изменится",
+   "start": 53.909,
+   "snapped": false,
+   "end": 54.389,
+   "pause_after": 0.0,
+   "chunk": 46,
+   "display": "изменится"
+  },
+  {
+   "i": 116,
+   "text": "для",
+   "start": 54.389,
+   "snapped": false,
+   "end": 54.509,
+   "pause_after": 0.0,
+   "chunk": 47,
+   "display": "для"
+  },
+  {
+   "i": 117,
+   "text": "тебя",
+   "start": 54.509,
+   "snapped": false,
+   "end": 54.789,
+   "pause_after": 0.0,
+   "chunk": 47,
+   "display": "тебя"
+  },
+  {
+   "i": 118,
+   "text": "раньше:",
+   "start": 54.789,
+   "snapped": false,
+   "end": 55.305,
+   "pause_after": 0.13,
+   "chunk": 47,
+   "display": "раньше"
+  },
+  {
+   "i": 119,
+   "text": "фамилия",
+   "start": 55.435,
+   "snapped": true,
+   "end": 55.849,
+   "pause_after": 0.0,
+   "chunk": 48,
+   "display": "фамилия"
+  },
+  {
+   "i": 120,
+   "text": "президента",
+   "start": 55.849,
+   "snapped": false,
+   "end": 56.57,
+   "pause_after": 0.085,
+   "chunk": 48,
+   "display": "президента"
+  },
+  {
+   "i": 121,
+   "text": "или",
+   "start": 56.655,
+   "snapped": true,
+   "end": 56.95,
+   "pause_after": 0.0,
+   "chunk": 49,
+   "display": "или"
+  },
+  {
+   "i": 122,
+   "text": "сумма",
+   "start": 56.95,
+   "snapped": false,
+   "end": 57.29,
+   "pause_after": 0.0,
+   "chunk": 49,
+   "display": "сумма"
+  },
+  {
+   "i": 123,
+   "text": "на",
+   "start": 57.29,
+   "snapped": false,
+   "end": 57.43,
+   "pause_after": 0.0,
+   "chunk": 49,
+   "display": "на"
+  },
+  {
+   "i": 124,
+   "text": "ценнике?",
+   "start": 57.43,
+   "snapped": false,
+   "end": 57.965,
+   "pause_after": 0.195,
+   "chunk": 49,
+   "display": "ценнике?"
+  }
+ ],
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0.11,
+   "end": 0.97,
+   "words": [
+    0,
+    1
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ]
+   ],
+   "text": "Что будет",
+   "scale": 1.0
+  },
+  {
+   "i": 1,
+   "start": 0.97,
+   "end": 2.25,
+   "words": [
+    2,
+    3,
+    4
+   ],
+   "lines": [
+    [
+     2,
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "text": "если Путин умрёт?",
+   "scale": 1.0
+  },
+  {
+   "i": 2,
+   "start": 2.665,
+   "end": 4.11,
+   "words": [
+    5,
+    6,
+    7
+   ],
+   "lines": [
+    [
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "text": "Допустим, этой ночью",
+   "scale": 1.0
+  },
+  {
+   "i": 3,
+   "start": 4.595,
+   "end": 5.152,
+   "words": [
+    8,
+    9
+   ],
+   "lines": [
+    [
+     8,
+     9
+    ]
+   ],
+   "text": "Утром ты",
+   "scale": 1.0
+  },
+  {
+   "i": 4,
+   "start": 5.152,
+   "end": 6.125,
+   "words": [
+    10,
+    11
+   ],
+   "lines": [
+    [
+     10
+    ],
+    [
+     11
+    ]
+   ],
+   "text": "откроешь телефон",
+   "scale": 1.0
+  },
+  {
+   "i": 5,
+   "start": 6.38,
+   "end": 7.273,
+   "words": [
+    12,
+    13,
+    14
+   ],
+   "lines": [
+    [
+     12,
+     13,
+     14
+    ]
+   ],
+   "text": "В одном канале",
+   "scale": 1.0
+  },
+  {
+   "i": 6,
+   "start": 7.273,
+   "end": 8.475,
+   "words": [
+    15,
+    16,
+    17
+   ],
+   "lines": [
+    [
+     15
+    ],
+    [
+     16,
+     17
+    ]
+   ],
+   "text": "сообщение о смерти",
+   "scale": 1.0
+  },
+  {
+   "i": 7,
+   "start": 8.67,
+   "end": 10.2,
+   "words": [
+    18,
+    19,
+    20
+   ],
+   "lines": [
+    [
+     18,
+     19
+    ],
+    [
+     20
+    ]
+   ],
+   "text": "в другом — опровержение",
+   "scale": 1.0
+  },
+  {
+   "i": 8,
+   "start": 10.38,
+   "end": 11.534,
+   "words": [
+    21,
+    22
+   ],
+   "lines": [
+    [
+     21
+    ],
+    [
+     22
+    ]
+   ],
+   "text": "Официального заявления",
+   "scale": 1.0
+  },
+  {
+   "i": 9,
+   "start": 11.534,
+   "end": 12.085,
+   "words": [
+    23,
+    24
+   ],
+   "lines": [
+    [
+     23,
+     24
+    ]
+   ],
+   "text": "пока нет",
+   "scale": 1.0
+  },
+  {
+   "i": 10,
+   "start": 12.345,
+   "end": 13.615,
+   "words": [
+    25,
+    26,
+    27,
+    28
+   ],
+   "lines": [
+    [
+     25,
+     26,
+     27
+    ],
+    [
+     28
+    ]
+   ],
+   "text": "Но за закрытыми дверями",
+   "scale": 0.991
+  },
+  {
+   "i": 11,
+   "start": 13.615,
+   "end": 14.415,
+   "words": [
+    29,
+    30
+   ],
+   "lines": [
+    [
+     29,
+     30
+    ]
+   ],
+   "text": "главный вопрос",
+   "scale": 1.0
+  },
+  {
+   "i": 12,
+   "start": 14.415,
+   "end": 15.15,
+   "words": [
+    31,
+    32
+   ],
+   "lines": [
+    [
+     31,
+     32
+    ]
+   ],
+   "text": "уже другой",
+   "scale": 1.0
+  },
+  {
+   "i": 13,
+   "start": 15.405,
+   "end": 16.196,
+   "words": [
+    33,
+    34
+   ],
+   "lines": [
+    [
+     33,
+     34
+    ]
+   ],
+   "text": "Кто теперь",
+   "scale": 1.0
+  },
+  {
+   "i": 14,
+   "start": 16.196,
+   "end": 17.175,
+   "words": [
+    35,
+    36
+   ],
+   "lines": [
+    [
+     35,
+     36
+    ]
+   ],
+   "text": "отдаёт приказы?",
+   "scale": 0.993
+  },
+  {
+   "i": 15,
+   "start": 17.455,
+   "end": 18.376,
+   "words": [
+    37,
+    38
+   ],
+   "lines": [
+    [
+     37,
+     38
+    ]
+   ],
+   "text": "По Конституции",
+   "scale": 1.0
+  },
+  {
+   "i": 16,
+   "start": 18.376,
+   "end": 19.597,
+   "words": [
+    39,
+    40
+   ],
+   "lines": [
+    [
+     39
+    ],
+    [
+     40
+    ]
+   ],
+   "text": "обязанности президента",
+   "scale": 1.0
+  },
+  {
+   "i": 17,
+   "start": 19.597,
+   "end": 20.495,
+   "words": [
+    41,
+    42
+   ],
+   "lines": [
+    [
+     41
+    ],
+    [
+     42
+    ]
+   ],
+   "text": "временно исполняет",
+   "scale": 1.0
+  },
+  {
+   "i": 18,
+   "start": 20.585,
+   "end": 21.87,
+   "words": [
+    43,
+    44
+   ],
+   "lines": [
+    [
+     43
+    ],
+    [
+     44
+    ]
+   ],
+   "text": "председатель правительства",
+   "scale": 1.0
+  },
+  {
+   "i": 19,
+   "start": 22.07,
+   "end": 23.038,
+   "words": [
+    45,
+    46
+   ],
+   "lines": [
+    [
+     45
+    ],
+    [
+     46
+    ]
+   ],
+   "text": "Досрочные выборы",
+   "scale": 1.0
+  },
+  {
+   "i": 20,
+   "start": 23.038,
+   "end": 23.718,
+   "words": [
+    47,
+    48
+   ],
+   "lines": [
+    [
+     47,
+     48
+    ]
+   ],
+   "text": "должны пройти",
+   "scale": 1.0
+  },
+  {
+   "i": 21,
+   "start": 23.718,
+   "end": 25.05,
+   "words": [
+    49,
+    50,
+    51,
+    52
+   ],
+   "lines": [
+    [
+     49,
+     50
+    ],
+    [
+     51,
+     52
+    ]
+   ],
+   "text": "не позднее трёх месяцев",
+   "scale": 1.0
+  },
+  {
+   "i": 22,
+   "start": 25.335,
+   "end": 26.785,
+   "words": [
+    53,
+    54,
+    55
+   ],
+   "lines": [
+    [
+     53
+    ],
+    [
+     54,
+     55
+    ]
+   ],
+   "text": "Кажется, порядок понятен",
+   "scale": 0.998
+  },
+  {
+   "i": 23,
+   "start": 26.99,
+   "end": 28.4,
+   "words": [
+    56,
+    57,
+    58
+   ],
+   "lines": [
+    [
+     56,
+     57
+    ],
+    [
+     58
+    ]
+   ],
+   "text": "Но получить полномочия",
+   "scale": 1.0
+  },
+  {
+   "i": 24,
+   "start": 28.4,
+   "end": 29.6,
+   "words": [
+    59,
+    60,
+    61,
+    62
+   ],
+   "lines": [
+    [
+     59,
+     60,
+     61
+    ],
+    [
+     62
+    ]
+   ],
+   "text": "ещё не значит получить",
+   "scale": 1.0
+  },
+  {
+   "i": 25,
+   "start": 29.6,
+   "end": 30.645,
+   "words": [
+    63,
+    64
+   ],
+   "lines": [
+    [
+     63
+    ],
+    [
+     64
+    ]
+   ],
+   "text": "бесспорную власть",
+   "scale": 1.0
+  },
+  {
+   "i": 26,
+   "start": 30.87,
+   "end": 31.541,
+   "words": [
+    65,
+    66
+   ],
+   "lines": [
+    [
+     65,
+     66
+    ]
+   ],
+   "text": "Нужно, чтобы",
+   "scale": 1.0
+  },
+  {
+   "i": 27,
+   "start": 31.541,
+   "end": 32.401,
+   "words": [
+    67,
+    68
+   ],
+   "lines": [
+    [
+     67,
+     68
+    ]
+   ],
+   "text": "решения нового",
+   "scale": 1.0
+  },
+  {
+   "i": 28,
+   "start": 32.401,
+   "end": 33.865,
+   "words": [
+    69,
+    70
+   ],
+   "lines": [
+    [
+     69
+    ],
+    [
+     70
+    ]
+   ],
+   "text": "руководителя выполняли",
+   "scale": 1.0
+  },
+  {
+   "i": 29,
+   "start": 34.015,
+   "end": 35.262,
+   "words": [
+    71,
+    72,
+    73,
+    74
+   ],
+   "lines": [
+    [
+     71,
+     72
+    ],
+    [
+     73,
+     74
+    ]
+   ],
+   "text": "чтобы его признали те",
+   "scale": 1.0
+  },
+  {
+   "i": 30,
+   "start": 35.262,
+   "end": 36.042,
+   "words": [
+    75,
+    76
+   ],
+   "lines": [
+    [
+     75,
+     76
+    ]
+   ],
+   "text": "кто контролирует",
+   "scale": 0.96
+  },
+  {
+   "i": 31,
+   "start": 36.042,
+   "end": 37.163,
+   "words": [
+    77,
+    78
+   ],
+   "lines": [
+    [
+     77
+    ],
+    [
+     78
+    ]
+   ],
+   "text": "силовые структуры",
+   "scale": 1.0
+  },
+  {
+   "i": 32,
+   "start": 37.163,
+   "end": 38.215,
+   "words": [
+    79,
+    80
+   ],
+   "lines": [
+    [
+     79
+    ],
+    [
+     80
+    ]
+   ],
+   "text": "государственный аппарат",
+   "scale": 0.956
+  },
+  {
+   "i": 33,
+   "start": 38.3,
+   "end": 39.0,
+   "words": [
+    81,
+    82
+   ],
+   "lines": [
+    [
+     81,
+     82
+    ]
+   ],
+   "text": "и регионы",
+   "scale": 1.0
+  },
+  {
+   "i": 34,
+   "start": 39.205,
+   "end": 40.084,
+   "words": [
+    83,
+    84
+   ],
+   "lines": [
+    [
+     83,
+     84
+    ]
+   ],
+   "text": "Передача власти",
+   "scale": 1.0
+  },
+  {
+   "i": 35,
+   "start": 40.084,
+   "end": 41.324,
+   "words": [
+    85,
+    86,
+    87
+   ],
+   "lines": [
+    [
+     85,
+     86
+    ],
+    [
+     87
+    ]
+   ],
+   "text": "может пройти спокойно",
+   "scale": 1.0
+  },
+  {
+   "i": 36,
+   "start": 41.324,
+   "end": 42.024,
+   "words": [
+    88,
+    89
+   ],
+   "lines": [
+    [
+     88,
+     89
+    ]
+   ],
+   "text": "если ключевые",
+   "scale": 1.0
+  },
+  {
+   "i": 37,
+   "start": 42.024,
+   "end": 43.12,
+   "words": [
+    90,
+    91
+   ],
+   "lines": [
+    [
+     90
+    ],
+    [
+     91
+    ]
+   ],
+   "text": "группы договорятся",
+   "scale": 1.0
+  },
+  {
+   "i": 38,
+   "start": 43.295,
+   "end": 43.725,
+   "words": [
+    92,
+    93
+   ],
+   "lines": [
+    [
+     92,
+     93
+    ]
+   ],
+   "text": "Но если",
+   "scale": 1.0
+  },
+  {
+   "i": 39,
+   "start": 43.725,
+   "end": 44.76,
+   "words": [
+    94,
+    95
+   ],
+   "lines": [
+    [
+     94
+    ],
+    [
+     95
+    ]
+   ],
+   "text": "договорённости нет",
+   "scale": 1.0
+  },
+  {
+   "i": 40,
+   "start": 44.905,
+   "end": 46.546,
+   "words": [
+    96,
+    97,
+    98
+   ],
+   "lines": [
+    [
+     96
+    ],
+    [
+     97
+    ],
+    [
+     98
+    ]
+   ],
+   "text": "одного официального назначения",
+   "scale": 1.0
+  },
+  {
+   "i": 41,
+   "start": 46.546,
+   "end": 48.255,
+   "words": [
+    99,
+    100,
+    101
+   ],
+   "lines": [
+    [
+     99,
+     100
+    ],
+    [
+     101
+    ]
+   ],
+   "text": "может оказаться недостаточно",
+   "scale": 0.99
+  },
+  {
+   "i": 42,
+   "start": 48.575,
+   "end": 49.347,
+   "words": [
+    102,
+    103,
+    104
+   ],
+   "lines": [
+    [
+     102,
+     103,
+     104
+    ]
+   ],
+   "text": "И пока наверху",
+   "scale": 1.0
+  },
+  {
+   "i": 43,
+   "start": 49.347,
+   "end": 51.035,
+   "words": [
+    105,
+    106,
+    107
+   ],
+   "lines": [
+    [
+     105
+    ],
+    [
+     106,
+     107
+    ]
+   ],
+   "text": "выясняют, кто руководит",
+   "scale": 1.0
+  },
+  {
+   "i": 44,
+   "start": 51.13,
+   "end": 52.128,
+   "words": [
+    108,
+    109
+   ],
+   "lines": [
+    [
+     108
+    ],
+    [
+     109
+    ]
+   ],
+   "text": "ты просыпаешься",
+   "scale": 1.0
+  },
+  {
+   "i": 45,
+   "start": 52.128,
+   "end": 53.405,
+   "words": [
+    110,
+    111,
+    112,
+    113
+   ],
+   "lines": [
+    [
+     110,
+     111
+    ],
+    [
+     112,
+     113
+    ]
+   ],
+   "text": "и собираешься на работу",
+   "scale": 1.0
+  },
+  {
+   "i": 46,
+   "start": 53.645,
+   "end": 54.389,
+   "words": [
+    114,
+    115
+   ],
+   "lines": [
+    [
+     114,
+     115
+    ]
+   ],
+   "text": "Что изменится",
+   "scale": 1.0
+  },
+  {
+   "i": 47,
+   "start": 54.389,
+   "end": 55.305,
+   "words": [
+    116,
+    117,
+    118
+   ],
+   "lines": [
+    [
+     116,
+     117,
+     118
+    ]
+   ],
+   "text": "для тебя раньше",
+   "scale": 1.0
+  },
+  {
+   "i": 48,
+   "start": 55.435,
+   "end": 56.57,
+   "words": [
+    119,
+    120
+   ],
+   "lines": [
+    [
+     119
+    ],
+    [
+     120
+    ]
+   ],
+   "text": "фамилия президента",
+   "scale": 1.0
+  },
+  {
+   "i": 49,
+   "start": 56.655,
+   "end": 57.965,
+   "words": [
+    121,
+    122,
+    123,
+    124
+   ],
+   "lines": [
+    [
+     121,
+     122
+    ],
+    [
+     123,
+     124
+    ]
+   ],
+   "text": "или сумма на ценнике?",
+   "scale": 1.0
+  }
+ ],
+ "silences": [
+  [
+   1.27,
+   1.37
+  ],
+  [
+   2.25,
+   2.665
+  ],
+  [
+   3.29,
+   3.41
+  ],
+  [
+   4.11,
+   4.595
+  ],
+  [
+   6.125,
+   6.38
+  ],
+  [
+   8.475,
+   8.67
+  ],
+  [
+   9.255,
+   9.4
+  ],
+  [
+   10.2,
+   10.38
+  ],
+  [
+   12.085,
+   12.345
+  ],
+  [
+   15.15,
+   15.405
+  ],
+  [
+   15.465,
+   15.56
+  ],
+  [
+   15.855,
+   15.94
+  ],
+  [
+   17.175,
+   17.455
+  ],
+  [
+   20.495,
+   20.585
+  ],
+  [
+   21.87,
+   22.07
+  ],
+  [
+   25.05,
+   25.335
+  ],
+  [
+   26.785,
+   26.99
+  ],
+  [
+   29.12,
+   29.21
+  ],
+  [
+   30.645,
+   30.87
+  ],
+  [
+   33.865,
+   34.015
+  ],
+  [
+   38.215,
+   38.3
+  ],
+  [
+   39.0,
+   39.205
+  ],
+  [
+   43.12,
+   43.295
+  ],
+  [
+   44.76,
+   44.905
+  ],
+  [
+   48.255,
+   48.575
+  ],
+  [
+   51.035,
+   51.13
+  ],
+  [
+   53.405,
+   53.645
+  ],
+  [
+   55.305,
+   55.435
+  ],
+  [
+   56.57,
+   56.655
+  ],
+  [
+   57.965,
+   58.16
+  ]
+ ]
+}

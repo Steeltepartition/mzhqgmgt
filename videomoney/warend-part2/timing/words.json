@@ -1,0 +1,1641 @@
+{
+ "audio": "voiceover-warend-part2.mp3",
+ "duration": 39.6,
+ "fps": 30,
+ "status": "FORCED_ALIGNED",
+ "method": "CTC forced alignment (wav2vec2-xlsr-53-russian, cross-checked with MMS-300m), pause boundaries snapped to the energy envelope",
+ "words": [
+  {
+   "i": 0,
+   "text": "Они",
+   "start": 0.07,
+   "snapped": false,
+   "end": 0.29,
+   "pause_after": 0.0,
+   "chunk": 0,
+   "display": "Они"
+  },
+  {
+   "i": 1,
+   "text": "возвращаются.",
+   "start": 0.29,
+   "snapped": false,
+   "end": 1.235,
+   "pause_after": 0.38,
+   "chunk": 0,
+   "display": "возвращаются"
+  },
+  {
+   "i": 2,
+   "text": "Сотни",
+   "start": 1.615,
+   "snapped": true,
+   "end": 2.125,
+   "pause_after": 0.095,
+   "chunk": 1,
+   "display": "Сотни"
+  },
+  {
+   "i": 3,
+   "text": "тысяч.",
+   "start": 2.22,
+   "snapped": true,
+   "end": 2.67,
+   "pause_after": 0.345,
+   "chunk": 1,
+   "display": "тысяч"
+  },
+  {
+   "i": 4,
+   "text": "Одновременно.",
+   "start": 3.015,
+   "snapped": true,
+   "end": 3.815,
+   "pause_after": 0.41,
+   "chunk": 1,
+   "display": "Одновременно"
+  },
+  {
+   "i": 5,
+   "text": "Кто-то —",
+   "start": 4.225,
+   "snapped": true,
+   "end": 4.892,
+   "pause_after": 0.0,
+   "chunk": 2,
+   "display": "Кто-то —"
+  },
+  {
+   "i": 6,
+   "text": "к",
+   "start": 4.892,
+   "snapped": false,
+   "end": 4.973,
+   "pause_after": 0.0,
+   "chunk": 2,
+   "display": "к"
+  },
+  {
+   "i": 7,
+   "text": "жене",
+   "start": 4.973,
+   "snapped": false,
+   "end": 5.293,
+   "pause_after": 0.0,
+   "chunk": 2,
+   "display": "жене"
+  },
+  {
+   "i": 8,
+   "text": "и",
+   "start": 5.293,
+   "snapped": false,
+   "end": 5.373,
+   "pause_after": 0.0,
+   "chunk": 3,
+   "display": "и"
+  },
+  {
+   "i": 9,
+   "text": "детям.",
+   "start": 5.373,
+   "snapped": false,
+   "end": 5.86,
+   "pause_after": 0.295,
+   "chunk": 3,
+   "display": "детям"
+  },
+  {
+   "i": 10,
+   "text": "Кто-то —",
+   "start": 6.155,
+   "snapped": true,
+   "end": 6.713,
+   "pause_after": 0.0,
+   "chunk": 4,
+   "display": "Кто-то —"
+  },
+  {
+   "i": 11,
+   "text": "в",
+   "start": 6.713,
+   "snapped": false,
+   "end": 6.735,
+   "pause_after": 0.12,
+   "chunk": 4,
+   "display": "в"
+  },
+  {
+   "i": 12,
+   "text": "пустую",
+   "start": 6.855,
+   "snapped": true,
+   "end": 7.214,
+   "pause_after": 0.0,
+   "chunk": 4,
+   "display": "пустую"
+  },
+  {
+   "i": 13,
+   "text": "квартиру.",
+   "start": 7.214,
+   "snapped": false,
+   "end": 7.81,
+   "pause_after": 0.375,
+   "chunk": 4,
+   "display": "квартиру"
+  },
+  {
+   "i": 14,
+   "text": "А",
+   "start": 8.185,
+   "snapped": true,
+   "end": 8.294,
+   "pause_after": 0.0,
+   "chunk": 5,
+   "display": "А"
+  },
+  {
+   "i": 15,
+   "text": "кто-то —",
+   "start": 8.294,
+   "snapped": false,
+   "end": 8.854,
+   "pause_after": 0.0,
+   "chunk": 5,
+   "display": "кто-то —"
+  },
+  {
+   "i": 16,
+   "text": "в",
+   "start": 8.854,
+   "snapped": false,
+   "end": 8.935,
+   "pause_after": 0.0,
+   "chunk": 6,
+   "display": "в"
+  },
+  {
+   "i": 17,
+   "text": "тот",
+   "start": 8.935,
+   "snapped": false,
+   "end": 9.115,
+   "pause_after": 0.0,
+   "chunk": 6,
+   "display": "тот"
+  },
+  {
+   "i": 18,
+   "text": "же",
+   "start": 9.115,
+   "snapped": false,
+   "end": 9.235,
+   "pause_after": 0.0,
+   "chunk": 6,
+   "display": "же"
+  },
+  {
+   "i": 19,
+   "text": "подъезд,",
+   "start": 9.235,
+   "snapped": false,
+   "end": 9.675,
+   "pause_after": 0.0,
+   "chunk": 6,
+   "display": "подъезд"
+  },
+  {
+   "i": 20,
+   "text": "из",
+   "start": 9.675,
+   "snapped": false,
+   "end": 9.795,
+   "pause_after": 0.0,
+   "chunk": 7,
+   "display": "из"
+  },
+  {
+   "i": 21,
+   "text": "которого",
+   "start": 9.795,
+   "snapped": false,
+   "end": 10.255,
+   "pause_after": 0.0,
+   "chunk": 7,
+   "display": "которого"
+  },
+  {
+   "i": 22,
+   "text": "уходил",
+   "start": 10.255,
+   "snapped": false,
+   "end": 10.655,
+   "pause_after": 0.0,
+   "chunk": 7,
+   "display": "уходил"
+  },
+  {
+   "i": 23,
+   "text": "под",
+   "start": 10.655,
+   "snapped": false,
+   "end": 10.835,
+   "pause_after": 0.0,
+   "chunk": 8,
+   "display": "под"
+  },
+  {
+   "i": 24,
+   "text": "конвоем.",
+   "start": 10.835,
+   "snapped": false,
+   "end": 11.39,
+   "pause_after": 0.36,
+   "chunk": 8,
+   "display": "конвоем"
+  },
+  {
+   "i": 25,
+   "text": "На",
+   "start": 11.75,
+   "snapped": true,
+   "end": 11.876,
+   "pause_after": 0.0,
+   "chunk": 9,
+   "display": "На"
+  },
+  {
+   "i": 26,
+   "text": "фронте",
+   "start": 11.876,
+   "snapped": false,
+   "end": 12.236,
+   "pause_after": 0.0,
+   "chunk": 9,
+   "display": "фронте"
+  },
+  {
+   "i": 27,
+   "text": "платили",
+   "start": 12.236,
+   "snapped": false,
+   "end": 12.656,
+   "pause_after": 0.0,
+   "chunk": 9,
+   "display": "платили"
+  },
+  {
+   "i": 28,
+   "text": "в",
+   "start": 12.656,
+   "snapped": false,
+   "end": 12.756,
+   "pause_after": 0.0,
+   "chunk": 10,
+   "display": "в"
+  },
+  {
+   "i": 29,
+   "text": "три-четыре",
+   "start": 12.756,
+   "snapped": false,
+   "end": 13.357,
+   "pause_after": 0.0,
+   "chunk": 10,
+   "display": "три-четыре"
+  },
+  {
+   "i": 30,
+   "text": "раза",
+   "start": 13.357,
+   "snapped": false,
+   "end": 13.637,
+   "pause_after": 0.0,
+   "chunk": 11,
+   "display": "раза"
+  },
+  {
+   "i": 31,
+   "text": "больше.",
+   "start": 13.637,
+   "snapped": false,
+   "end": 14.165,
+   "pause_after": 0.2,
+   "chunk": 11,
+   "display": "больше"
+  },
+  {
+   "i": 32,
+   "text": "Дома",
+   "start": 14.365,
+   "snapped": true,
+   "end": 14.737,
+   "pause_after": 0.0,
+   "chunk": 12,
+   "display": "Дома"
+  },
+  {
+   "i": 33,
+   "text": "такой",
+   "start": 14.737,
+   "snapped": false,
+   "end": 14.978,
+   "pause_after": 0.0,
+   "chunk": 12,
+   "display": "такой"
+  },
+  {
+   "i": 34,
+   "text": "зарплаты",
+   "start": 14.978,
+   "snapped": false,
+   "end": 15.458,
+   "pause_after": 0.0,
+   "chunk": 13,
+   "display": "зарплаты"
+  },
+  {
+   "i": 35,
+   "text": "нет.",
+   "start": 15.458,
+   "snapped": false,
+   "end": 15.705,
+   "pause_after": 0.32,
+   "chunk": 13,
+   "display": "нет"
+  },
+  {
+   "i": 36,
+   "text": "Работа",
+   "start": 16.025,
+   "snapped": true,
+   "end": 16.418,
+   "pause_after": 0.0,
+   "chunk": 14,
+   "display": "Работа"
+  },
+  {
+   "i": 37,
+   "text": "уже",
+   "start": 16.418,
+   "snapped": false,
+   "end": 16.598,
+   "pause_after": 0.0,
+   "chunk": 14,
+   "display": "уже"
+  },
+  {
+   "i": 38,
+   "text": "занята.",
+   "start": 16.598,
+   "snapped": false,
+   "end": 17.17,
+   "pause_after": 0.145,
+   "chunk": 14,
+   "display": "занята"
+  },
+  {
+   "i": 39,
+   "text": "А",
+   "start": 17.315,
+   "snapped": true,
+   "end": 17.419,
+   "pause_after": 0.0,
+   "chunk": 15,
+   "display": "А"
+  },
+  {
+   "i": 40,
+   "text": "привычка",
+   "start": 17.419,
+   "snapped": false,
+   "end": 17.839,
+   "pause_after": 0.0,
+   "chunk": 15,
+   "display": "привычка"
+  },
+  {
+   "i": 41,
+   "text": "решать",
+   "start": 17.839,
+   "snapped": false,
+   "end": 18.119,
+   "pause_after": 0.0,
+   "chunk": 16,
+   "display": "решать"
+  },
+  {
+   "i": 42,
+   "text": "всё",
+   "start": 18.119,
+   "snapped": false,
+   "end": 18.439,
+   "pause_after": 0.0,
+   "chunk": 16,
+   "display": "всё"
+  },
+  {
+   "i": 43,
+   "text": "силой —",
+   "start": 18.439,
+   "snapped": false,
+   "end": 18.815,
+   "pause_after": 0.22,
+   "chunk": 17,
+   "display": "силой —"
+  },
+  {
+   "i": 44,
+   "text": "осталась.",
+   "start": 19.035,
+   "snapped": true,
+   "end": 19.65,
+   "pause_after": 0.36,
+   "chunk": 17,
+   "display": "осталась"
+  },
+  {
+   "i": 45,
+   "text": "Первые",
+   "start": 20.01,
+   "snapped": true,
+   "end": 20.36,
+   "pause_after": 0.0,
+   "chunk": 18,
+   "display": "Первые"
+  },
+  {
+   "i": 46,
+   "text": "драки",
+   "start": 20.36,
+   "snapped": false,
+   "end": 20.7,
+   "pause_after": 0.0,
+   "chunk": 18,
+   "display": "драки"
+  },
+  {
+   "i": 47,
+   "text": "появляются",
+   "start": 20.7,
+   "snapped": false,
+   "end": 21.301,
+   "pause_after": 0.0,
+   "chunk": 19,
+   "display": "появляются"
+  },
+  {
+   "i": 48,
+   "text": "уже",
+   "start": 21.301,
+   "snapped": false,
+   "end": 21.501,
+   "pause_after": 0.0,
+   "chunk": 19,
+   "display": "уже"
+  },
+  {
+   "i": 49,
+   "text": "через",
+   "start": 21.501,
+   "snapped": false,
+   "end": 21.801,
+   "pause_after": 0.0,
+   "chunk": 20,
+   "display": "через"
+  },
+  {
+   "i": 50,
+   "text": "неделю.",
+   "start": 21.801,
+   "snapped": false,
+   "end": 22.315,
+   "pause_after": 0.28,
+   "chunk": 20,
+   "display": "неделю"
+  },
+  {
+   "i": 51,
+   "text": "Потом —",
+   "start": 22.595,
+   "snapped": true,
+   "end": 23.065,
+   "pause_after": 0.075,
+   "chunk": 21,
+   "display": "Потом —"
+  },
+  {
+   "i": 52,
+   "text": "поножовщина.",
+   "start": 23.14,
+   "snapped": true,
+   "end": 23.885,
+   "pause_after": 0.285,
+   "chunk": 21,
+   "display": "поножовщина"
+  },
+  {
+   "i": 53,
+   "text": "Потом —",
+   "start": 24.17,
+   "snapped": true,
+   "end": 24.575,
+   "pause_after": 0.125,
+   "chunk": 22,
+   "display": "Потом —"
+  },
+  {
+   "i": 54,
+   "text": "выстрелы",
+   "start": 24.7,
+   "snapped": true,
+   "end": 25.203,
+   "pause_after": 0.0,
+   "chunk": 22,
+   "display": "выстрелы"
+  },
+  {
+   "i": 55,
+   "text": "во",
+   "start": 25.203,
+   "snapped": false,
+   "end": 25.303,
+   "pause_after": 0.0,
+   "chunk": 23,
+   "display": "во"
+  },
+  {
+   "i": 56,
+   "text": "дворах.",
+   "start": 25.303,
+   "snapped": false,
+   "end": 25.705,
+   "pause_after": 0.385,
+   "chunk": 23,
+   "display": "дворах"
+  },
+  {
+   "i": 57,
+   "text": "Полиция",
+   "start": 26.09,
+   "snapped": true,
+   "end": 26.523,
+   "pause_after": 0.0,
+   "chunk": 24,
+   "display": "Полиция"
+  },
+  {
+   "i": 58,
+   "text": "говорит,",
+   "start": 26.523,
+   "snapped": false,
+   "end": 26.904,
+   "pause_after": 0.0,
+   "chunk": 24,
+   "display": "говорит,"
+  },
+  {
+   "i": 59,
+   "text": "что",
+   "start": 26.904,
+   "snapped": false,
+   "end": 27.324,
+   "pause_after": 0.0,
+   "chunk": 24,
+   "display": "что"
+  },
+  {
+   "i": 60,
+   "text": "«ситуация",
+   "start": 27.324,
+   "snapped": false,
+   "end": 27.964,
+   "pause_after": 0.0,
+   "chunk": 25,
+   "display": "«ситуация"
+  },
+  {
+   "i": 61,
+   "text": "под",
+   "start": 27.964,
+   "snapped": false,
+   "end": 28.124,
+   "pause_after": 0.0,
+   "chunk": 25,
+   "display": "под"
+  },
+  {
+   "i": 62,
+   "text": "контролем».",
+   "start": 28.124,
+   "snapped": false,
+   "end": 28.815,
+   "pause_after": 0.195,
+   "chunk": 25,
+   "display": "контролем»"
+  },
+  {
+   "i": 63,
+   "text": "Но",
+   "start": 29.01,
+   "snapped": true,
+   "end": 29.15,
+   "pause_after": 0.135,
+   "chunk": 26,
+   "display": "Но"
+  },
+  {
+   "i": 64,
+   "text": "каждый",
+   "start": 29.285,
+   "snapped": true,
+   "end": 29.685,
+   "pause_after": 0.0,
+   "chunk": 26,
+   "display": "каждый"
+  },
+  {
+   "i": 65,
+   "text": "вечер",
+   "start": 29.685,
+   "snapped": false,
+   "end": 30.085,
+   "pause_after": 0.0,
+   "chunk": 26,
+   "display": "вечер"
+  },
+  {
+   "i": 66,
+   "text": "новости",
+   "start": 30.085,
+   "snapped": false,
+   "end": 30.505,
+   "pause_after": 0.0,
+   "chunk": 27,
+   "display": "новости"
+  },
+  {
+   "i": 67,
+   "text": "становятся",
+   "start": 30.505,
+   "snapped": false,
+   "end": 30.986,
+   "pause_after": 0.0,
+   "chunk": 27,
+   "display": "становятся"
+  },
+  {
+   "i": 68,
+   "text": "жёстче.",
+   "start": 30.986,
+   "snapped": false,
+   "end": 31.515,
+   "pause_after": 0.36,
+   "chunk": 27,
+   "display": "жёстче"
+  },
+  {
+   "i": 69,
+   "text": "И",
+   "start": 31.875,
+   "snapped": true,
+   "end": 32.026,
+   "pause_after": 0.0,
+   "chunk": 28,
+   "display": "И"
+  },
+  {
+   "i": 70,
+   "text": "самое",
+   "start": 32.026,
+   "snapped": false,
+   "end": 32.406,
+   "pause_after": 0.0,
+   "chunk": 28,
+   "display": "самое"
+  },
+  {
+   "i": 71,
+   "text": "страшное —",
+   "start": 32.406,
+   "snapped": false,
+   "end": 33.03,
+   "pause_after": 0.15,
+   "chunk": 28,
+   "display": "страшное —"
+  },
+  {
+   "i": 72,
+   "text": "никто",
+   "start": 33.18,
+   "snapped": true,
+   "end": 33.667,
+   "pause_after": 0.0,
+   "chunk": 29,
+   "display": "никто"
+  },
+  {
+   "i": 73,
+   "text": "не",
+   "start": 33.667,
+   "snapped": false,
+   "end": 33.807,
+   "pause_after": 0.0,
+   "chunk": 29,
+   "display": "не"
+  },
+  {
+   "i": 74,
+   "text": "знает,",
+   "start": 33.807,
+   "snapped": false,
+   "end": 34.187,
+   "pause_after": 0.0,
+   "chunk": 29,
+   "display": "знает"
+  },
+  {
+   "i": 75,
+   "text": "сколько",
+   "start": 34.187,
+   "snapped": false,
+   "end": 34.648,
+   "pause_after": 0.0,
+   "chunk": 30,
+   "display": "сколько"
+  },
+  {
+   "i": 76,
+   "text": "оружия",
+   "start": 34.648,
+   "snapped": false,
+   "end": 35.068,
+   "pause_after": 0.0,
+   "chunk": 30,
+   "display": "оружия"
+  },
+  {
+   "i": 77,
+   "text": "приехало",
+   "start": 35.068,
+   "snapped": false,
+   "end": 35.548,
+   "pause_after": 0.0,
+   "chunk": 30,
+   "display": "приехало"
+  },
+  {
+   "i": 78,
+   "text": "вместе",
+   "start": 35.548,
+   "snapped": false,
+   "end": 35.968,
+   "pause_after": 0.0,
+   "chunk": 31,
+   "display": "вместе"
+  },
+  {
+   "i": 79,
+   "text": "с",
+   "start": 35.968,
+   "snapped": false,
+   "end": 36.068,
+   "pause_after": 0.0,
+   "chunk": 31,
+   "display": "с"
+  },
+  {
+   "i": 80,
+   "text": "ними.",
+   "start": 36.068,
+   "snapped": false,
+   "end": 36.355,
+   "pause_after": 0.365,
+   "chunk": 31,
+   "display": "ними"
+  },
+  {
+   "i": 81,
+   "text": "«На",
+   "start": 36.72,
+   "snapped": true,
+   "end": 36.949,
+   "pause_after": 0.0,
+   "chunk": 32,
+   "display": "«На"
+  },
+  {
+   "i": 82,
+   "text": "память».",
+   "start": 36.949,
+   "snapped": false,
+   "end": 37.365,
+   "pause_after": 0.365,
+   "chunk": 32,
+   "display": "память»"
+  },
+  {
+   "i": 83,
+   "text": "Продолжение —",
+   "start": 37.73,
+   "snapped": true,
+   "end": 38.529,
+   "pause_after": 0.0,
+   "chunk": 33,
+   "display": "Продолжение —"
+  },
+  {
+   "i": 84,
+   "text": "в",
+   "start": 38.529,
+   "snapped": false,
+   "end": 38.61,
+   "pause_after": 0.0,
+   "chunk": 33,
+   "display": "в"
+  },
+  {
+   "i": 85,
+   "text": "третьей",
+   "start": 38.61,
+   "snapped": false,
+   "end": 38.99,
+   "pause_after": 0.0,
+   "chunk": 33,
+   "display": "третьей"
+  },
+  {
+   "i": 86,
+   "text": "части.",
+   "start": 38.99,
+   "snapped": false,
+   "end": 39.425,
+   "pause_after": 0.175,
+   "chunk": 33,
+   "display": "части"
+  }
+ ],
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0.07,
+   "end": 1.235,
+   "words": [
+    0,
+    1
+   ],
+   "lines": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ],
+   "text": "Они возвращаются",
+   "scale": 1.0
+  },
+  {
+   "i": 1,
+   "start": 1.615,
+   "end": 3.815,
+   "words": [
+    2,
+    3,
+    4
+   ],
+   "lines": [
+    [
+     2,
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "text": "Сотни тысяч Одновременно",
+   "scale": 1.0
+  },
+  {
+   "i": 2,
+   "start": 4.225,
+   "end": 5.293,
+   "words": [
+    5,
+    6,
+    7
+   ],
+   "lines": [
+    [
+     5,
+     6,
+     7
+    ]
+   ],
+   "text": "Кто-то — к жене",
+   "scale": 1.0
+  },
+  {
+   "i": 3,
+   "start": 5.293,
+   "end": 5.86,
+   "words": [
+    8,
+    9
+   ],
+   "lines": [
+    [
+     8,
+     9
+    ]
+   ],
+   "text": "и детям",
+   "scale": 1.0
+  },
+  {
+   "i": 4,
+   "start": 6.155,
+   "end": 7.81,
+   "words": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "lines": [
+    [
+     10,
+     11
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "text": "Кто-то — в пустую квартиру",
+   "scale": 0.996
+  },
+  {
+   "i": 5,
+   "start": 8.185,
+   "end": 8.854,
+   "words": [
+    14,
+    15
+   ],
+   "lines": [
+    [
+     14,
+     15
+    ]
+   ],
+   "text": "А кто-то —",
+   "scale": 1.0
+  },
+  {
+   "i": 6,
+   "start": 8.854,
+   "end": 9.675,
+   "words": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "lines": [
+    [
+     16,
+     17,
+     18,
+     19
+    ]
+   ],
+   "text": "в тот же подъезд",
+   "scale": 1.0
+  },
+  {
+   "i": 7,
+   "start": 9.675,
+   "end": 10.655,
+   "words": [
+    20,
+    21,
+    22
+   ],
+   "lines": [
+    [
+     20,
+     21
+    ],
+    [
+     22
+    ]
+   ],
+   "text": "из которого уходил",
+   "scale": 1.0
+  },
+  {
+   "i": 8,
+   "start": 10.655,
+   "end": 11.39,
+   "words": [
+    23,
+    24
+   ],
+   "lines": [
+    [
+     23,
+     24
+    ]
+   ],
+   "text": "под конвоем",
+   "scale": 1.0
+  },
+  {
+   "i": 9,
+   "start": 11.75,
+   "end": 12.656,
+   "words": [
+    25,
+    26,
+    27
+   ],
+   "lines": [
+    [
+     25,
+     26
+    ],
+    [
+     27
+    ]
+   ],
+   "text": "На фронте платили",
+   "scale": 1.0
+  },
+  {
+   "i": 10,
+   "start": 12.656,
+   "end": 13.357,
+   "words": [
+    28,
+    29
+   ],
+   "lines": [
+    [
+     28,
+     29
+    ]
+   ],
+   "text": "в три-четыре",
+   "scale": 1.0
+  },
+  {
+   "i": 11,
+   "start": 13.357,
+   "end": 14.165,
+   "words": [
+    30,
+    31
+   ],
+   "lines": [
+    [
+     30,
+     31
+    ]
+   ],
+   "text": "раза больше",
+   "scale": 1.0
+  },
+  {
+   "i": 12,
+   "start": 14.365,
+   "end": 14.978,
+   "words": [
+    32,
+    33
+   ],
+   "lines": [
+    [
+     32,
+     33
+    ]
+   ],
+   "text": "Дома такой",
+   "scale": 1.0
+  },
+  {
+   "i": 13,
+   "start": 14.978,
+   "end": 15.705,
+   "words": [
+    34,
+    35
+   ],
+   "lines": [
+    [
+     34,
+     35
+    ]
+   ],
+   "text": "зарплаты нет",
+   "scale": 1.0
+  },
+  {
+   "i": 14,
+   "start": 16.025,
+   "end": 17.17,
+   "words": [
+    36,
+    37,
+    38
+   ],
+   "lines": [
+    [
+     36
+    ],
+    [
+     37,
+     38
+    ]
+   ],
+   "text": "Работа уже занята",
+   "scale": 1.0
+  },
+  {
+   "i": 15,
+   "start": 17.315,
+   "end": 17.839,
+   "words": [
+    39,
+    40
+   ],
+   "lines": [
+    [
+     39,
+     40
+    ]
+   ],
+   "text": "А привычка",
+   "scale": 1.0
+  },
+  {
+   "i": 16,
+   "start": 17.839,
+   "end": 18.439,
+   "words": [
+    41,
+    42
+   ],
+   "lines": [
+    [
+     41,
+     42
+    ]
+   ],
+   "text": "решать всё",
+   "scale": 1.0
+  },
+  {
+   "i": 17,
+   "start": 18.439,
+   "end": 19.65,
+   "words": [
+    43,
+    44
+   ],
+   "lines": [
+    [
+     43,
+     44
+    ]
+   ],
+   "text": "силой — осталась",
+   "scale": 0.987
+  },
+  {
+   "i": 18,
+   "start": 20.01,
+   "end": 20.7,
+   "words": [
+    45,
+    46
+   ],
+   "lines": [
+    [
+     45,
+     46
+    ]
+   ],
+   "text": "Первые драки",
+   "scale": 1.0
+  },
+  {
+   "i": 19,
+   "start": 20.7,
+   "end": 21.501,
+   "words": [
+    47,
+    48
+   ],
+   "lines": [
+    [
+     47,
+     48
+    ]
+   ],
+   "text": "появляются уже",
+   "scale": 1.0
+  },
+  {
+   "i": 20,
+   "start": 21.501,
+   "end": 22.315,
+   "words": [
+    49,
+    50
+   ],
+   "lines": [
+    [
+     49,
+     50
+    ]
+   ],
+   "text": "через неделю",
+   "scale": 1.0
+  },
+  {
+   "i": 21,
+   "start": 22.595,
+   "end": 23.885,
+   "words": [
+    51,
+    52
+   ],
+   "lines": [
+    [
+     51
+    ],
+    [
+     52
+    ]
+   ],
+   "text": "Потом — поножовщина",
+   "scale": 1.0
+  },
+  {
+   "i": 22,
+   "start": 24.17,
+   "end": 25.203,
+   "words": [
+    53,
+    54
+   ],
+   "lines": [
+    [
+     53
+    ],
+    [
+     54
+    ]
+   ],
+   "text": "Потом — выстрелы",
+   "scale": 1.0
+  },
+  {
+   "i": 23,
+   "start": 25.203,
+   "end": 25.705,
+   "words": [
+    55,
+    56
+   ],
+   "lines": [
+    [
+     55,
+     56
+    ]
+   ],
+   "text": "во дворах",
+   "scale": 1.0
+  },
+  {
+   "i": 24,
+   "start": 26.09,
+   "end": 27.324,
+   "words": [
+    57,
+    58,
+    59
+   ],
+   "lines": [
+    [
+     57
+    ],
+    [
+     58,
+     59
+    ]
+   ],
+   "text": "Полиция говорит, что",
+   "scale": 1.0
+  },
+  {
+   "i": 25,
+   "start": 27.324,
+   "end": 28.815,
+   "words": [
+    60,
+    61,
+    62
+   ],
+   "lines": [
+    [
+     60,
+     61
+    ],
+    [
+     62
+    ]
+   ],
+   "text": "«ситуация под контролем»",
+   "scale": 1.0
+  },
+  {
+   "i": 26,
+   "start": 29.01,
+   "end": 30.085,
+   "words": [
+    63,
+    64,
+    65
+   ],
+   "lines": [
+    [
+     63,
+     64,
+     65
+    ]
+   ],
+   "text": "Но каждый вечер",
+   "scale": 0.972
+  },
+  {
+   "i": 27,
+   "start": 30.085,
+   "end": 31.515,
+   "words": [
+    66,
+    67,
+    68
+   ],
+   "lines": [
+    [
+     66
+    ],
+    [
+     67
+    ],
+    [
+     68
+    ]
+   ],
+   "text": "новости становятся жёстче",
+   "scale": 1.0
+  },
+  {
+   "i": 28,
+   "start": 31.875,
+   "end": 33.03,
+   "words": [
+    69,
+    70,
+    71
+   ],
+   "lines": [
+    [
+     69,
+     70
+    ],
+    [
+     71
+    ]
+   ],
+   "text": "И самое страшное —",
+   "scale": 1.0
+  },
+  {
+   "i": 29,
+   "start": 33.18,
+   "end": 34.187,
+   "words": [
+    72,
+    73,
+    74
+   ],
+   "lines": [
+    [
+     72,
+     73,
+     74
+    ]
+   ],
+   "text": "никто не знает",
+   "scale": 1.0
+  },
+  {
+   "i": 30,
+   "start": 34.187,
+   "end": 35.548,
+   "words": [
+    75,
+    76,
+    77
+   ],
+   "lines": [
+    [
+     75,
+     76
+    ],
+    [
+     77
+    ]
+   ],
+   "text": "сколько оружия приехало",
+   "scale": 1.0
+  },
+  {
+   "i": 31,
+   "start": 35.548,
+   "end": 36.355,
+   "words": [
+    78,
+    79,
+    80
+   ],
+   "lines": [
+    [
+     78,
+     79,
+     80
+    ]
+   ],
+   "text": "вместе с ними",
+   "scale": 1.0
+  },
+  {
+   "i": 32,
+   "start": 36.72,
+   "end": 37.365,
+   "words": [
+    81,
+    82
+   ],
+   "lines": [
+    [
+     81,
+     82
+    ]
+   ],
+   "text": "«На память»",
+   "scale": 1.0
+  },
+  {
+   "i": 33,
+   "start": 37.73,
+   "end": 39.425,
+   "words": [
+    83,
+    84,
+    85,
+    86
+   ],
+   "lines": [
+    [
+     83
+    ],
+    [
+     84,
+     85,
+     86
+    ]
+   ],
+   "text": "Продолжение — в третьей части",
+   "scale": 1.0
+  }
+ ],
+ "silences": [
+  [
+   1.235,
+   1.615
+  ],
+  [
+   2.125,
+   2.22
+  ],
+  [
+   2.67,
+   3.015
+  ],
+  [
+   3.815,
+   4.225
+  ],
+  [
+   5.86,
+   6.155
+  ],
+  [
+   6.735,
+   6.855
+  ],
+  [
+   7.81,
+   8.185
+  ],
+  [
+   11.39,
+   11.75
+  ],
+  [
+   14.165,
+   14.365
+  ],
+  [
+   15.705,
+   16.025
+  ],
+  [
+   17.17,
+   17.315
+  ],
+  [
+   18.815,
+   19.035
+  ],
+  [
+   19.205,
+   19.28
+  ],
+  [
+   19.65,
+   20.01
+  ],
+  [
+   22.315,
+   22.595
+  ],
+  [
+   23.065,
+   23.14
+  ],
+  [
+   23.885,
+   24.17
+  ],
+  [
+   24.245,
+   24.325
+  ],
+  [
+   24.575,
+   24.7
+  ],
+  [
+   25.705,
+   26.09
+  ],
+  [
+   28.815,
+   29.01
+  ],
+  [
+   29.15,
+   29.285
+  ],
+  [
+   31.515,
+   31.875
+  ],
+  [
+   33.03,
+   33.18
+  ],
+  [
+   33.425,
+   33.505
+  ],
+  [
+   36.355,
+   36.72
+  ],
+  [
+   37.365,
+   37.73
+  ],
+  [
+   39.425,
+   39.6
+  ]
+ ]
+}

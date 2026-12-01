@@ -1,0 +1,552 @@
+{
+ "style": "Flat Noir Grain",
+ "palette": {
+  "night": "#2e3347",
+  "wallDeep": "#354555",
+  "wall": "#556773",
+  "wallLight": "#697a84",
+  "wallGlow": "#7e8b92",
+  "shadow": "#334051",
+  "mauve": "#636775",
+  "mauveDeep": "#41465a",
+  "glassDeep": "#364d5f",
+  "glass": "#556f7c",
+  "glassLight": "#748c93",
+  "glassGlow": "#859a9e",
+  "inkDeep": "#070914",
+  "ink": "#121423",
+  "inkShade": "#1c1f31",
+  "inkLit": "#3a303b",
+  "accent": "#cd5538",
+  "accentShade": "#bf4a31",
+  "accentDark": "#993b28",
+  "accentDeep": "#6b2a1e",
+  "accentNight": "#58211a",
+  "cream": "#e7d2ab",
+  "creamWarm": "#ebcb9c",
+  "rim": "#c5964c",
+  "rimWarm": "#c06a2e",
+  "copper": "#b58a66",
+  "porcelainLight": "#bcbca8",
+  "porcelain": "#a5967c",
+  "porcelainShade": "#9c8f78",
+  "porcelainDeep": "#8d7e69",
+  "stoneLight": "#848881",
+  "stone": "#63605a",
+  "frame": "#45373e",
+  "frameDeep": "#24212c",
+  "frameShade": "#352b33",
+  "metal": "#26212c",
+  "metalLight": "#403741",
+  "panel": "#171b2a"
+ },
+ "added_colours": {
+  "captionActive": "#e2603c"
+ },
+ "png": "2x, transparent background",
+ "source": "remotion-template/src/art/part1 (components), remotion-template/src/part1/sprites.tsx (catalog)",
+ "part1_sprites": [
+  {
+   "name": "p1-arrow-dashed",
+   "svg": "svg/p1-arrow-dashed.svg",
+   "png": "png/p1-arrow-dashed.png",
+   "png_px": [
+    640,
+    140
+   ]
+  },
+  {
+   "name": "p1-badge-apparatus",
+   "svg": "svg/p1-badge-apparatus.svg",
+   "png": "png/p1-badge-apparatus.png",
+   "png_px": [
+    380,
+    380
+   ]
+  },
+  {
+   "name": "p1-badge-check",
+   "svg": "svg/p1-badge-check.svg",
+   "png": "png/p1-badge-check.png",
+   "png_px": [
+    380,
+    380
+   ]
+  },
+  {
+   "name": "p1-badge-cross",
+   "svg": "svg/p1-badge-cross.svg",
+   "png": "png/p1-badge-cross.png",
+   "png_px": [
+    240,
+    240
+   ]
+  },
+  {
+   "name": "p1-badge-forces",
+   "svg": "svg/p1-badge-forces.svg",
+   "png": "png/p1-badge-forces.png",
+   "png_px": [
+    380,
+    380
+   ]
+  },
+  {
+   "name": "p1-badge-regions",
+   "svg": "svg/p1-badge-regions.svg",
+   "png": "png/p1-badge-regions.png",
+   "png_px": [
+    380,
+    380
+   ]
+  },
+  {
+   "name": "p1-balance",
+   "svg": "svg/p1-balance.svg",
+   "png": "png/p1-balance.png",
+   "png_px": [
+    1520,
+    1760
+   ]
+  },
+  {
+   "name": "p1-ballot-box",
+   "svg": "svg/p1-ballot-box.svg",
+   "png": "png/p1-ballot-box.png",
+   "png_px": [
+    620,
+    600
+   ]
+  },
+  {
+   "name": "p1-ballot",
+   "svg": "svg/p1-ballot.svg",
+   "png": "png/p1-ballot.png",
+   "png_px": [
+    280,
+    340
+   ]
+  },
+  {
+   "name": "p1-briefcase",
+   "svg": "svg/p1-briefcase.svg",
+   "png": "png/p1-briefcase.png",
+   "png_px": [
+    340,
+    300
+   ]
+  },
+  {
+   "name": "p1-bubble-typing",
+   "svg": "svg/p1-bubble-typing.svg",
+   "png": "png/p1-bubble-typing.png",
+   "png_px": [
+    940,
+    640
+   ]
+  },
+  {
+   "name": "p1-calendar-1",
+   "svg": "svg/p1-calendar-1.svg",
+   "png": "png/p1-calendar-1.png",
+   "png_px": [
+    460,
+    540
+   ]
+  },
+  {
+   "name": "p1-calendar-2",
+   "svg": "svg/p1-calendar-2.svg",
+   "png": "png/p1-calendar-2.png",
+   "png_px": [
+    460,
+    540
+   ]
+  },
+  {
+   "name": "p1-calendar-3-deadline",
+   "svg": "svg/p1-calendar-3-deadline.svg",
+   "png": "png/p1-calendar-3-deadline.png",
+   "png_px": [
+    460,
+    540
+   ]
+  },
+  {
+   "name": "p1-chair",
+   "svg": "svg/p1-chair.svg",
+   "png": "png/p1-chair.png",
+   "png_px": [
+    760,
+    1112
+   ]
+  },
+  {
+   "name": "p1-city",
+   "svg": "svg/p1-city.svg",
+   "png": "png/p1-city.png",
+   "png_px": [
+    2320,
+    1460
+   ]
+  },
+  {
+   "name": "p1-constitution",
+   "svg": "svg/p1-constitution.svg",
+   "png": "png/p1-constitution.png",
+   "png_px": [
+    560,
+    720
+   ]
+  },
+  {
+   "name": "p1-desk",
+   "svg": "svg/p1-desk.svg",
+   "png": "png/p1-desk.png",
+   "png_px": [
+    1800,
+    560
+   ]
+  },
+  {
+   "name": "p1-doors-ajar",
+   "svg": "svg/p1-doors-ajar.svg",
+   "png": "png/p1-doors-ajar.png",
+   "png_px": [
+    1360,
+    2220
+   ]
+  },
+  {
+   "name": "p1-doors-shut",
+   "svg": "svg/p1-doors-shut.svg",
+   "png": "png/p1-doors-shut.png",
+   "png_px": [
+    1360,
+    1800
+   ]
+  },
+  {
+   "name": "p1-flag",
+   "svg": "svg/p1-flag.svg",
+   "png": "png/p1-flag.png",
+   "png_px": [
+    580,
+    1680
+   ]
+  },
+  {
+   "name": "p1-forearm-fist",
+   "svg": "svg/p1-forearm-fist.svg",
+   "png": "png/p1-forearm-fist.png",
+   "png_px": [
+    1320,
+    300
+   ]
+  },
+  {
+   "name": "p1-forearm-open",
+   "svg": "svg/p1-forearm-open.svg",
+   "png": "png/p1-forearm-open.png",
+   "png_px": [
+    1380,
+    300
+   ]
+  },
+  {
+   "name": "p1-hourglass",
+   "svg": "svg/p1-hourglass.svg",
+   "png": "png/p1-hourglass.png",
+   "png_px": [
+    248,
+    388
+   ]
+  },
+  {
+   "name": "p1-icon-apparatus",
+   "svg": "svg/p1-icon-apparatus.svg",
+   "png": "png/p1-icon-apparatus.png",
+   "png_px": [
+    400,
+    360
+   ]
+  },
+  {
+   "name": "p1-icon-forces",
+   "svg": "svg/p1-icon-forces.svg",
+   "png": "png/p1-icon-forces.png",
+   "png_px": [
+    300,
+    340
+   ]
+  },
+  {
+   "name": "p1-icon-regions",
+   "svg": "svg/p1-icon-regions.svg",
+   "png": "png/p1-icon-regions.png",
+   "png_px": [
+    400,
+    260
+   ]
+  },
+  {
+   "name": "p1-key",
+   "svg": "svg/p1-key.svg",
+   "png": "png/p1-key.png",
+   "png_px": [
+    500,
+    220
+   ]
+  },
+  {
+   "name": "p1-kremlin-tower",
+   "svg": "svg/p1-kremlin-tower.svg",
+   "png": "png/p1-kremlin-tower.png",
+   "png_px": [
+    500,
+    2100
+   ]
+  },
+  {
+   "name": "p1-kremlin-wall",
+   "svg": "svg/p1-kremlin-wall.svg",
+   "png": "png/p1-kremlin-wall.png",
+   "png_px": [
+    1336,
+    524
+   ]
+  },
+  {
+   "name": "p1-lectern",
+   "svg": "svg/p1-lectern.svg",
+   "png": "png/p1-lectern.png",
+   "png_px": [
+    680,
+    1040
+   ]
+  },
+  {
+   "name": "p1-metro-sign",
+   "svg": "svg/p1-metro-sign.svg",
+   "png": "png/p1-metro-sign.png",
+   "png_px": [
+    440,
+    1500
+   ]
+  },
+  {
+   "name": "p1-moon",
+   "svg": "svg/p1-moon.svg",
+   "png": "png/p1-moon.png",
+   "png_px": [
+    280,
+    280
+   ]
+  },
+  {
+   "name": "p1-nameplate",
+   "svg": "svg/p1-nameplate.svg",
+   "png": "png/p1-nameplate.png",
+   "png_px": [
+    640,
+    180
+   ]
+  },
+  {
+   "name": "p1-not-equal",
+   "svg": "svg/p1-not-equal.svg",
+   "png": "png/p1-not-equal.png",
+   "png_px": [
+    440,
+    480
+   ]
+  },
+  {
+   "name": "p1-official",
+   "svg": "svg/p1-official.svg",
+   "png": "png/p1-official.png",
+   "png_px": [
+    880,
+    1840
+   ]
+  },
+  {
+   "name": "p1-palace-argument",
+   "svg": "svg/p1-palace-argument.svg",
+   "png": "png/p1-palace-argument.png",
+   "png_px": [
+    800,
+    920
+   ]
+  },
+  {
+   "name": "p1-palace-dark",
+   "svg": "svg/p1-palace-dark.svg",
+   "png": "png/p1-palace-dark.png",
+   "png_px": [
+    800,
+    920
+   ]
+  },
+  {
+   "name": "p1-palace-lit",
+   "svg": "svg/p1-palace-lit.svg",
+   "png": "png/p1-palace-lit.png",
+   "png_px": [
+    800,
+    920
+   ]
+  },
+  {
+   "name": "p1-phone-hand",
+   "svg": "svg/p1-phone-hand.svg",
+   "png": "png/p1-phone-hand.png",
+   "png_px": [
+    232,
+    392
+   ]
+  },
+  {
+   "name": "p1-phone-messenger",
+   "svg": "svg/p1-phone-messenger.svg",
+   "png": "png/p1-phone-messenger.png",
+   "png_px": [
+    1520,
+    2740
+   ]
+  },
+  {
+   "name": "p1-portrait",
+   "svg": "svg/p1-portrait.svg",
+   "png": "png/p1-portrait.png",
+   "png_px": [
+    640,
+    800
+   ]
+  },
+  {
+   "name": "p1-post-denial",
+   "svg": "svg/p1-post-denial.svg",
+   "png": "png/p1-post-denial.png",
+   "png_px": [
+    1280,
+    680
+   ]
+  },
+  {
+   "name": "p1-post-urgent",
+   "svg": "svg/p1-post-urgent.svg",
+   "png": "png/p1-post-urgent.png",
+   "png_px": [
+    1280,
+    680
+   ]
+  },
+  {
+   "name": "p1-price-tag",
+   "svg": "svg/p1-price-tag.svg",
+   "png": "png/p1-price-tag.png",
+   "png_px": [
+    700,
+    1140
+   ]
+  },
+  {
+   "name": "p1-question-accent",
+   "svg": "svg/p1-question-accent.svg",
+   "png": "png/p1-question-accent.png",
+   "png_px": [
+    600,
+    920
+   ]
+  },
+  {
+   "name": "p1-question",
+   "svg": "svg/p1-question.svg",
+   "png": "png/p1-question.png",
+   "png_px": [
+    600,
+    920
+   ]
+  },
+  {
+   "name": "p1-sheet-decision",
+   "svg": "svg/p1-sheet-decision.svg",
+   "png": "png/p1-sheet-decision.png",
+   "png_px": [
+    540,
+    680
+   ]
+  },
+  {
+   "name": "p1-sheet-decree",
+   "svg": "svg/p1-sheet-decree.svg",
+   "png": "png/p1-sheet-decree.png",
+   "png_px": [
+    540,
+    680
+   ]
+  },
+  {
+   "name": "p1-sheet-order",
+   "svg": "svg/p1-sheet-order.svg",
+   "png": "png/p1-sheet-order.png",
+   "png_px": [
+    540,
+    680
+   ]
+  },
+  {
+   "name": "p1-sheet-powers",
+   "svg": "svg/p1-sheet-powers.svg",
+   "png": "png/p1-sheet-powers.png",
+   "png_px": [
+    540,
+    680
+   ]
+  },
+  {
+   "name": "p1-weight",
+   "svg": "svg/p1-weight.svg",
+   "png": "png/p1-weight.png",
+   "png_px": [
+    260,
+    272
+   ]
+  },
+  {
+   "name": "p1-window-morning",
+   "svg": "svg/p1-window-morning.svg",
+   "png": "png/p1-window-morning.png",
+   "png_px": [
+    800,
+    840
+   ]
+  }
+ ],
+ "earlier_sprites": [
+  "bank",
+  "chain",
+  "chair",
+  "chart",
+  "city",
+  "clock",
+  "contract",
+  "currency",
+  "curve",
+  "desk",
+  "forward",
+  "mandate",
+  "metro",
+  "metro-sign",
+  "official",
+  "phone",
+  "podium",
+  "price",
+  "question",
+  "ruble",
+  "shop",
+  "tank",
+  "wallet"
+ ]
+}

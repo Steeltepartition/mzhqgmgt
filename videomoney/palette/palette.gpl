@@ -1,0 +1,42 @@
+GIMP Palette
+Name: Flat Noir Grain
+Columns: 8
+#
+ 46  51  71	night
+ 53  69  85	wallDeep
+ 85 103 115	wall
+105 122 132	wallLight
+126 139 146	wallGlow
+ 51  64  81	shadow
+ 99 103 117	mauve
+ 65  70  90	mauveDeep
+ 54  77  95	glassDeep
+ 85 111 124	glass
+116 140 147	glassLight
+133 154 158	glassGlow
+  7   9  20	inkDeep
+ 18  20  35	ink
+ 28  31  49	inkShade
+ 58  48  59	inkLit
+205  85  56	accent
+191  74  49	accentShade
+153  59  40	accentDark
+107  42  30	accentDeep
+ 88  33  26	accentNight
+231 210 171	cream
+235 203 156	creamWarm
+197 150  76	rim
+192 106  46	rimWarm
+181 138 102	copper
+188 188 168	porcelainLight
+165 150 124	porcelain
+156 143 120	porcelainShade
+141 126 105	porcelainDeep
+132 136 129	stoneLight
+ 99  96  90	stone
+ 69  55  62	frame
+ 36  33  44	frameDeep
+ 53  43  51	frameShade
+ 38  33  44	metal
+ 64  55  65	metalLight
+ 23  27  42	panel

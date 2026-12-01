@@ -1,0 +1,270 @@
+{
+ "style": "Flat Noir Grain",
+ "count": 33,
+ "sprites": [
+  {
+   "name": "we1-bystander",
+   "png": "png/we1-bystander.png",
+   "svg": "svg/we1-bystander.svg",
+   "width": 100,
+   "height": 190,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-calendar-day-1",
+   "png": "png/we1-calendar-day-1.png",
+   "svg": "svg/we1-calendar-day-1.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-calendar-day-2",
+   "png": "png/we1-calendar-day-2.png",
+   "svg": "svg/we1-calendar-day-2.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-calendar-day-3",
+   "png": "png/we1-calendar-day-3.png",
+   "svg": "svg/we1-calendar-day-3.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-calendar-tomorrow",
+   "png": "png/we1-calendar-tomorrow.png",
+   "svg": "svg/we1-calendar-tomorrow.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-calendar-year",
+   "png": "png/we1-calendar-year.png",
+   "svg": "svg/we1-calendar-year.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-carriage-door",
+   "png": "png/we1-carriage-door.png",
+   "svg": "svg/we1-carriage-door.svg",
+   "width": 400,
+   "height": 610,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-city-dark",
+   "png": "png/we1-city-dark.png",
+   "svg": "svg/we1-city-dark.svg",
+   "width": 1080,
+   "height": 790,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-city-lit",
+   "png": "png/we1-city-lit.png",
+   "svg": "svg/we1-city-lit.svg",
+   "width": 1080,
+   "height": 790,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-firework",
+   "png": "png/we1-firework.png",
+   "svg": "svg/we1-firework.svg",
+   "width": 330,
+   "height": 330,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-flat-door",
+   "png": "png/we1-flat-door.png",
+   "svg": "svg/we1-flat-door.svg",
+   "width": 460,
+   "height": 950,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-helmet",
+   "png": "png/we1-helmet.png",
+   "svg": "svg/we1-helmet.svg",
+   "width": 250,
+   "height": 150,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-icon-soldier",
+   "png": "png/we1-icon-soldier.png",
+   "svg": "svg/we1-icon-soldier.svg",
+   "width": 130,
+   "height": 130,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-icon-train",
+   "png": "png/we1-icon-train.png",
+   "svg": "svg/we1-icon-train.svg",
+   "width": 130,
+   "height": 140,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-panel-house-open",
+   "png": "png/we1-panel-house-open.png",
+   "svg": "svg/we1-panel-house-open.svg",
+   "width": 820,
+   "height": 1010,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-panel-house",
+   "png": "png/we1-panel-house.png",
+   "svg": "svg/we1-panel-house.svg",
+   "width": 820,
+   "height": 1010,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-phone-call",
+   "png": "png/we1-phone-call.png",
+   "svg": "svg/we1-phone-call.svg",
+   "width": 760,
+   "height": 1380,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-platform-lamp",
+   "png": "png/we1-platform-lamp.png",
+   "svg": "svg/we1-platform-lamp.svg",
+   "width": 480,
+   "height": 740,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-returnee-back",
+   "png": "png/we1-returnee-back.png",
+   "svg": "svg/we1-returnee-back.svg",
+   "width": 440,
+   "height": 920,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-returnee-front",
+   "png": "png/we1-returnee-front.png",
+   "svg": "svg/we1-returnee-front.svg",
+   "width": 440,
+   "height": 920,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-seal",
+   "png": "png/we1-seal.png",
+   "svg": "svg/we1-seal.svg",
+   "width": 136,
+   "height": 136,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-sheet-decree-stamped",
+   "png": "png/we1-sheet-decree-stamped.png",
+   "svg": "svg/we1-sheet-decree-stamped.svg",
+   "width": 270,
+   "height": 340,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-smoke",
+   "png": "png/we1-smoke.png",
+   "svg": "svg/we1-smoke.svg",
+   "width": 260,
+   "height": 480,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-soldier",
+   "png": "png/we1-soldier.png",
+   "svg": "svg/we1-soldier.svg",
+   "width": 440,
+   "height": 920,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-stamp",
+   "png": "png/we1-stamp.png",
+   "svg": "svg/we1-stamp.svg",
+   "width": 170,
+   "height": 260,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-station",
+   "png": "png/we1-station.png",
+   "svg": "svg/we1-station.svg",
+   "width": 920,
+   "height": 630,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-tank-gun-down",
+   "png": "png/we1-tank-gun-down.png",
+   "svg": "svg/we1-tank-gun-down.svg",
+   "width": 700,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-tank",
+   "png": "png/we1-tank.png",
+   "svg": "svg/we1-tank.svg",
+   "width": 700,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-tear",
+   "png": "png/we1-tear.png",
+   "svg": "svg/we1-tear.svg",
+   "width": 30,
+   "height": 40,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-train",
+   "png": "png/we1-train.png",
+   "svg": "svg/we1-train.svg",
+   "width": 1200,
+   "height": 170,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-window-bars",
+   "png": "png/we1-window-bars.png",
+   "svg": "svg/we1-window-bars.svg",
+   "width": 300,
+   "height": 350,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-window-dark",
+   "png": "png/we1-window-dark.png",
+   "svg": "svg/we1-window-dark.svg",
+   "width": 300,
+   "height": 350,
+   "pngScale": 2
+  },
+  {
+   "name": "we1-window-soldier",
+   "png": "png/we1-window-soldier.png",
+   "svg": "svg/we1-window-soldier.svg",
+   "width": 300,
+   "height": 350,
+   "pngScale": 2
+  }
+ ]
+}

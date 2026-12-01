@@ -1,0 +1,182 @@
+{
+ "style": "Flat Noir Grain",
+ "count": 22,
+ "sprites": [
+  {
+   "name": "we2-arm-fist",
+   "png": "png/we2-arm-fist.png",
+   "svg": "svg/we2-arm-fist.svg",
+   "width": 700,
+   "height": 140,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-arm-open",
+   "png": "png/we2-arm-open.png",
+   "svg": "svg/we2-arm-open.svg",
+   "width": 700,
+   "height": 140,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-bulb",
+   "png": "png/we2-bulb.png",
+   "svg": "svg/we2-bulb.svg",
+   "width": 400,
+   "height": 660,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-calendar-week",
+   "png": "png/we2-calendar-week.png",
+   "svg": "svg/we2-calendar-week.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-cash-front",
+   "png": "png/we2-cash-front.png",
+   "svg": "svg/we2-cash-front.svg",
+   "width": 210,
+   "height": 340,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-cash-home",
+   "png": "png/we2-cash-home.png",
+   "svg": "svg/we2-cash-home.svg",
+   "width": 210,
+   "height": 100,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-doorway-family",
+   "png": "png/we2-doorway-family.png",
+   "svg": "svg/we2-doorway-family.svg",
+   "width": 600,
+   "height": 1050,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-doorway-open",
+   "png": "png/we2-doorway-open.png",
+   "svg": "svg/we2-doorway-open.svg",
+   "width": 600,
+   "height": 1050,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-duffel-bag-xray",
+   "png": "png/we2-duffel-bag-xray.png",
+   "svg": "svg/we2-duffel-bag-xray.svg",
+   "width": 260,
+   "height": 184,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-duffel-bag",
+   "png": "png/we2-duffel-bag.png",
+   "svg": "svg/we2-duffel-bag.svg",
+   "width": 260,
+   "height": 184,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-entrance",
+   "png": "png/we2-entrance.png",
+   "svg": "svg/we2-entrance.svg",
+   "width": 640,
+   "height": 740,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-grenade",
+   "png": "png/we2-grenade.png",
+   "svg": "svg/we2-grenade.svg",
+   "width": 120,
+   "height": 160,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-impact",
+   "png": "png/we2-impact.png",
+   "svg": "svg/we2-impact.svg",
+   "width": 200,
+   "height": 200,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-knife",
+   "png": "png/we2-knife.png",
+   "svg": "svg/we2-knife.svg",
+   "width": 480,
+   "height": 80,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-magazine",
+   "png": "png/we2-magazine.png",
+   "svg": "svg/we2-magazine.svg",
+   "width": 76,
+   "height": 140,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-pistol",
+   "png": "png/we2-pistol.png",
+   "svg": "svg/we2-pistol.svg",
+   "width": 200,
+   "height": 140,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-police-cap",
+   "png": "png/we2-police-cap.png",
+   "svg": "svg/we2-police-cap.svg",
+   "width": 290,
+   "height": 160,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-policeman",
+   "png": "png/we2-policeman.png",
+   "svg": "svg/we2-policeman.svg",
+   "width": 440,
+   "height": 940,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-shelf",
+   "png": "png/we2-shelf.png",
+   "svg": "svg/we2-shelf.svg",
+   "width": 900,
+   "height": 136,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-soldier-back",
+   "png": "png/we2-soldier-back.png",
+   "svg": "svg/we2-soldier-back.svg",
+   "width": 440,
+   "height": 920,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-tag-souvenir",
+   "png": "png/we2-tag-souvenir.png",
+   "svg": "svg/we2-tag-souvenir.svg",
+   "width": 340,
+   "height": 170,
+   "pngScale": 2
+  },
+  {
+   "name": "we2-tv",
+   "png": "png/we2-tv.png",
+   "svg": "svg/we2-tv.svg",
+   "width": 860,
+   "height": 560,
+   "pngScale": 2
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "status": "FINAL",
+ "master": {
+  "file": "part1_1080x1920.mp4",
+  "bytes": 49266958,
+  "megabytes": 49.3,
+  "duration": 58.2,
+  "video": {
+   "codec": "h264",
+   "profile": "High",
+   "level": 42,
+   "width": 1080,
+   "height": 1920,
+   "fps": "30/1",
+   "frames": 1746,
+   "pix_fmt": "yuv420p",
+   "color_space": "bt709",
+   "kbps": 6603
+  },
+  "audio": {
+   "codec": "aac",
+   "sample_rate": "48000",
+   "channels": 2,
+   "kbps": 160,
+   "duration": 58.16
+  }
+ },
+ "sound": {
+  "offset_ms": 0.0,
+  "correlation": 0.9996,
+  "meaning": "offset of the film's sound track against the supplied voiceover"
+ },
+ "karaoke": {
+  "frames_read": 1746,
+  "words": 125,
+  "words_located": 125,
+  "not_located": [],
+  "frame_exact": 125,
+  "picture_minus_sound_ms": {
+   "mean": -12.3,
+   "min": -30.0,
+   "max": 3.0
+  },
+  "note": "negative = the highlight appears before the sound; one frame is 33.3 ms"
+ },
+ "captions": {
+  "chunks": 50,
+  "words_per_chunk": [
+   2,
+   4
+  ],
+  "lines_per_chunk": {
+   "1": 20,
+   "2": 29,
+   "3": 1
+  },
+  "frames_measured": 125,
+  "caption_bounds_px": {
+   "left": 124,
+   "top": 1172,
+   "right": 920,
+   "bottom": 1404
+  },
+  "margins_px": {
+   "left": 124,
+   "top": 1172,
+   "right": 160,
+   "bottom": 516
+  },
+  "widest_line_px": 792,
+  "widest_at_frame": 1117,
+  "includes": "letters, 6.5 px outline, offset shadow and the active-word pop"
+ },
+ "alignment": {
+  "words": 125,
+  "models": [
+   "jonatasgrosman/wav2vec2-large-xlsr-53-russian",
+   "MahmoudAshraf/mms-300m-1130-forced-aligner"
+  ],
+  "largest_disagreement_s": {
+   "word_start": 0.04,
+   "word_end": 0.06
+  },
+  "snapped_to_pause_edge": 27,
+  "chunk_slice_decode_similarity": {
+   "min": 0.923,
+   "mean": 0.99,
+   "source": "tools/04_verify_chunks.py"
+  }
+ },
+ "grain": {
+  "rendered_sigma": 3.47,
+  "master_sigma": [
+   2.92,
+   3.02
+  ],
+  "kept": [
+   0.84,
+   0.87
+  ],
+  "source": "tools/grain_check.py"
+ },
+ "voiceover_loudness": {
+  "integrated_lufs": -14.3,
+  "true_peak_dbtp": -0.7,
+  "gain_applied_db": 0
+ }
+}

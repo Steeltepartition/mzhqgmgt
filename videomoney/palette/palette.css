@@ -1,0 +1,47 @@
+/* Flat Noir Grain palette. Same values as remotion-template/src/theme.ts */
+:root {
+  /* Стены и воздух */
+  --fn-night: #2e3347;
+  --fn-wall-deep: #354555;
+  --fn-wall: #556773;
+  --fn-wall-light: #697a84;
+  --fn-wall-glow: #7e8b92;
+  --fn-shadow: #334051;
+  --fn-mauve: #636775;
+  --fn-mauve-deep: #41465a;
+  /* Стекло и холодный свет */
+  --fn-glass-deep: #364d5f;
+  --fn-glass: #556f7c;
+  --fn-glass-light: #748c93;
+  --fn-glass-glow: #859a9e;
+  /* Персонаж: «чернила» */
+  --fn-ink-deep: #070914;
+  --fn-ink: #121423;
+  --fn-ink-shade: #1c1f31;
+  --fn-ink-lit: #3a303b;
+  /* Единственный тёплый акцент */
+  --fn-accent: #cd5538;
+  --fn-accent-shade: #bf4a31;
+  --fn-accent-dark: #993b28;
+  --fn-accent-deep: #6b2a1e;
+  --fn-accent-night: #58211a;
+  /* Свет и мелкие детали */
+  --fn-cream: #e7d2ab;
+  --fn-cream-warm: #ebcb9c;
+  --fn-rim: #c5964c;
+  --fn-rim-warm: #c06a2e;
+  --fn-copper: #b58a66;
+  /* Предметы */
+  --fn-porcelain-light: #bcbca8;
+  --fn-porcelain: #a5967c;
+  --fn-porcelain-shade: #9c8f78;
+  --fn-porcelain-deep: #8d7e69;
+  --fn-stone-light: #848881;
+  --fn-stone: #63605a;
+  --fn-frame: #45373e;
+  --fn-frame-deep: #24212c;
+  --fn-frame-shade: #352b33;
+  --fn-metal: #26212c;
+  --fn-metal-light: #403741;
+  --fn-panel: #171b2a;
+}

@@ -1,0 +1,361 @@
+{
+ "film": "Part 1",
+ "status": "FINAL_FORCED_ALIGNED",
+ "frame": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1746
+ },
+ "safeZone": {
+  "captions": {
+   "centerX": 520,
+   "centerY": 1282,
+   "maxWidth": 760,
+   "xRange": [
+    140,
+    900
+   ],
+   "note": "three-line captions span about y 1146-1418"
+  },
+  "reserved": {
+   "top": 210,
+   "bottom": 480,
+   "rightRail": 150
+  }
+ },
+ "captions": {
+  "chunks": 50,
+  "words": 125,
+  "wordsPerChunk": [
+   2,
+   4
+  ]
+ },
+ "shots": [
+  {
+   "index": 1,
+   "id": "hook",
+   "start": 0,
+   "end": 2.635,
+   "startFrame": 0,
+   "endFrame": 80,
+   "seconds": 2.67,
+   "transition": "cut",
+   "narration": "Что будет, если Путин умрёт?",
+   "picture": [
+    "«Что будет, если Путин» — figure in a suit at the state lectern, flag behind, slow push-in",
+    "«умрёт?» — the figure fades out, the light dims, the lectern stays empty"
+   ]
+  },
+  {
+   "index": 2,
+   "id": "night",
+   "start": 2.635,
+   "end": 4.365,
+   "startFrame": 80,
+   "endFrame": 131,
+   "seconds": 1.7,
+   "transition": "cut",
+   "narration": "Допустим, этой ночью.",
+   "picture": [
+    "«Допустим,» — the Kremlin wall and clock tower at 3 a.m., moon and stars",
+    "«этой ночью.» — the only lit window goes dark on «ночью»"
+   ]
+  },
+  {
+   "index": 3,
+   "id": "morning",
+   "start": 4.365,
+   "end": 6.35,
+   "startFrame": 131,
+   "endFrame": 191,
+   "seconds": 2,
+   "transition": "dissolve 0.2s",
+   "narration": "Утром ты откроешь телефон.",
+   "picture": [
+    "«Утром» — dissolve to the bedroom, the sun rises in the window, the alarm flips 06:59 → 07:00",
+    "«ты» — the hero opens his eyes",
+    "«откроешь» — he lifts the phone",
+    "«телефон.» — the screen lights up with notifications, he is startled"
+   ]
+  },
+  {
+   "index": 4,
+   "id": "channels",
+   "start": 6.35,
+   "end": 10.35,
+   "startFrame": 191,
+   "endFrame": 311,
+   "seconds": 4,
+   "transition": "cut",
+   "narration": "В одном канале сообщение о смерти, в другом — опровержение.",
+   "picture": [
+    "«В одном канале» — first channel appears in the messenger on the phone",
+    "«сообщение» — message card with the tag «СРОЧНО»",
+    "«о смерти,» — black mourning ribbon wipes across the picture in the card",
+    "«в другом —» — second channel appears below",
+    "«опровержение.» — its card arrives, the picture is crossed out, tag «ФЕЙК»"
+   ]
+  },
+  {
+   "index": 5,
+   "id": "no-statement",
+   "start": 10.35,
+   "end": 12.315,
+   "startFrame": 311,
+   "endFrame": 370,
+   "seconds": 1.97,
+   "transition": "cut",
+   "narration": "Официального заявления пока нет.",
+   "picture": [
+    "«Официального заявления» — empty lectern with microphones, a speech bubble with typing dots",
+    "«пока» — the dots stop",
+    "«нет.» — the bubble fades away"
+   ]
+  },
+  {
+   "index": 6,
+   "id": "doors",
+   "start": 12.315,
+   "end": 15.375,
+   "startFrame": 370,
+   "endFrame": 462,
+   "seconds": 3.07,
+   "transition": "cut",
+   "narration": "Но за закрытыми дверями главный вопрос уже другой.",
+   "picture": [
+    "«Но за закрытыми дверями» — tall doors close on the warm light, shut on «дверями»",
+    "«главный вопрос» — a large question mark rises on the doors",
+    "«уже другой.» — the question mark flips into a new, larger accent one on «другой»"
+   ]
+  },
+  {
+   "index": 7,
+   "id": "orders",
+   "start": 15.375,
+   "end": 17.425,
+   "startFrame": 462,
+   "endFrame": 523,
+   "seconds": 2.03,
+   "transition": "cut",
+   "narration": "Кто теперь отдаёт приказы?",
+   "picture": [
+    "«Кто теперь» — the leader's chair behind the desk is empty, a question mark where the head would be",
+    "«отдаёт приказы?» — an order sheet «ПРИКАЗ» with an empty signature line slides in"
+   ]
+  },
+  {
+   "index": 8,
+   "id": "constitution",
+   "start": 17.425,
+   "end": 22.04,
+   "startFrame": 523,
+   "endFrame": 662,
+   "seconds": 4.63,
+   "transition": "cut",
+   "narration": "По Конституции обязанности президента временно исполняет председатель правительства.",
+   "picture": [
+    "«По Конституции» — the Constitution book",
+    "«обязанности президента» — the empty chair with the plate «ПРЕЗИДЕНТ»",
+    "«временно» — an hourglass starts running",
+    "«исполняет» — a dashed arrow grows from the chair",
+    "«председатель правительства.» — a figure in a suit appears, plate «ПРЕМЬЕР»"
+   ]
+  },
+  {
+   "index": 9,
+   "id": "elections",
+   "start": 22.04,
+   "end": 25.305,
+   "startFrame": 662,
+   "endFrame": 760,
+   "seconds": 3.27,
+   "transition": "cut",
+   "narration": "Досрочные выборы должны пройти не позднее трёх месяцев.",
+   "picture": [
+    "«Досрочные выборы» — ballot box, a ballot drops into the slot on «выборы»",
+    "«должны пройти» — a second ballot drops",
+    "«не позднее» — calendar leaves 1 and 2",
+    "«трёх» — leaf 3 with the dark-accent band",
+    "«месяцев.» — plate «КРАЙНИЙ СРОК»"
+   ]
+  },
+  {
+   "index": 10,
+   "id": "order-clear",
+   "start": 25.305,
+   "end": 26.96,
+   "startFrame": 760,
+   "endFrame": 809,
+   "seconds": 1.63,
+   "transition": "cut",
+   "narration": "Кажется, порядок понятен.",
+   "picture": [
+    "«Кажется,» — checklist of three steps, first tick (премьер — и. о.)",
+    "«порядок» — second tick (выборы)",
+    "«понятен.» — third tick (до 3 месяцев)"
+   ]
+  },
+  {
+   "index": 11,
+   "id": "powers",
+   "start": 26.96,
+   "end": 30.84,
+   "startFrame": 809,
+   "endFrame": 926,
+   "seconds": 3.9,
+   "transition": "cut",
+   "narration": "Но получить полномочия ещё не значит получить бесспорную власть.",
+   "picture": [
+    "«Но получить полномочия» — a hand brings in the paper «ПОЛНОМОЧИЯ» with a seal",
+    "«ещё не значит» — the sign «≠»",
+    "«получить бесспорную власть.» — the Kremlin tower rises on «бесспорную»"
+   ]
+  },
+  {
+   "index": 12,
+   "id": "decisions",
+   "start": 30.84,
+   "end": 33.985,
+   "startFrame": 926,
+   "endFrame": 1020,
+   "seconds": 3.13,
+   "transition": "cut",
+   "narration": "Нужно, чтобы решения нового руководителя выполняли,",
+   "picture": [
+    "«Нужно, чтобы» — the new leader at the desk, three executors below",
+    "«решения» — the sheet «РЕШЕНИЕ»",
+    "«нового руководителя» — desk plate «НОВЫЙ РУКОВОДИТЕЛЬ»",
+    "«выполняли,» — the chain of command grows down, three ticks"
+   ]
+  },
+  {
+   "index": 13,
+   "id": "pillars",
+   "start": 33.985,
+   "end": 39.175,
+   "startFrame": 1020,
+   "endFrame": 1176,
+   "seconds": 5.2,
+   "transition": "cut",
+   "narration": "чтобы его признали те, кто контролирует силовые структуры, государственный аппарат и регионы.",
+   "picture": [
+    "«чтобы его признали те,» — the leader on a slab over three unlit pillars with question marks",
+    "«кто контролирует» — the pillars turn solid",
+    "«силовые структуры,» — first pillar lights up: shield with a star",
+    "«государственный аппарат» — second pillar: building with columns and a flag",
+    "«и регионы.» — third pillar: map with pins"
+   ]
+  },
+  {
+   "index": 14,
+   "id": "handover",
+   "start": 39.175,
+   "end": 41.294,
+   "startFrame": 1176,
+   "endFrame": 1239,
+   "seconds": 2.1,
+   "transition": "cut",
+   "narration": "Передача власти может пройти спокойно,",
+   "picture": [
+    "«Передача власти» — two hands meet, one holds a gold key",
+    "«может пройти» — the key passes into the other hand",
+    "«спокойно,» — tick badge above"
+   ]
+  },
+  {
+   "index": 15,
+   "id": "groups",
+   "start": 41.294,
+   "end": 44.875,
+   "startFrame": 1239,
+   "endFrame": 1347,
+   "seconds": 3.6,
+   "transition": "cut",
+   "narration": "если ключевые группы договорятся. Но если договорённости нет,",
+   "picture": [
+    "«если ключевые группы» — three figures under the badges of the three groups",
+    "«договорятся.» — they join hands",
+    "«Но если договорённости нет,» — on «нет» the hands drop, crosses appear between them, the light dims"
+   ]
+  },
+  {
+   "index": 16,
+   "id": "scale",
+   "start": 44.875,
+   "end": 48.545,
+   "startFrame": 1347,
+   "endFrame": 1457,
+   "seconds": 3.67,
+   "transition": "cut",
+   "narration": "одного официального назначения может оказаться недостаточно.",
+   "picture": [
+    "«одного официального назначения» — the decree «УКАЗ» lands on the left pan of the scales",
+    "«может оказаться» — three weights (forces, apparatus, regions) drop on the right pan",
+    "«недостаточно.» — the scales tip, the paper goes up"
+   ]
+  },
+  {
+   "index": 17,
+   "id": "upstairs",
+   "start": 48.545,
+   "end": 51.1,
+   "startFrame": 1457,
+   "endFrame": 1533,
+   "seconds": 2.53,
+   "transition": "cut",
+   "narration": "И пока наверху выясняют, кто руководит,",
+   "picture": [
+    "«И пока наверху» — government building at dawn, two silhouettes in the lit window, the camera looks up",
+    "«выясняют,» — first speech bubble with a question mark",
+    "«кто руководит,» — second bubble: a chair and a question mark"
+   ]
+  },
+  {
+   "index": 18,
+   "id": "wake",
+   "start": 51.1,
+   "end": 52.098,
+   "startFrame": 1533,
+   "endFrame": 1563,
+   "seconds": 1,
+   "transition": "cut",
+   "narration": "ты просыпаешься",
+   "picture": [
+    "«ты просыпаешься» — the hero in bed from above, alarm 07:00, eyes open on «просыпаешься»"
+   ]
+  },
+  {
+   "index": 19,
+   "id": "work",
+   "start": 52.098,
+   "end": 53.615,
+   "startFrame": 1563,
+   "endFrame": 1609,
+   "seconds": 1.53,
+   "transition": "cut",
+   "narration": "и собираешься на работу.",
+   "picture": [
+    "«и собираешься» — the hero from behind with a briefcase, the office block with its lights on",
+    "«на работу.» — the metro sign lights up"
+   ]
+  },
+  {
+   "index": 20,
+   "id": "final",
+   "start": 53.615,
+   "end": 58.2,
+   "startFrame": 1609,
+   "endFrame": 1746,
+   "seconds": 4.57,
+   "transition": "cut",
+   "narration": "Что изменится для тебя раньше: фамилия президента или сумма на ценнике?",
+   "picture": [
+    "«Что изменится для тебя раньше:» — the hero between a portrait and a price tag, a question mark above",
+    "«фамилия президента» — the portrait lights up, the name plate ПУТИН scrambles into ?????, the hero looks at it",
+    "«или сумма на ценнике?» — the price tag lights up and climbs 89 ₽ → 149 ₽, the hero looks at it and gets scared"
+   ]
+  }
+ ]
+}

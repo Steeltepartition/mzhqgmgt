@@ -1,0 +1,298 @@
+{
+ "film": "War ends tomorrow, part 1",
+ "status": "FINAL_FORCED_ALIGNED",
+ "frame": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1043
+ },
+ "safeZone": {
+  "captions": {
+   "centerX": 520,
+   "centerY": 1282,
+   "maxWidth": 760,
+   "xRange": [
+    140,
+    900
+   ],
+   "note": "three-line captions span about y 1146-1418"
+  },
+  "reserved": {
+   "top": 210,
+   "bottom": 480,
+   "rightRail": 150
+  }
+ },
+ "captions": {
+  "chunks": 33,
+  "words": 81,
+  "wordsPerChunk": [
+   2,
+   4
+  ]
+ },
+ "shots": [
+  {
+   "index": 1,
+   "id": "hook",
+   "start": 0,
+   "end": 3.135,
+   "startFrame": 0,
+   "endFrame": 95,
+   "seconds": 3.17,
+   "transition": "cut",
+   "narration": "Что будет, если война закончится завтра?",
+   "picture": [
+    "«Что будет, если война» — the front at night: a tank, smoke, tracers, fire beyond the horizon",
+    "«закончится» — the tracers and the fire die down, the gun comes down",
+    "«завтра?» — a calendar leaf «ЗАВТРА» with a question mark"
+   ]
+  },
+  {
+   "index": 2,
+   "id": "not-year",
+   "start": 3.135,
+   "end": 4.25,
+   "startFrame": 95,
+   "endFrame": 128,
+   "seconds": 1.1,
+   "transition": "cut",
+   "narration": "Не через год.",
+   "picture": [
+    "«Не через» — a calendar «ГОД», an hourglass running",
+    "«год.» — the cross lands on the calendar"
+   ]
+  },
+  {
+   "index": 3,
+   "id": "not-talks",
+   "start": 4.25,
+   "end": 6.19,
+   "startFrame": 128,
+   "endFrame": 186,
+   "seconds": 1.93,
+   "transition": "cut",
+   "narration": "Не после долгих переговоров.",
+   "picture": [
+    "«Не после» — two delegates at a table, the first speech bubble",
+    "«долгих» — the second bubble answers, the hourglass keeps running",
+    "«переговоров.» — the cross lands on the table"
+   ]
+  },
+  {
+   "index": 4,
+   "id": "decree",
+   "start": 6.19,
+   "end": 8.475,
+   "startFrame": 186,
+   "endFrame": 255,
+   "seconds": 2.3,
+   "transition": "cut",
+   "narration": "А внезапно. Одним указом.",
+   "picture": [
+    "«А внезапно.» — the sheet «УКАЗ» drops in",
+    "«Одним» — the stamp comes down",
+    "«указом.» — it hits; the seal stays on the sheet"
+   ]
+  },
+  {
+   "index": 5,
+   "id": "euphoria",
+   "start": 8.475,
+   "end": 10.575,
+   "startFrame": 255,
+   "endFrame": 318,
+   "seconds": 2.1,
+   "transition": "cut",
+   "narration": "Первые часы — эйфория.",
+   "picture": [
+    "«Первые часы —» — the city at night, the timer counts 00:00 → 03:00, windows come on",
+    "«эйфория.» — fireworks open over the roofs, almost every window is lit"
+   ]
+  },
+  {
+   "index": 6,
+   "id": "street",
+   "start": 10.575,
+   "end": 12.11,
+   "startFrame": 318,
+   "endFrame": 364,
+   "seconds": 1.53,
+   "transition": "cut",
+   "narration": "Люди плачут на улицах.",
+   "picture": [
+    "«Люди» — three people under a street lamp, the hero in the middle; one throws his arms up",
+    "«плачут на улицах.» — tears run down their faces"
+   ]
+  },
+  {
+   "index": 7,
+   "id": "call",
+   "start": 12.11,
+   "end": 13.275,
+   "startFrame": 364,
+   "endFrame": 399,
+   "seconds": 1.17,
+   "transition": "cut",
+   "narration": "Звонят родным.",
+   "picture": [
+    "«Звонят родным.» — the phone: an incoming call, «МАМА»"
+   ]
+  },
+  {
+   "index": 8,
+   "id": "alive",
+   "start": 13.275,
+   "end": 15.255,
+   "startFrame": 399,
+   "endFrame": 458,
+   "seconds": 1.97,
+   "transition": "cut",
+   "narration": "«Он живой. Он едет».",
+   "picture": [
+    "«Он живой.» — the hero with the phone at his ear; a bubble with a soldier and a tick",
+    "«Он едет».» — a second bubble with a train; the hero smiles through a tear"
+   ]
+  },
+  {
+   "index": 9,
+   "id": "day-three",
+   "start": 15.255,
+   "end": 16.61,
+   "startFrame": 458,
+   "endFrame": 499,
+   "seconds": 1.37,
+   "transition": "cut",
+   "narration": "Но уже на третий день",
+   "picture": [
+    "«Но уже» — calendar leaves «ДЕНЬ 1» and «ДЕНЬ 2»",
+    "«на третий день» — leaf 3 with the dark-accent band"
+   ]
+  },
+  {
+   "index": 10,
+   "id": "station",
+   "start": 16.61,
+   "end": 18.405,
+   "startFrame": 499,
+   "endFrame": 553,
+   "seconds": 1.8,
+   "transition": "cut",
+   "narration": "вокзалы перестают справляться.",
+   "picture": [
+    "«вокзалы» — the station at dawn, people at its doors",
+    "«перестают справляться.» — the square fills up row by row until the doors are gone"
+   ]
+  },
+  {
+   "index": 11,
+   "id": "trains",
+   "start": 18.405,
+   "end": 20.285,
+   "startFrame": 553,
+   "endFrame": 609,
+   "seconds": 1.87,
+   "transition": "cut",
+   "narration": "Поезда идут один за другим.",
+   "picture": [
+    "«Поезда» — a train on the far line",
+    "«идут» — a second one comes the other way on the middle line",
+    "«один за другим.» — a third passes close to the camera"
+   ]
+  },
+  {
+   "index": 12,
+   "id": "awaited",
+   "start": 20.285,
+   "end": 22.375,
+   "startFrame": 609,
+   "endFrame": 672,
+   "seconds": 2.1,
+   "transition": "cut",
+   "narration": "В них — не только те, кого ждали.",
+   "picture": [
+    "«В них —» — the side of a carriage: two lit windows with soldiers, a third one dark",
+    "«не только те,» — a silhouette shows in the dark window",
+    "«кого ждали.» — the soldiers wave"
+   ]
+  },
+  {
+   "index": 13,
+   "id": "bars",
+   "start": 22.375,
+   "end": 25.38,
+   "startFrame": 672,
+   "endFrame": 762,
+   "seconds": 3,
+   "transition": "cut",
+   "narration": "В них — те, кого ещё вчера держали за решёткой.",
+   "picture": [
+    "«В них — те,» — the dark window up close, a silhouette with a rim of light",
+    "«кого ещё вчера» — the light in the window goes cold",
+    "«держали за решёткой.» — bars come down over the window"
+   ]
+  },
+  {
+   "index": 14,
+   "id": "platform",
+   "start": 25.38,
+   "end": 27.49,
+   "startFrame": 762,
+   "endFrame": 825,
+   "seconds": 2.1,
+   "transition": "cut",
+   "narration": "И пока все обнимаются на перронах…",
+   "picture": [
+    "«И пока все» — the platform by the train: the hero and a soldier, another couple further away",
+    "«обнимаются на перронах…» — they embrace"
+   ]
+  },
+  {
+   "index": 15,
+   "id": "question",
+   "start": 27.49,
+   "end": 29.765,
+   "startFrame": 825,
+   "endFrame": 893,
+   "seconds": 2.27,
+   "transition": "cut",
+   "narration": "никто не задаёт главный вопрос.",
+   "picture": [
+    "«никто не задаёт» — a lone dark figure appears in the lit carriage door",
+    "«главный вопрос.» — a large accent question mark rises next to it"
+   ]
+  },
+  {
+   "index": 16,
+   "id": "home",
+   "start": 29.765,
+   "end": 32.715,
+   "startFrame": 893,
+   "endFrame": 982,
+   "seconds": 2.97,
+   "transition": "cut",
+   "narration": "Что будет, когда эти люди окажутся дома?",
+   "picture": [
+    "«Что будет,» — a panel house at night, the hero in a lit window",
+    "«когда эти люди» — three figures walk up to it, one on each word",
+    "«окажутся дома?» — the entrance opens onto the lit stairwell"
+   ]
+  },
+  {
+   "index": 17,
+   "id": "outro",
+   "start": 32.715,
+   "end": 34.767,
+   "startFrame": 982,
+   "endFrame": 1043,
+   "seconds": 2.03,
+   "transition": "cut",
+   "narration": "Продолжение — во второй части.",
+   "picture": [
+    "«Продолжение —» — the door of a flat; the peephole lights up",
+    "«во второй части.» — the plate «ЧАСТЬ 2»"
+   ]
+  }
+ ]
+}

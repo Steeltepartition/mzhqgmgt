@@ -1,0 +1,148 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Rubik,68,&H00ABD2E7,&H00ABD2E7,&H00231412,&H00231412,-1,0,0,0,100,100,0,0,1,2,4,2,96,200,470,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:00.36,Default,,0,0,0,,{\c&H3855CD&}После {\c&HABD2E7&}смерти {\c&HABD2E7&}Путина {\c&HABD2E7&}цены
+Dialogue: 0,0:00:00.36,0:00:00.64,Default,,0,0,0,,{\c&HABD2E7&}После {\c&H3855CD&}смерти {\c&HABD2E7&}Путина {\c&HABD2E7&}цены
+Dialogue: 0,0:00:00.64,0:00:01.15,Default,,0,0,0,,{\c&HABD2E7&}После {\c&HABD2E7&}смерти {\c&H3855CD&}Путина {\c&HABD2E7&}цены
+Dialogue: 0,0:00:01.15,0:00:01.50,Default,,0,0,0,,{\c&HABD2E7&}После {\c&HABD2E7&}смерти {\c&HABD2E7&}Путина {\c&H3855CD&}цены
+Dialogue: 0,0:00:01.50,0:00:01.54,Default,,0,0,0,,{\c&H3855CD&}не {\c&HABD2E7&}обязаны {\c&HABD2E7&}взлететь {\c&HABD2E7&}за
+Dialogue: 0,0:00:01.54,0:00:02.22,Default,,0,0,0,,{\c&HABD2E7&}не {\c&H3855CD&}обязаны {\c&HABD2E7&}взлететь {\c&HABD2E7&}за
+Dialogue: 0,0:00:02.22,0:00:02.83,Default,,0,0,0,,{\c&HABD2E7&}не {\c&HABD2E7&}обязаны {\c&H3855CD&}взлететь {\c&HABD2E7&}за
+Dialogue: 0,0:00:02.83,0:00:03.00,Default,,0,0,0,,{\c&HABD2E7&}не {\c&HABD2E7&}обязаны {\c&HABD2E7&}взлететь {\c&H3855CD&}за
+Dialogue: 0,0:00:03.00,0:00:03.32,Default,,0,0,0,,{\c&H3855CD&}одну {\c&HABD2E7&}ночь.
+Dialogue: 0,0:00:03.32,0:00:03.57,Default,,0,0,0,,{\c&HABD2E7&}одну {\c&H3855CD&}ночь.
+Dialogue: 0,0:00:03.57,0:00:03.81,Default,,0,0,0,,{\c&H3855CD&}Но {\c&HABD2E7&}неопределённость {\c&HABD2E7&}может
+Dialogue: 0,0:00:03.81,0:00:05.02,Default,,0,0,0,,{\c&HABD2E7&}Но {\c&H3855CD&}неопределённость {\c&HABD2E7&}может
+Dialogue: 0,0:00:05.02,0:00:05.30,Default,,0,0,0,,{\c&HABD2E7&}Но {\c&HABD2E7&}неопределённость {\c&H3855CD&}может
+Dialogue: 0,0:00:05.30,0:00:05.82,Default,,0,0,0,,{\c&H3855CD&}повлиять {\c&HABD2E7&}на {\c&HABD2E7&}твои {\c&HABD2E7&}деньги
+Dialogue: 0,0:00:05.82,0:00:06.00,Default,,0,0,0,,{\c&HABD2E7&}повлиять {\c&H3855CD&}на {\c&HABD2E7&}твои {\c&HABD2E7&}деньги
+Dialogue: 0,0:00:06.00,0:00:06.37,Default,,0,0,0,,{\c&HABD2E7&}повлиять {\c&HABD2E7&}на {\c&H3855CD&}твои {\c&HABD2E7&}деньги
+Dialogue: 0,0:00:06.37,0:00:06.76,Default,,0,0,0,,{\c&HABD2E7&}повлиять {\c&HABD2E7&}на {\c&HABD2E7&}твои {\c&H3855CD&}деньги
+Dialogue: 0,0:00:06.76,0:00:07.02,Default,,0,0,0,,{\c&H3855CD&}ещё {\c&HABD2E7&}до {\c&HABD2E7&}того,
+Dialogue: 0,0:00:07.02,0:00:07.19,Default,,0,0,0,,{\c&HABD2E7&}ещё {\c&H3855CD&}до {\c&HABD2E7&}того,
+Dialogue: 0,0:00:07.19,0:00:07.47,Default,,0,0,0,,{\c&HABD2E7&}ещё {\c&HABD2E7&}до {\c&H3855CD&}того,
+Dialogue: 0,0:00:07.47,0:00:07.57,Default,,0,0,0,,{\c&H3855CD&}как {\c&HABD2E7&}станет {\c&HABD2E7&}понятно,
+Dialogue: 0,0:00:07.57,0:00:07.99,Default,,0,0,0,,{\c&HABD2E7&}как {\c&H3855CD&}станет {\c&HABD2E7&}понятно,
+Dialogue: 0,0:00:07.99,0:00:08.47,Default,,0,0,0,,{\c&HABD2E7&}как {\c&HABD2E7&}станет {\c&H3855CD&}понятно,
+Dialogue: 0,0:00:08.47,0:00:08.67,Default,,0,0,0,,{\c&H3855CD&}кто {\c&HABD2E7&}действительно {\c&HABD2E7&}управляет
+Dialogue: 0,0:00:08.67,0:00:09.38,Default,,0,0,0,,{\c&HABD2E7&}кто {\c&H3855CD&}действительно {\c&HABD2E7&}управляет
+Dialogue: 0,0:00:09.38,0:00:10.07,Default,,0,0,0,,{\c&HABD2E7&}кто {\c&HABD2E7&}действительно {\c&H3855CD&}управляет
+Dialogue: 0,0:00:10.07,0:00:10.58,Default,,0,0,0,,{\c&H3855CD&}страной. {\c&HABD2E7&}Люди {\c&HABD2E7&}покупают {\c&HABD2E7&}валюту,
+Dialogue: 0,0:00:10.58,0:00:10.87,Default,,0,0,0,,{\c&HABD2E7&}страной. {\c&H3855CD&}Люди {\c&HABD2E7&}покупают {\c&HABD2E7&}валюту,
+Dialogue: 0,0:00:10.87,0:00:11.49,Default,,0,0,0,,{\c&HABD2E7&}страной. {\c&HABD2E7&}Люди {\c&H3855CD&}покупают {\c&HABD2E7&}валюту,
+Dialogue: 0,0:00:11.49,0:00:11.98,Default,,0,0,0,,{\c&HABD2E7&}страной. {\c&HABD2E7&}Люди {\c&HABD2E7&}покупают {\c&H3855CD&}валюту,
+Dialogue: 0,0:00:11.98,0:00:12.75,Default,,0,0,0,,{\c&H3855CD&}компании {\c&HABD2E7&}откладывают {\c&HABD2E7&}сделки,
+Dialogue: 0,0:00:12.75,0:00:13.40,Default,,0,0,0,,{\c&HABD2E7&}компании {\c&H3855CD&}откладывают {\c&HABD2E7&}сделки,
+Dialogue: 0,0:00:13.40,0:00:13.84,Default,,0,0,0,,{\c&HABD2E7&}компании {\c&HABD2E7&}откладывают {\c&H3855CD&}сделки,
+Dialogue: 0,0:00:13.84,0:00:14.12,Default,,0,0,0,,{\c&H3855CD&}банки {\c&HABD2E7&}оценивают {\c&HABD2E7&}риски.
+Dialogue: 0,0:00:14.12,0:00:14.85,Default,,0,0,0,,{\c&HABD2E7&}банки {\c&H3855CD&}оценивают {\c&HABD2E7&}риски.
+Dialogue: 0,0:00:14.85,0:00:15.37,Default,,0,0,0,,{\c&HABD2E7&}банки {\c&HABD2E7&}оценивают {\c&H3855CD&}риски.
+Dialogue: 0,0:00:15.37,0:00:15.68,Default,,0,0,0,,{\c&H3855CD&}Курс {\c&HABD2E7&}может {\c&HABD2E7&}резко {\c&HABD2E7&}колебаться.
+Dialogue: 0,0:00:15.68,0:00:15.91,Default,,0,0,0,,{\c&HABD2E7&}Курс {\c&H3855CD&}может {\c&HABD2E7&}резко {\c&HABD2E7&}колебаться.
+Dialogue: 0,0:00:15.91,0:00:16.31,Default,,0,0,0,,{\c&HABD2E7&}Курс {\c&HABD2E7&}может {\c&H3855CD&}резко {\c&HABD2E7&}колебаться.
+Dialogue: 0,0:00:16.31,0:00:17.01,Default,,0,0,0,,{\c&HABD2E7&}Курс {\c&HABD2E7&}может {\c&HABD2E7&}резко {\c&H3855CD&}колебаться.
+Dialogue: 0,0:00:17.01,0:00:17.53,Default,,0,0,0,,{\c&H3855CD&}Это {\c&HABD2E7&}не {\c&HABD2E7&}неизбежный {\c&HABD2E7&}обвал.
+Dialogue: 0,0:00:17.53,0:00:17.69,Default,,0,0,0,,{\c&HABD2E7&}Это {\c&H3855CD&}не {\c&HABD2E7&}неизбежный {\c&HABD2E7&}обвал.
+Dialogue: 0,0:00:17.69,0:00:18.29,Default,,0,0,0,,{\c&HABD2E7&}Это {\c&HABD2E7&}не {\c&H3855CD&}неизбежный {\c&HABD2E7&}обвал.
+Dialogue: 0,0:00:18.29,0:00:18.63,Default,,0,0,0,,{\c&HABD2E7&}Это {\c&HABD2E7&}не {\c&HABD2E7&}неизбежный {\c&H3855CD&}обвал.
+Dialogue: 0,0:00:18.63,0:00:19.12,Default,,0,0,0,,{\c&H3855CD&}Многое {\c&HABD2E7&}зависит {\c&HABD2E7&}от {\c&HABD2E7&}того,
+Dialogue: 0,0:00:19.12,0:00:19.48,Default,,0,0,0,,{\c&HABD2E7&}Многое {\c&H3855CD&}зависит {\c&HABD2E7&}от {\c&HABD2E7&}того,
+Dialogue: 0,0:00:19.48,0:00:19.64,Default,,0,0,0,,{\c&HABD2E7&}Многое {\c&HABD2E7&}зависит {\c&H3855CD&}от {\c&HABD2E7&}того,
+Dialogue: 0,0:00:19.64,0:00:20.05,Default,,0,0,0,,{\c&HABD2E7&}Многое {\c&HABD2E7&}зависит {\c&HABD2E7&}от {\c&H3855CD&}того,
+Dialogue: 0,0:00:20.05,0:00:20.52,Default,,0,0,0,,{\c&H3855CD&}насколько {\c&HABD2E7&}спокойно {\c&HABD2E7&}пройдёт
+Dialogue: 0,0:00:20.52,0:00:21.01,Default,,0,0,0,,{\c&HABD2E7&}насколько {\c&H3855CD&}спокойно {\c&HABD2E7&}пройдёт
+Dialogue: 0,0:00:21.01,0:00:21.30,Default,,0,0,0,,{\c&HABD2E7&}насколько {\c&HABD2E7&}спокойно {\c&H3855CD&}пройдёт
+Dialogue: 0,0:00:21.30,0:00:22.03,Default,,0,0,0,,{\c&H3855CD&}передача {\c&HABD2E7&}власти.
+Dialogue: 0,0:00:22.03,0:00:22.47,Default,,0,0,0,,{\c&HABD2E7&}передача {\c&H3855CD&}власти.
+Dialogue: 0,0:00:22.47,0:00:22.66,Default,,0,0,0,,{\c&H3855CD&}При {\c&HABD2E7&}этом {\c&HABD2E7&}метро {\c&HABD2E7&}может
+Dialogue: 0,0:00:22.66,0:00:22.94,Default,,0,0,0,,{\c&HABD2E7&}При {\c&H3855CD&}этом {\c&HABD2E7&}метро {\c&HABD2E7&}может
+Dialogue: 0,0:00:22.94,0:00:23.21,Default,,0,0,0,,{\c&HABD2E7&}При {\c&HABD2E7&}этом {\c&H3855CD&}метро {\c&HABD2E7&}может
+Dialogue: 0,0:00:23.21,0:00:23.56,Default,,0,0,0,,{\c&HABD2E7&}При {\c&HABD2E7&}этом {\c&HABD2E7&}метро {\c&H3855CD&}может
+Dialogue: 0,0:00:23.56,0:00:24.00,Default,,0,0,0,,{\c&H3855CD&}работать {\c&HABD2E7&}по {\c&HABD2E7&}расписанию,
+Dialogue: 0,0:00:24.00,0:00:24.05,Default,,0,0,0,,{\c&HABD2E7&}работать {\c&H3855CD&}по {\c&HABD2E7&}расписанию,
+Dialogue: 0,0:00:24.05,0:00:24.87,Default,,0,0,0,,{\c&HABD2E7&}работать {\c&HABD2E7&}по {\c&H3855CD&}расписанию,
+Dialogue: 0,0:00:24.87,0:00:25.61,Default,,0,0,0,,{\c&H3855CD&}магазины {\c&HABD2E7&}открыться {\c&HABD2E7&}как {\c&HABD2E7&}обычно,
+Dialogue: 0,0:00:25.61,0:00:26.18,Default,,0,0,0,,{\c&HABD2E7&}магазины {\c&H3855CD&}открыться {\c&HABD2E7&}как {\c&HABD2E7&}обычно,
+Dialogue: 0,0:00:26.18,0:00:26.26,Default,,0,0,0,,{\c&HABD2E7&}магазины {\c&HABD2E7&}открыться {\c&H3855CD&}как {\c&HABD2E7&}обычно,
+Dialogue: 0,0:00:26.26,0:00:26.82,Default,,0,0,0,,{\c&HABD2E7&}магазины {\c&HABD2E7&}открыться {\c&HABD2E7&}как {\c&H3855CD&}обычно,
+Dialogue: 0,0:00:26.82,0:00:26.99,Default,,0,0,0,,{\c&H3855CD&}а {\c&HABD2E7&}начальник {\c&HABD2E7&}спросить,
+Dialogue: 0,0:00:26.99,0:00:27.53,Default,,0,0,0,,{\c&HABD2E7&}а {\c&H3855CD&}начальник {\c&HABD2E7&}спросить,
+Dialogue: 0,0:00:27.53,0:00:27.90,Default,,0,0,0,,{\c&HABD2E7&}а {\c&HABD2E7&}начальник {\c&H3855CD&}спросить,
+Dialogue: 0,0:00:27.90,0:00:28.31,Default,,0,0,0,,{\c&H3855CD&}почему {\c&HABD2E7&}ты {\c&HABD2E7&}опоздал.
+Dialogue: 0,0:00:28.31,0:00:28.50,Default,,0,0,0,,{\c&HABD2E7&}почему {\c&H3855CD&}ты {\c&HABD2E7&}опоздал.
+Dialogue: 0,0:00:28.50,0:00:29.02,Default,,0,0,0,,{\c&HABD2E7&}почему {\c&HABD2E7&}ты {\c&H3855CD&}опоздал.
+Dialogue: 0,0:00:29.02,0:00:29.40,Default,,0,0,0,,{\c&H3855CD&}Страна {\c&HABD2E7&}не {\c&HABD2E7&}выключается {\c&HABD2E7&}вместе
+Dialogue: 0,0:00:29.40,0:00:29.45,Default,,0,0,0,,{\c&HABD2E7&}Страна {\c&H3855CD&}не {\c&HABD2E7&}выключается {\c&HABD2E7&}вместе
+Dialogue: 0,0:00:29.45,0:00:30.25,Default,,0,0,0,,{\c&HABD2E7&}Страна {\c&HABD2E7&}не {\c&H3855CD&}выключается {\c&HABD2E7&}вместе
+Dialogue: 0,0:00:30.25,0:00:30.57,Default,,0,0,0,,{\c&HABD2E7&}Страна {\c&HABD2E7&}не {\c&HABD2E7&}выключается {\c&H3855CD&}вместе
+Dialogue: 0,0:00:30.57,0:00:30.74,Default,,0,0,0,,{\c&H3855CD&}с {\c&HABD2E7&}одним {\c&HABD2E7&}человеком.
+Dialogue: 0,0:00:30.74,0:00:31.11,Default,,0,0,0,,{\c&HABD2E7&}с {\c&H3855CD&}одним {\c&HABD2E7&}человеком.
+Dialogue: 0,0:00:31.11,0:00:31.75,Default,,0,0,0,,{\c&HABD2E7&}с {\c&HABD2E7&}одним {\c&H3855CD&}человеком.
+Dialogue: 0,0:00:31.75,0:00:31.95,Default,,0,0,0,,{\c&H3855CD&}Но {\c&HABD2E7&}возникает {\c&HABD2E7&}другая {\c&HABD2E7&}проблема.
+Dialogue: 0,0:00:31.95,0:00:32.52,Default,,0,0,0,,{\c&HABD2E7&}Но {\c&H3855CD&}возникает {\c&HABD2E7&}другая {\c&HABD2E7&}проблема.
+Dialogue: 0,0:00:32.52,0:00:32.98,Default,,0,0,0,,{\c&HABD2E7&}Но {\c&HABD2E7&}возникает {\c&H3855CD&}другая {\c&HABD2E7&}проблема.
+Dialogue: 0,0:00:32.98,0:00:33.59,Default,,0,0,0,,{\c&HABD2E7&}Но {\c&HABD2E7&}возникает {\c&HABD2E7&}другая {\c&H3855CD&}проблема.
+Dialogue: 0,0:00:33.59,0:00:33.92,Default,,0,0,0,,{\c&H3855CD&}Слухов {\c&HABD2E7&}много,
+Dialogue: 0,0:00:33.92,0:00:34.33,Default,,0,0,0,,{\c&HABD2E7&}Слухов {\c&H3855CD&}много,
+Dialogue: 0,0:00:34.33,0:00:34.46,Default,,0,0,0,,{\c&H3855CD&}а {\c&HABD2E7&}проверенной {\c&HABD2E7&}информации {\c&HABD2E7&}мало.
+Dialogue: 0,0:00:34.46,0:00:35.02,Default,,0,0,0,,{\c&HABD2E7&}а {\c&H3855CD&}проверенной {\c&HABD2E7&}информации {\c&HABD2E7&}мало.
+Dialogue: 0,0:00:35.02,0:00:35.82,Default,,0,0,0,,{\c&HABD2E7&}а {\c&HABD2E7&}проверенной {\c&H3855CD&}информации {\c&HABD2E7&}мало.
+Dialogue: 0,0:00:35.82,0:00:36.24,Default,,0,0,0,,{\c&HABD2E7&}а {\c&HABD2E7&}проверенной {\c&HABD2E7&}информации {\c&H3855CD&}мало.
+Dialogue: 0,0:00:36.24,0:00:37.04,Default,,0,0,0,,{\c&H3855CD&}Пересланное {\c&HABD2E7&}сообщение {\c&HABD2E7&}может
+Dialogue: 0,0:00:37.04,0:00:37.68,Default,,0,0,0,,{\c&HABD2E7&}Пересланное {\c&H3855CD&}сообщение {\c&HABD2E7&}может
+Dialogue: 0,0:00:37.68,0:00:37.99,Default,,0,0,0,,{\c&HABD2E7&}Пересланное {\c&HABD2E7&}сообщение {\c&H3855CD&}может
+Dialogue: 0,0:00:37.99,0:00:38.53,Default,,0,0,0,,{\c&H3855CD&}выглядеть {\c&HABD2E7&}убедительнее
+Dialogue: 0,0:00:38.53,0:00:39.53,Default,,0,0,0,,{\c&HABD2E7&}выглядеть {\c&H3855CD&}убедительнее
+Dialogue: 0,0:00:39.53,0:00:40.49,Default,,0,0,0,,{\c&H3855CD&}официального {\c&HABD2E7&}заявления,
+Dialogue: 0,0:00:40.49,0:00:41.23,Default,,0,0,0,,{\c&HABD2E7&}официального {\c&H3855CD&}заявления,
+Dialogue: 0,0:00:41.23,0:00:41.84,Default,,0,0,0,,{\c&H3855CD&}особенно {\c&HABD2E7&}когда {\c&HABD2E7&}никто {\c&HABD2E7&}не
+Dialogue: 0,0:00:41.84,0:00:42.06,Default,,0,0,0,,{\c&HABD2E7&}особенно {\c&H3855CD&}когда {\c&HABD2E7&}никто {\c&HABD2E7&}не
+Dialogue: 0,0:00:42.06,0:00:42.46,Default,,0,0,0,,{\c&HABD2E7&}особенно {\c&HABD2E7&}когда {\c&H3855CD&}никто {\c&HABD2E7&}не
+Dialogue: 0,0:00:42.46,0:00:42.57,Default,,0,0,0,,{\c&HABD2E7&}особенно {\c&HABD2E7&}когда {\c&HABD2E7&}никто {\c&H3855CD&}не
+Dialogue: 0,0:00:42.57,0:00:43.25,Default,,0,0,0,,{\c&H3855CD&}объясняет, {\c&HABD2E7&}что {\c&HABD2E7&}происходит.
+Dialogue: 0,0:00:43.25,0:00:43.44,Default,,0,0,0,,{\c&HABD2E7&}объясняет, {\c&H3855CD&}что {\c&HABD2E7&}происходит.
+Dialogue: 0,0:00:43.44,0:00:44.22,Default,,0,0,0,,{\c&HABD2E7&}объясняет, {\c&HABD2E7&}что {\c&H3855CD&}происходит.
+Dialogue: 0,0:00:44.22,0:00:44.85,Default,,0,0,0,,{\c&H3855CD&}Поэтому {\c&HABD2E7&}первые {\c&HABD2E7&}часы {\c&HABD2E7&}покажут
+Dialogue: 0,0:00:44.85,0:00:45.35,Default,,0,0,0,,{\c&HABD2E7&}Поэтому {\c&H3855CD&}первые {\c&HABD2E7&}часы {\c&HABD2E7&}покажут
+Dialogue: 0,0:00:45.35,0:00:45.53,Default,,0,0,0,,{\c&HABD2E7&}Поэтому {\c&HABD2E7&}первые {\c&H3855CD&}часы {\c&HABD2E7&}покажут
+Dialogue: 0,0:00:45.53,0:00:45.99,Default,,0,0,0,,{\c&HABD2E7&}Поэтому {\c&HABD2E7&}первые {\c&HABD2E7&}часы {\c&H3855CD&}покажут
+Dialogue: 0,0:00:45.99,0:00:46.16,Default,,0,0,0,,{\c&H3855CD&}не {\c&HABD2E7&}только {\c&HABD2E7&}устойчивость {\c&HABD2E7&}власти,
+Dialogue: 0,0:00:46.16,0:00:46.53,Default,,0,0,0,,{\c&HABD2E7&}не {\c&H3855CD&}только {\c&HABD2E7&}устойчивость {\c&HABD2E7&}власти,
+Dialogue: 0,0:00:46.53,0:00:47.15,Default,,0,0,0,,{\c&HABD2E7&}не {\c&HABD2E7&}только {\c&H3855CD&}устойчивость {\c&HABD2E7&}власти,
+Dialogue: 0,0:00:47.15,0:00:47.40,Default,,0,0,0,,{\c&HABD2E7&}не {\c&HABD2E7&}только {\c&HABD2E7&}устойчивость {\c&H3855CD&}власти,
+Dialogue: 0,0:00:47.40,0:00:47.65,Default,,0,0,0,,{\c&H3855CD&}но {\c&HABD2E7&}и {\c&HABD2E7&}то,
+Dialogue: 0,0:00:47.65,0:00:47.74,Default,,0,0,0,,{\c&HABD2E7&}но {\c&H3855CD&}и {\c&HABD2E7&}то,
+Dialogue: 0,0:00:47.74,0:00:47.90,Default,,0,0,0,,{\c&HABD2E7&}но {\c&HABD2E7&}и {\c&H3855CD&}то,
+Dialogue: 0,0:00:47.90,0:00:48.65,Default,,0,0,0,,{\c&H3855CD&}насколько {\c&HABD2E7&}люди {\c&HABD2E7&}ей {\c&HABD2E7&}доверяют.
+Dialogue: 0,0:00:48.65,0:00:48.99,Default,,0,0,0,,{\c&HABD2E7&}насколько {\c&H3855CD&}люди {\c&HABD2E7&}ей {\c&HABD2E7&}доверяют.
+Dialogue: 0,0:00:48.99,0:00:49.14,Default,,0,0,0,,{\c&HABD2E7&}насколько {\c&HABD2E7&}люди {\c&H3855CD&}ей {\c&HABD2E7&}доверяют.
+Dialogue: 0,0:00:49.14,0:00:49.77,Default,,0,0,0,,{\c&HABD2E7&}насколько {\c&HABD2E7&}люди {\c&HABD2E7&}ей {\c&H3855CD&}доверяют.
+Dialogue: 0,0:00:49.77,0:00:50.28,Default,,0,0,0,,{\c&H3855CD&}Однако {\c&HABD2E7&}есть {\c&HABD2E7&}вопрос {\c&HABD2E7&}важнее
+Dialogue: 0,0:00:50.28,0:00:50.39,Default,,0,0,0,,{\c&HABD2E7&}Однако {\c&H3855CD&}есть {\c&HABD2E7&}вопрос {\c&HABD2E7&}важнее
+Dialogue: 0,0:00:50.39,0:00:50.66,Default,,0,0,0,,{\c&HABD2E7&}Однако {\c&HABD2E7&}есть {\c&H3855CD&}вопрос {\c&HABD2E7&}важнее
+Dialogue: 0,0:00:50.66,0:00:51.24,Default,,0,0,0,,{\c&HABD2E7&}Однако {\c&HABD2E7&}есть {\c&HABD2E7&}вопрос {\c&H3855CD&}важнее
+Dialogue: 0,0:00:51.24,0:00:51.55,Default,,0,0,0,,{\c&H3855CD&}курса {\c&HABD2E7&}и {\c&HABD2E7&}цен.
+Dialogue: 0,0:00:51.55,0:00:51.75,Default,,0,0,0,,{\c&HABD2E7&}курса {\c&H3855CD&}и {\c&HABD2E7&}цен.
+Dialogue: 0,0:00:51.75,0:00:51.91,Default,,0,0,0,,{\c&HABD2E7&}курса {\c&HABD2E7&}и {\c&H3855CD&}цен.
+Dialogue: 0,0:00:51.91,0:00:52.25,Default,,0,0,0,,{\c&H3855CD&}Если {\c&HABD2E7&}человек,
+Dialogue: 0,0:00:52.25,0:00:52.72,Default,,0,0,0,,{\c&HABD2E7&}Если {\c&H3855CD&}человек,
+Dialogue: 0,0:00:52.72,0:00:52.91,Default,,0,0,0,,{\c&H3855CD&}при {\c&HABD2E7&}котором {\c&HABD2E7&}началась
+Dialogue: 0,0:00:52.91,0:00:53.34,Default,,0,0,0,,{\c&HABD2E7&}при {\c&H3855CD&}котором {\c&HABD2E7&}началась
+Dialogue: 0,0:00:53.34,0:00:53.96,Default,,0,0,0,,{\c&HABD2E7&}при {\c&HABD2E7&}котором {\c&H3855CD&}началась
+Dialogue: 0,0:00:53.96,0:00:54.94,Default,,0,0,0,,{\c&H3855CD&}полномасштабная {\c&HABD2E7&}война,
+Dialogue: 0,0:00:54.94,0:00:55.22,Default,,0,0,0,,{\c&HABD2E7&}полномасштабная {\c&H3855CD&}война,
+Dialogue: 0,0:00:55.22,0:00:55.80,Default,,0,0,0,,{\c&H3855CD&}уходит {\c&HABD2E7&}— {\c&HABD2E7&}почему {\c&HABD2E7&}сама
+Dialogue: 0,0:00:55.80,0:00:55.83,Default,,0,0,0,,{\c&HABD2E7&}уходит {\c&H3855CD&}— {\c&HABD2E7&}почему {\c&HABD2E7&}сама
+Dialogue: 0,0:00:55.83,0:00:56.18,Default,,0,0,0,,{\c&HABD2E7&}уходит {\c&HABD2E7&}— {\c&H3855CD&}почему {\c&HABD2E7&}сама
+Dialogue: 0,0:00:56.18,0:00:56.57,Default,,0,0,0,,{\c&HABD2E7&}уходит {\c&HABD2E7&}— {\c&HABD2E7&}почему {\c&H3855CD&}сама
+Dialogue: 0,0:00:56.57,0:00:56.93,Default,,0,0,0,,{\c&H3855CD&}война {\c&HABD2E7&}может {\c&HABD2E7&}продолжиться?
+Dialogue: 0,0:00:56.93,0:00:57.19,Default,,0,0,0,,{\c&HABD2E7&}война {\c&H3855CD&}может {\c&HABD2E7&}продолжиться?
+Dialogue: 0,0:00:57.19,0:00:57.97,Default,,0,0,0,,{\c&HABD2E7&}война {\c&HABD2E7&}может {\c&H3855CD&}продолжиться?

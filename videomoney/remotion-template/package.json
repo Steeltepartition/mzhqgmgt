@@ -1,0 +1,52 @@
+{
+  "name": "flat-noir-remotion-template",
+  "version": "1.0.0",
+  "description": "Remotion starter for the Flat Noir Grain illustration style",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.542",
+    "@remotion/fonts": "4.0.542",
+    "@remotion/transitions": "4.0.542",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.542"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "4.0.542",
+    "@remotion/eslint-config-flat": "4.0.542",
+    "@remotion/renderer": "4.0.542",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.12.0",
+    "prettier": "3.8.1",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render DemoVideo out/demo.mp4",
+    "still": "remotion still MirrorScene out/mirror-scene.png",
+    "export:svg": "tsx scripts/export-sprites.tsx",
+    "export:sprites": "tsx scripts/export-sprites.tsx --png",
+    "export:grain": "remotion render GrainPlate out/grain-loop.mp4 --crf=14",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "part1:render": "node scripts/render-part1.mjs out/part1_picture.mp4",
+    "part1:cover": "remotion still Part1Cover out/part1_cover.png",
+    "part1:edl": "tsx scripts/dump-edl.tsx",
+    "warend1:render": "node scripts/render-part1.mjs out/warend1_picture.mp4 12 - WarEnd1",
+    "warend1:edl": "tsx scripts/dump-edl-warend1.tsx",
+    "warend2:render": "node scripts/render-part1.mjs out/warend2_picture.mp4 12 - WarEnd2",
+    "warend2:edl": "tsx scripts/dump-edl-warend2.tsx",
+    "export:pngs": "node scripts/export-pngs.mjs"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

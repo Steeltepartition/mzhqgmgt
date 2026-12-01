@@ -1,0 +1,94 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Rubik ExtraBold,84,&H00ABD2E7,&H00ABD2E7,&H00231412,&H00231412,-1,0,0,0,100,100,0,0,1,6,4,5,160,160,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.11,0:00:00.41,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}Что{\c&HABD2E7&} будет
+Dialogue: 0,0:00:00.41,0:00:01.09,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Что {\c&H3C60E2&}будет{\c&HABD2E7&}
+Dialogue: 0,0:00:01.09,0:00:01.31,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}если{\c&HABD2E7&} война
+Dialogue: 0,0:00:01.31,0:00:01.67,Karaoke,,0,0,0,,{\an5\pos(520,1282)}если {\c&H3C60E2&}война{\c&HABD2E7&}
+Dialogue: 0,0:00:01.67,0:00:02.29,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}закончится{\c&HABD2E7&}\Nзавтра?
+Dialogue: 0,0:00:02.29,0:00:03.16,Karaoke,,0,0,0,,{\an5\pos(520,1282)}закончится\N{\c&H3C60E2&}завтра?{\c&HABD2E7&}
+Dialogue: 0,0:00:03.16,0:00:03.29,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}Не{\c&HABD2E7&} через год
+Dialogue: 0,0:00:03.29,0:00:03.63,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Не {\c&H3C60E2&}через{\c&HABD2E7&} год
+Dialogue: 0,0:00:03.63,0:00:04.28,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Не через {\c&H3C60E2&}год{\c&HABD2E7&}
+Dialogue: 0,0:00:04.28,0:00:04.45,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}Не{\c&HABD2E7&} после
+Dialogue: 0,0:00:04.45,0:00:04.81,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Не {\c&H3C60E2&}после{\c&HABD2E7&}
+Dialogue: 0,0:00:04.81,0:00:05.17,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}долгих{\c&HABD2E7&}\Nпереговоров
+Dialogue: 0,0:00:05.17,0:00:06.22,Karaoke,,0,0,0,,{\an5\pos(520,1282)}долгих\N{\c&H3C60E2&}переговоров{\c&HABD2E7&}
+Dialogue: 0,0:00:06.22,0:00:06.31,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}А{\c&HABD2E7&} внезапно
+Dialogue: 0,0:00:06.31,0:00:07.27,Karaoke,,0,0,0,,{\an5\pos(520,1282)}А {\c&H3C60E2&}внезапно{\c&HABD2E7&}
+Dialogue: 0,0:00:07.27,0:00:07.57,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}Одним{\c&HABD2E7&} указом
+Dialogue: 0,0:00:07.57,0:00:08.51,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Одним {\c&H3C60E2&}указом{\c&HABD2E7&}
+Dialogue: 0,0:00:08.51,0:00:08.88,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}Первые{\c&HABD2E7&} часы —\Nэйфория
+Dialogue: 0,0:00:08.88,0:00:09.64,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Первые {\c&H3C60E2&}часы —{\c&HABD2E7&}\Nэйфория
+Dialogue: 0,0:00:09.64,0:00:10.60,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Первые часы —\N{\c&H3C60E2&}эйфория{\c&HABD2E7&}
+Dialogue: 0,0:00:10.60,0:00:10.97,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}Люди{\c&HABD2E7&} плачут
+Dialogue: 0,0:00:10.97,0:00:11.38,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Люди {\c&H3C60E2&}плачут{\c&HABD2E7&}
+Dialogue: 0,0:00:11.38,0:00:11.54,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}на{\c&HABD2E7&} улицах
+Dialogue: 0,0:00:11.54,0:00:12.14,Karaoke,,0,0,0,,{\an5\pos(520,1282)}на {\c&H3C60E2&}улицах{\c&HABD2E7&}
+Dialogue: 0,0:00:12.14,0:00:12.56,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}Звонят{\c&HABD2E7&} родным
+Dialogue: 0,0:00:12.56,0:00:13.30,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Звонят {\c&H3C60E2&}родным{\c&HABD2E7&}
+Dialogue: 0,0:00:13.30,0:00:13.48,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}«Он{\c&HABD2E7&} живой
+Dialogue: 0,0:00:13.48,0:00:14.18,Karaoke,,0,0,0,,{\an5\pos(520,1282)}«Он {\c&H3C60E2&}живой{\c&HABD2E7&}
+Dialogue: 0,0:00:14.18,0:00:14.48,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}Он{\c&HABD2E7&} едет»
+Dialogue: 0,0:00:14.48,0:00:15.28,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Он {\c&H3C60E2&}едет»{\c&HABD2E7&}
+Dialogue: 0,0:00:15.28,0:00:15.48,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}Но{\c&HABD2E7&} уже
+Dialogue: 0,0:00:15.48,0:00:15.68,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Но {\c&H3C60E2&}уже{\c&HABD2E7&}
+Dialogue: 0,0:00:15.68,0:00:15.82,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}на{\c&HABD2E7&} третий день
+Dialogue: 0,0:00:15.82,0:00:16.18,Karaoke,,0,0,0,,{\an5\pos(520,1282)}на {\c&H3C60E2&}третий{\c&HABD2E7&} день
+Dialogue: 0,0:00:16.18,0:00:16.64,Karaoke,,0,0,0,,{\an5\pos(520,1282)}на третий {\c&H3C60E2&}день{\c&HABD2E7&}
+Dialogue: 0,0:00:16.64,0:00:17.08,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}вокзалы{\c&HABD2E7&}\Nперестают\Nсправляться
+Dialogue: 0,0:00:17.08,0:00:17.54,Karaoke,,0,0,0,,{\an5\pos(520,1282)}вокзалы\N{\c&H3C60E2&}перестают{\c&HABD2E7&}\Nсправляться
+Dialogue: 0,0:00:17.54,0:00:18.43,Karaoke,,0,0,0,,{\an5\pos(520,1282)}вокзалы\Nперестают\N{\c&H3C60E2&}справляться{\c&HABD2E7&}
+Dialogue: 0,0:00:18.43,0:00:18.82,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}Поезда{\c&HABD2E7&} идут
+Dialogue: 0,0:00:18.82,0:00:19.14,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Поезда {\c&H3C60E2&}идут{\c&HABD2E7&}
+Dialogue: 0,0:00:19.14,0:00:19.50,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}один{\c&HABD2E7&} за другим
+Dialogue: 0,0:00:19.50,0:00:19.60,Karaoke,,0,0,0,,{\an5\pos(520,1282)}один {\c&H3C60E2&}за{\c&HABD2E7&} другим
+Dialogue: 0,0:00:19.60,0:00:20.32,Karaoke,,0,0,0,,{\an5\pos(520,1282)}один за {\c&H3C60E2&}другим{\c&HABD2E7&}
+Dialogue: 0,0:00:20.32,0:00:20.48,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}В{\c&HABD2E7&} них —
+Dialogue: 0,0:00:20.48,0:00:20.92,Karaoke,,0,0,0,,{\an5\pos(520,1282)}В {\c&H3C60E2&}них —{\c&HABD2E7&}
+Dialogue: 0,0:00:20.92,0:00:21.04,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}не{\c&HABD2E7&} только те
+Dialogue: 0,0:00:21.04,0:00:21.36,Karaoke,,0,0,0,,{\an5\pos(520,1282)}не {\c&H3C60E2&}только{\c&HABD2E7&} те
+Dialogue: 0,0:00:21.36,0:00:21.52,Karaoke,,0,0,0,,{\an5\pos(520,1282)}не только {\c&H3C60E2&}те{\c&HABD2E7&}
+Dialogue: 0,0:00:21.52,0:00:21.76,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}кого{\c&HABD2E7&} ждали
+Dialogue: 0,0:00:21.76,0:00:22.40,Karaoke,,0,0,0,,{\an5\pos(520,1282)}кого {\c&H3C60E2&}ждали{\c&HABD2E7&}
+Dialogue: 0,0:00:22.40,0:00:22.52,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}В{\c&HABD2E7&} них — те
+Dialogue: 0,0:00:22.52,0:00:22.74,Karaoke,,0,0,0,,{\an5\pos(520,1282)}В {\c&H3C60E2&}них —{\c&HABD2E7&} те
+Dialogue: 0,0:00:22.74,0:00:23.20,Karaoke,,0,0,0,,{\an5\pos(520,1282)}В них — {\c&H3C60E2&}те{\c&HABD2E7&}
+Dialogue: 0,0:00:23.20,0:00:23.42,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}кого{\c&HABD2E7&} ещё вчера
+Dialogue: 0,0:00:23.42,0:00:23.62,Karaoke,,0,0,0,,{\an5\pos(520,1282)}кого {\c&H3C60E2&}ещё{\c&HABD2E7&} вчера
+Dialogue: 0,0:00:23.62,0:00:23.98,Karaoke,,0,0,0,,{\an5\pos(520,1282)}кого ещё {\c&H3C60E2&}вчера{\c&HABD2E7&}
+Dialogue: 0,0:00:23.98,0:00:24.40,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}держали{\c&HABD2E7&} за\Nрешёткой
+Dialogue: 0,0:00:24.40,0:00:24.50,Karaoke,,0,0,0,,{\an5\pos(520,1282)}держали {\c&H3C60E2&}за{\c&HABD2E7&}\Nрешёткой
+Dialogue: 0,0:00:24.50,0:00:25.41,Karaoke,,0,0,0,,{\an5\pos(520,1282)}держали за\N{\c&H3C60E2&}решёткой{\c&HABD2E7&}
+Dialogue: 0,0:00:25.41,0:00:25.50,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}И{\c&HABD2E7&} пока все
+Dialogue: 0,0:00:25.50,0:00:25.76,Karaoke,,0,0,0,,{\an5\pos(520,1282)}И {\c&H3C60E2&}пока{\c&HABD2E7&} все
+Dialogue: 0,0:00:25.76,0:00:26.00,Karaoke,,0,0,0,,{\an5\pos(520,1282)}И пока {\c&H3C60E2&}все{\c&HABD2E7&}
+Dialogue: 0,0:00:26.00,0:00:26.60,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}обнимаются{\c&HABD2E7&}\Nна перронах…
+Dialogue: 0,0:00:26.60,0:00:26.72,Karaoke,,0,0,0,,{\an5\pos(520,1282)}обнимаются\N{\c&H3C60E2&}на{\c&HABD2E7&} перронах…
+Dialogue: 0,0:00:26.72,0:00:27.52,Karaoke,,0,0,0,,{\an5\pos(520,1282)}обнимаются\Nна {\c&H3C60E2&}перронах…{\c&HABD2E7&}
+Dialogue: 0,0:00:27.52,0:00:27.91,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}никто{\c&HABD2E7&} не задаёт
+Dialogue: 0,0:00:27.91,0:00:28.07,Karaoke,,0,0,0,,{\an5\pos(520,1282)}никто {\c&H3C60E2&}не{\c&HABD2E7&} задаёт
+Dialogue: 0,0:00:28.07,0:00:28.49,Karaoke,,0,0,0,,{\an5\pos(520,1282)}никто не {\c&H3C60E2&}задаёт{\c&HABD2E7&}
+Dialogue: 0,0:00:28.49,0:00:28.91,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}главный{\c&HABD2E7&} вопрос
+Dialogue: 0,0:00:28.91,0:00:29.80,Karaoke,,0,0,0,,{\an5\pos(520,1282)}главный {\c&H3C60E2&}вопрос{\c&HABD2E7&}
+Dialogue: 0,0:00:29.80,0:00:30.17,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}Что{\c&HABD2E7&} будет
+Dialogue: 0,0:00:30.17,0:00:30.71,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Что {\c&H3C60E2&}будет{\c&HABD2E7&}
+Dialogue: 0,0:00:30.71,0:00:30.99,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}когда{\c&HABD2E7&} эти люди
+Dialogue: 0,0:00:30.99,0:00:31.19,Karaoke,,0,0,0,,{\an5\pos(520,1282)}когда {\c&H3C60E2&}эти{\c&HABD2E7&} люди
+Dialogue: 0,0:00:31.19,0:00:31.47,Karaoke,,0,0,0,,{\an5\pos(520,1282)}когда эти {\c&H3C60E2&}люди{\c&HABD2E7&}
+Dialogue: 0,0:00:31.47,0:00:31.99,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}окажутся{\c&HABD2E7&} дома?
+Dialogue: 0,0:00:31.99,0:00:32.74,Karaoke,,0,0,0,,{\an5\pos(520,1282)}окажутся {\c&H3C60E2&}дома?{\c&HABD2E7&}
+Dialogue: 0,0:00:32.74,0:00:33.65,Karaoke,,0,0,0,,{\an5\pos(520,1282)}{\c&H3C60E2&}Продолжение —{\c&HABD2E7&}\Nво второй части
+Dialogue: 0,0:00:33.65,0:00:33.79,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Продолжение —\N{\c&H3C60E2&}во{\c&HABD2E7&} второй части
+Dialogue: 0,0:00:33.79,0:00:34.15,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Продолжение —\Nво {\c&H3C60E2&}второй{\c&HABD2E7&} части
+Dialogue: 0,0:00:34.15,0:00:34.72,Karaoke,,0,0,0,,{\an5\pos(520,1282)}Продолжение —\Nво второй {\c&H3C60E2&}части{\c&HABD2E7&}

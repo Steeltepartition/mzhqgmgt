@@ -1,0 +1,316 @@
+{
+ "film": "War ends tomorrow, part 2",
+ "status": "FINAL_FORCED_ALIGNED",
+ "frame": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1189
+ },
+ "safeZone": {
+  "captions": {
+   "centerX": 520,
+   "centerY": 1282,
+   "maxWidth": 760,
+   "xRange": [
+    140,
+    900
+   ],
+   "note": "three-line captions span about y 1146-1418"
+  },
+  "reserved": {
+   "top": 210,
+   "bottom": 480,
+   "rightRail": 150
+  }
+ },
+ "captions": {
+  "chunks": 34,
+  "words": 87,
+  "wordsPerChunk": [
+   2,
+   4
+  ]
+ },
+ "shots": [
+  {
+   "index": 1,
+   "id": "return",
+   "start": 0,
+   "end": 1.585,
+   "startFrame": 0,
+   "endFrame": 48,
+   "seconds": 1.6,
+   "transition": "cut",
+   "narration": "Они возвращаются.",
+   "picture": [
+    "«Они» — three men with kit bags walk towards the city at dawn, their backs to us",
+    "«возвращаются.» — the windows of the city come on"
+   ]
+  },
+  {
+   "index": 2,
+   "id": "thousands",
+   "start": 1.585,
+   "end": 4.195,
+   "startFrame": 48,
+   "endFrame": 126,
+   "seconds": 2.6,
+   "transition": "cut",
+   "narration": "Сотни тысяч. Одновременно.",
+   "picture": [
+    "«Сотни тысяч.» — rows of men fill the field from the horizon, one row after another",
+    "«Одновременно.» — the four near rows arrive together"
+   ]
+  },
+  {
+   "index": 3,
+   "id": "family",
+   "start": 4.195,
+   "end": 6.125,
+   "startFrame": 126,
+   "endFrame": 184,
+   "seconds": 1.93,
+   "transition": "cut",
+   "narration": "Кто-то — к жене и детям.",
+   "picture": [
+    "«Кто-то — к» — a soldier on the landing; the door of the flat opens onto a lit room",
+    "«жене» — the wife in the doorway",
+    "«и детям.» — the child, arms up"
+   ]
+  },
+  {
+   "index": 4,
+   "id": "empty-flat",
+   "start": 6.125,
+   "end": 8.155,
+   "startFrame": 184,
+   "endFrame": 245,
+   "seconds": 2.03,
+   "transition": "cut",
+   "narration": "Кто-то — в пустую квартиру.",
+   "picture": [
+    "«Кто-то —» — a dark room, a man with his back to us, his bag on the floor",
+    "«в пустую квартиру.» — the bare bulb comes on: pale squares on the wall where pictures hung"
+   ]
+  },
+  {
+   "index": 5,
+   "id": "entrance",
+   "start": 8.155,
+   "end": 11.72,
+   "startFrame": 245,
+   "endFrame": 352,
+   "seconds": 3.57,
+   "transition": "cut",
+   "narration": "А кто-то — в тот же подъезд, из которого уходил под конвоем.",
+   "picture": [
+    "«А кто-то —» — a man walks up to the entrance of a panel house",
+    "«в тот же подъезд,» — the lamp over the door comes on",
+    "«из которого уходил» — a memory: the same man in the same doorway",
+    "«под конвоем.» — two policemen at his sides"
+   ]
+  },
+  {
+   "index": 6,
+   "id": "pay",
+   "start": 11.72,
+   "end": 14.335,
+   "startFrame": 352,
+   "endFrame": 431,
+   "seconds": 2.63,
+   "transition": "cut",
+   "narration": "На фронте платили в три-четыре раза больше.",
+   "picture": [
+    "«На фронте платили» — two stacks on a desk, «ДОМА» and «ФРОНТ», level with each other",
+    "«в три-четыре» — the front stack grows to ×3, then ×4",
+    "«раза больше.» — it stays four times as tall"
+   ]
+  },
+  {
+   "index": 7,
+   "id": "no-pay",
+   "start": 14.335,
+   "end": 15.995,
+   "startFrame": 431,
+   "endFrame": 480,
+   "seconds": 1.63,
+   "transition": "cut",
+   "narration": "Дома такой зарплаты нет.",
+   "picture": [
+    "«Дома такой» — the soldier and the small home stack; the tall stack as a thought",
+    "«зарплаты нет.» — the cross lands on the thought, his face falls"
+   ]
+  },
+  {
+   "index": 8,
+   "id": "jobs",
+   "start": 15.995,
+   "end": 17.285,
+   "startFrame": 480,
+   "endFrame": 519,
+   "seconds": 1.3,
+   "transition": "cut",
+   "narration": "Работа уже занята.",
+   "picture": [
+    "«Работа уже» — three people at their screens behind a counter",
+    "«занята.» — the plate «МЕСТ НЕТ»"
+   ]
+  },
+  {
+   "index": 9,
+   "id": "fist",
+   "start": 17.285,
+   "end": 19.98,
+   "startFrame": 519,
+   "endFrame": 600,
+   "seconds": 2.7,
+   "transition": "cut",
+   "narration": "А привычка решать всё силой — осталась.",
+   "picture": [
+    "«А привычка решать всё» — an open hand reaches in",
+    "«силой —» — it closes into a fist",
+    "«осталась.» — the fist stays, the light goes down"
+   ]
+  },
+  {
+   "index": 10,
+   "id": "fight",
+   "start": 19.98,
+   "end": 22.565,
+   "startFrame": 600,
+   "endFrame": 677,
+   "seconds": 2.57,
+   "transition": "cut",
+   "narration": "Первые драки появляются уже через неделю.",
+   "picture": [
+    "«Первые» — two men under a yard lamp at night",
+    "«драки» — one shoves the other",
+    "«появляются уже через неделю.» — the calendar leaf «НЕДЕЛЯ 1» on «через»"
+   ]
+  },
+  {
+   "index": 11,
+   "id": "knife",
+   "start": 22.565,
+   "end": 24.14,
+   "startFrame": 677,
+   "endFrame": 725,
+   "seconds": 1.6,
+   "transition": "cut",
+   "narration": "Потом — поножовщина.",
+   "picture": [
+    "«Потом —» — a fist with a knife comes in from the side",
+    "«поножовщина.» — the light runs along the blade"
+   ]
+  },
+  {
+   "index": 12,
+   "id": "shots",
+   "start": 24.14,
+   "end": 26.06,
+   "startFrame": 725,
+   "endFrame": 782,
+   "seconds": 1.9,
+   "transition": "cut",
+   "narration": "Потом — выстрелы во дворах.",
+   "picture": [
+    "«Потом —» — the yard at night, almost every window lit",
+    "«выстрелы» — three flashes between the houses",
+    "«во дворах.» — the windows go dark one after another"
+   ]
+  },
+  {
+   "index": 13,
+   "id": "police",
+   "start": 26.06,
+   "end": 28.98,
+   "startFrame": 782,
+   "endFrame": 870,
+   "seconds": 2.93,
+   "transition": "cut",
+   "narration": "Полиция говорит, что «ситуация под контролем».",
+   "picture": [
+    "«Полиция» — an officer at a lectern",
+    "«говорит, что» — a speech bubble with a tick",
+    "«ситуация под контролем».» — the plate «ПОД КОНТРОЛЕМ» on the lectern"
+   ]
+  },
+  {
+   "index": 14,
+   "id": "news",
+   "start": 28.98,
+   "end": 31.845,
+   "startFrame": 870,
+   "endFrame": 956,
+   "seconds": 2.87,
+   "transition": "cut",
+   "narration": "Но каждый вечер новости становятся жёстче.",
+   "picture": [
+    "«Но каждый вечер» — the hero on the sofa in front of the news: first evening, a fight",
+    "«новости становятся» — second evening: a knife, the tag «СРОЧНО»",
+    "«жёстче.» — third evening: a pistol, the screen turns dark red"
+   ]
+  },
+  {
+   "index": 15,
+   "id": "bags",
+   "start": 31.845,
+   "end": 34.157,
+   "startFrame": 956,
+   "endFrame": 1025,
+   "seconds": 2.3,
+   "transition": "cut",
+   "narration": "И самое страшное — никто не знает,",
+   "picture": [
+    "«И самое страшное —» — three kit bags on the platform by the train, one on each word",
+    "«никто не знает,» — a large accent question mark over them"
+   ]
+  },
+  {
+   "index": 16,
+   "id": "weapons",
+   "start": 34.157,
+   "end": 36.69,
+   "startFrame": 1025,
+   "endFrame": 1101,
+   "seconds": 2.53,
+   "transition": "cut",
+   "narration": "сколько оружия приехало вместе с ними.",
+   "picture": [
+    "«сколько» — one bag up close",
+    "«оружия приехало» — it turns see-through: a pistol, a grenade, a magazine",
+    "«вместе с ними.» — the bags next to it show theirs"
+   ]
+  },
+  {
+   "index": 17,
+   "id": "souvenir",
+   "start": 36.69,
+   "end": 37.7,
+   "startFrame": 1101,
+   "endFrame": 1131,
+   "seconds": 1,
+   "transition": "cut",
+   "narration": "«На память».",
+   "picture": [
+    "««На память».» — a shelf at home: a helmet, a pistol, the tag «НА ПАМЯТЬ»"
+   ]
+  },
+  {
+   "index": 18,
+   "id": "outro",
+   "start": 37.7,
+   "end": 39.633,
+   "startFrame": 1131,
+   "endFrame": 1189,
+   "seconds": 1.93,
+   "transition": "cut",
+   "narration": "Продолжение — в третьей части.",
+   "picture": [
+    "«Продолжение —» — the entrance at night; the lamp comes on over a man waiting by the door",
+    "«в третьей части.» — the plate «ЧАСТЬ 3»"
+   ]
+  }
+ ]
+}
