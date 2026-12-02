@@ -4,6 +4,7 @@ import { Mirror } from "./art/Mirror";
 import { MIRROR_ROOM, MirrorRoom } from "./art/MirrorRoom";
 import { Sink, StoneBox } from "./art/Props";
 import { TimerDisplay } from "./art/TimerDisplay";
+import { DOLLAR1_SPRITES } from "./dollar1/sprites";
 import { PART1_SPRITES } from "./part1/sprites";
 import { WAREND1_SPRITES } from "./warend1/sprites";
 import { WAREND2_SPRITES } from "./warend2/sprites";
@@ -122,4 +123,5 @@ export const SPRITES: Record<string, Sprite> = {
   ...WAREND1_SPRITES,
   ...WAREND2_SPRITES,
   ...WAREND3_SPRITES,
+  ...DOLLAR1_SPRITES,
 };

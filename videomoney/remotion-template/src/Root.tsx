@@ -1,6 +1,7 @@
 import { Composition, Folder, Still } from "remotion";
 import "./fonts";
 import { DEMO_SECONDS, DemoVideo } from "./DemoVideo";
+import { Dollar1, DOLLAR1_FPS, DOLLAR1_FRAMES } from "./dollar1/Dollar1";
 import { GrainPlate, spriteMetadata, SpriteStill } from "./Export";
 import { Part1Cover } from "./part1/Cover";
 import { Part1, PART1_FPS, PART1_FRAMES } from "./part1/Part1";
@@ -90,6 +91,24 @@ export const RemotionRoot: React.FC = () => {
           component={WarEnd3}
           durationInFrames={WAREND3_FRAMES}
           fps={WAREND3_FPS}
+          width={width}
+          height={height}
+          defaultProps={{
+            captions: true,
+            grain: true,
+            guides: false,
+            audio: true,
+            picture: true,
+          }}
+        />
+      </Folder>
+
+      <Folder name="Dollar">
+        <Composition
+          id="Dollar1"
+          component={Dollar1}
+          durationInFrames={DOLLAR1_FRAMES}
+          fps={DOLLAR1_FPS}
           width={width}
           height={height}
           defaultProps={{

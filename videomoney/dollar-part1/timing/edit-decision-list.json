@@ -1,0 +1,440 @@
+{
+ "film": "Dollar for one rouble, part 1",
+ "status": "FINAL_FORCED_ALIGNED",
+ "frame": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1830
+ },
+ "safeZone": {
+  "captions": {
+   "centerX": 520,
+   "centerY": 1282,
+   "maxWidth": 760,
+   "xRange": [
+    140,
+    900
+   ],
+   "note": "three-line captions span about y 1146-1418"
+  },
+  "reserved": {
+   "top": 210,
+   "bottom": 480,
+   "rightRail": 150
+  }
+ },
+ "captions": {
+  "chunks": 55,
+  "words": 136,
+  "wordsPerChunk": [
+   2,
+   4
+  ]
+ },
+ "shots": [
+  {
+   "index": 1,
+   "id": "hook-board",
+   "start": 0,
+   "end": 1.935,
+   "startFrame": 0,
+   "endFrame": 59,
+   "seconds": 1.97,
+   "transition": "cut",
+   "narration": "Что будет, если завтра",
+   "picture": [
+    "«Что будет, если» — the rate board of an exchange office: USD 92.4x, EUR, CNY, the last digits wavering",
+    "«завтра» — a calendar leaf «ЗАВТРА» with a question mark"
+   ]
+  },
+  {
+   "index": 2,
+   "id": "hook-scales",
+   "start": 1.935,
+   "end": 5.382,
+   "startFrame": 59,
+   "endFrame": 162,
+   "seconds": 3.43,
+   "transition": "cut",
+   "narration": "один доллар станет стоить ровно один рубль?",
+   "picture": [
+    "«один доллар» — a dollar coin drops into the left pan of the scales; in the right pan a stack of roubles, plate «92 ₽»",
+    "«станет стоить» — the scales level out",
+    "«ровно один» — the stack shrinks to a single coin, the plate counts down to «1 ₽», the beam wobbles",
+    "«рубль?» — the scales balance again, «=» between the pans; the board above rolls over to 1.00"
+   ]
+  },
+  {
+   "index": 3,
+   "id": "not-years",
+   "start": 5.382,
+   "end": 6.842,
+   "startFrame": 162,
+   "endFrame": 206,
+   "seconds": 1.47,
+   "transition": "cut",
+   "narration": "Не через двадцать лет.",
+   "picture": [
+    "«Не через двадцать» — a pile of calendars, the top leaf «20 ЛЕТ», an hourglass running",
+    "«лет.» — the cross lands on the calendar"
+   ]
+  },
+  {
+   "index": 4,
+   "id": "not-reforms",
+   "start": 6.842,
+   "end": 8.85,
+   "startFrame": 206,
+   "endFrame": 266,
+   "seconds": 2,
+   "transition": "cut",
+   "narration": "Не после десятилетий реформ.",
+   "picture": [
+    "«Не после десятилетий» — three papers «РЕФОРМА», one per word, over a desk where the piles keep growing",
+    "«реформ.» — the cross lands on them"
+   ]
+  },
+  {
+   "index": 5,
+   "id": "overnight",
+   "start": 8.85,
+   "end": 11.164,
+   "startFrame": 266,
+   "endFrame": 335,
+   "seconds": 2.3,
+   "transition": "cut",
+   "narration": "А внезапно. За одну ночь.",
+   "picture": [
+    "«А внезапно.» — an exchange kiosk at night, the clock at 23:59, the moon climbing",
+    "«За одну ночь.» — on «ночь» the clock turns to 00:00 and the board rolls over: USD 1.00, EUR 1.08"
+   ]
+  },
+  {
+   "index": 6,
+   "id": "first-hours",
+   "start": 11.164,
+   "end": 13.98,
+   "startFrame": 335,
+   "endFrame": 420,
+   "seconds": 2.83,
+   "transition": "cut",
+   "narration": "Первые часы — шок и эйфория.",
+   "picture": [
+    "«Первые часы —» — three people in the street, the hero in the middle; the clock counts 00:00 → 03:00, their phones light up",
+    "«шок» — their faces turn surprised",
+    "«и эйфория.» — arms up, dollar notes fall from the sky, the windows of the city come on"
+   ]
+  },
+  {
+   "index": 7,
+   "id": "app-open",
+   "start": 13.98,
+   "end": 15.985,
+   "startFrame": 420,
+   "endFrame": 480,
+   "seconds": 2,
+   "transition": "cut",
+   "narration": "Люди открывают банковские приложения",
+   "picture": [
+    "«Люди открывают» — the home screen of a phone; the bank's icon is tapped",
+    "«банковские» — the bank app opens, the salary card is loading",
+    "«приложения» — a notice drops in: «USD = 1.00 ₽»"
+   ]
+  },
+  {
+   "index": 8,
+   "id": "eyes",
+   "start": 15.985,
+   "end": 17.8,
+   "startFrame": 480,
+   "endFrame": 534,
+   "seconds": 1.8,
+   "transition": "cut",
+   "narration": "и не верят своим глазам.",
+   "picture": [
+    "«и не верят» — the hero's face in the light of the phone; he blinks",
+    "«своим глазам.» — blinks again, leans closer, a drop of sweat on his temple"
+   ]
+  },
+  {
+   "index": 9,
+   "id": "salary",
+   "start": 17.8,
+   "end": 19.666,
+   "startFrame": 534,
+   "endFrame": 590,
+   "seconds": 1.87,
+   "transition": "cut",
+   "narration": "Зарплата в восемьдесят тысяч рублей",
+   "picture": [
+    "«Зарплата в» — the bank app, the card «ЗАРПЛАТА»",
+    "«восемьдесят тысяч рублей» — the amount appears: «80 000 ₽»"
+   ]
+  },
+  {
+   "index": 10,
+   "id": "turns",
+   "start": 19.666,
+   "end": 23.488,
+   "startFrame": 590,
+   "endFrame": 705,
+   "seconds": 3.83,
+   "transition": "cut",
+   "narration": "на экране вдруг превращается в восемьдесят тысяч долларов.",
+   "picture": [
+    "«на экране вдруг» — closer on the card; a line of light runs across it",
+    "«превращается в» — the sign turns on its axis: ₽ becomes $",
+    "«восемьдесят тысяч долларов.» — «80 000 $», the line under it reads «1 $ = 1 ₽»; the card warms up, coins pop around it"
+   ]
+  },
+  {
+   "index": 11,
+   "id": "goods",
+   "start": 23.488,
+   "end": 26.93,
+   "startFrame": 705,
+   "endFrame": 808,
+   "seconds": 3.43,
+   "transition": "cut",
+   "narration": "Смартфоны, зарубежные машины, билеты на самолёт —",
+   "picture": [
+    "«Смартфоны,» — a new phone on a shelf, tag «$ 1 000»",
+    "«зарубежные машины,» — a car rolls in, tag «$ 40 000»",
+    "«билеты на самолёт —» — a plane flies in, a boarding pass under it, tag «$ 500»"
+   ]
+  },
+  {
+   "index": 12,
+   "id": "almost-free",
+   "start": 26.93,
+   "end": 29.13,
+   "startFrame": 808,
+   "endFrame": 874,
+   "seconds": 2.2,
+   "transition": "cut",
+   "narration": "всё кажется почти бесплатным.",
+   "picture": [
+    "«всё кажется» — the three tags turn over: the same numbers, now in roubles",
+    "«почти бесплатным.» — a sticker «−99%» lands on each"
+   ]
+  },
+  {
+   "index": 13,
+   "id": "exchanges",
+   "start": 29.13,
+   "end": 30.53,
+   "startFrame": 874,
+   "endFrame": 916,
+   "seconds": 1.4,
+   "transition": "cut",
+   "narration": "На биржах и в обменниках",
+   "picture": [
+    "«На биржах» — a trading screen: after a calm row, three candles fall off a cliff",
+    "«и в обменниках» — under it the board of an exchange office: USD 1.00, EUR 1.08"
+   ]
+  },
+  {
+   "index": 14,
+   "id": "panic",
+   "start": 30.53,
+   "end": 32.711,
+   "startFrame": 916,
+   "endFrame": 982,
+   "seconds": 2.2,
+   "transition": "cut",
+   "narration": "в тот же час начинается паника.",
+   "picture": [
+    "«в тот же час» — the kiosk at 00:41; people gather in front of it",
+    "«начинается» — the crowd closes in on the window",
+    "«паника.» — three alarm signs over the crowd"
+   ]
+  },
+  {
+   "index": 15,
+   "id": "halt",
+   "start": 32.711,
+   "end": 34.131,
+   "startFrame": 982,
+   "endFrame": 1024,
+   "seconds": 1.4,
+   "transition": "cut",
+   "narration": "Торги останавливают.",
+   "picture": [
+    "«Торги» — the trading screen again, three traders in front of it",
+    "«останавливают.» — the pause sign lands on the screen, the candles go grey; plate «ТОРГИ ОСТАНОВЛЕНЫ»"
+   ]
+  },
+  {
+   "index": 16,
+   "id": "limits",
+   "start": 34.131,
+   "end": 37.15,
+   "startFrame": 1024,
+   "endFrame": 1115,
+   "seconds": 3.03,
+   "transition": "cut",
+   "narration": "Банки вводят жёсткие лимиты на снятие наличных,",
+   "picture": [
+    "«Банки вводят» — the hero at a cash machine, plate «БАНК»",
+    "«жёсткие лимиты» — the screen turns dark red: «ЛИМИТ» and a gauge",
+    "«на снятие наличных,» — one note comes out, the gauge runs empty; he reaches for it"
+   ]
+  },
+  {
+   "index": 17,
+   "id": "shops-close",
+   "start": 37.15,
+   "end": 39.793,
+   "startFrame": 1115,
+   "endFrame": 1194,
+   "seconds": 2.63,
+   "transition": "cut",
+   "narration": "а магазины экстренно закрываются на переоценку,",
+   "picture": [
+    "«а магазины экстренно» — a shop front with goods in the window, a customer at the door; the light blinks",
+    "«закрываются» — the roller shutters come down over the window and the door",
+    "«на переоценку,» — plate «ПЕРЕОЦЕНКА» on the shutter"
+   ]
+  },
+  {
+   "index": 18,
+   "id": "nobody-knows",
+   "start": 39.793,
+   "end": 41.355,
+   "startFrame": 1194,
+   "endFrame": 1241,
+   "seconds": 1.57,
+   "transition": "cut",
+   "narration": "потому что никто не понимает,",
+   "picture": [
+    "«потому что» — the seller behind the counter, the numbers on the till racing",
+    "«никто» — a question mark over his head",
+    "«не понимает,» — he shrugs, the till shows dashes"
+   ]
+  },
+  {
+   "index": 19,
+   "id": "what-price",
+   "start": 41.355,
+   "end": 43.735,
+   "startFrame": 1241,
+   "endFrame": 1313,
+   "seconds": 2.4,
+   "transition": "cut",
+   "narration": "по какой цене теперь продавать товар.",
+   "picture": [
+    "«по какой цене» — three boxes on a shelf, the numbers on their price tags spinning",
+    "«теперь продавать товар.» — the tags stop on «? ₽», one per word"
+   ]
+  },
+  {
+   "index": 20,
+   "id": "buy-currency",
+   "start": 43.735,
+   "end": 46.28,
+   "startFrame": 1313,
+   "endFrame": 1389,
+   "seconds": 2.53,
+   "transition": "cut",
+   "narration": "И пока одни пытаются срочно скупить валюту,",
+   "picture": [
+    "«И пока одни» — the kiosk window up close, a crowd in front of it",
+    "«пытаются срочно» — hands with rouble notes go up",
+    "«скупить валюту,» — the stack of dollars behind the glass melts away"
+   ]
+  },
+  {
+   "index": 21,
+   "id": "vacation",
+   "start": 46.28,
+   "end": 49.785,
+   "startFrame": 1389,
+   "endFrame": 1494,
+   "seconds": 3.5,
+   "transition": "cut",
+   "narration": "а другие считают, сколько теперь стоит отпуск за границей…",
+   "picture": [
+    "«а другие считают,» — the hero with a calculator, the digits racing",
+    "«сколько теперь стоит» — it stops on 1500; a tag «1 500 ₽»",
+    "«отпуск за границей…» — a thought bubble: an island with a palm; a plane flies across it"
+   ]
+  },
+  {
+   "index": 22,
+   "id": "economists",
+   "start": 49.785,
+   "end": 52.137,
+   "startFrame": 1494,
+   "endFrame": 1565,
+   "seconds": 2.37,
+   "transition": "cut",
+   "narration": "экономисты хватаются за голову.",
+   "picture": [
+    "«экономисты» — an economist in glasses in front of a board «ЭКОНОМИКА»: the curve bends down",
+    "«хватаются за голову.» — his hands go to his head, his face turns scared"
+   ]
+  },
+  {
+   "index": 23,
+   "id": "third-day",
+   "start": 52.137,
+   "end": 54.555,
+   "startFrame": 1565,
+   "endFrame": 1637,
+   "seconds": 2.4,
+   "transition": "cut",
+   "narration": "Ведь уже на третьи сутки выясняется:",
+   "picture": [
+    "«Ведь уже на третьи сутки» — calendar leaves «СУТКИ» 1, 2, 3; under them a dollar coin, an alarm sign, a falling line",
+    "«выясняется:» — the third one grows and its line drops to the bottom"
+   ]
+  },
+  {
+   "index": 24,
+   "id": "dominoes",
+   "start": 54.555,
+   "end": 56.879,
+   "startFrame": 1637,
+   "endFrame": 1707,
+   "seconds": 2.33,
+   "transition": "cut",
+   "narration": "такой курс способен обрушить экономику",
+   "picture": [
+    "«такой курс способен» — the board «USD 1.00» slides in towards a row of dominoes: bank, factory, shop, jobs, home",
+    "«обрушить экономику» — it knocks the first one over; they fall one after another"
+   ]
+  },
+  {
+   "index": 25,
+   "id": "faster",
+   "start": 56.879,
+   "end": 58.899,
+   "startFrame": 1707,
+   "endFrame": 1767,
+   "seconds": 2,
+   "transition": "cut",
+   "narration": "быстрее любого кризиса.",
+   "picture": [
+    "«быстрее» — a chart «ЭКОНОМИКА»: three earlier crises slide down slowly",
+    "«любого» — the accent line drops almost straight",
+    "«кризиса.» — plate «КУРС 1:1» at its foot"
+   ]
+  },
+  {
+   "index": 26,
+   "id": "outro",
+   "start": 58.899,
+   "end": 61,
+   "startFrame": 1767,
+   "endFrame": 1830,
+   "seconds": 2.1,
+   "transition": "cut",
+   "narration": "Продолжение — во второй части.",
+   "picture": [
+    "«Продолжение —» — the kiosk at night with 1.00 on its board, the hero in front of it; the lights of the city go out",
+    "«во второй части.» — the plate «ЧАСТЬ 2»"
+   ]
+  }
+ ]
+}

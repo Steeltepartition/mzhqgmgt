@@ -1,0 +1,973 @@
+{
+ "sound": {
+  "offset_ms": 0.0,
+  "correlation": 0.9999
+ },
+ "karaoke": {
+  "frames_read": 1830,
+  "words": 136,
+  "words_located": 136,
+  "not_located": [],
+  "frame_exact": 136,
+  "picture_minus_sound_ms": {
+   "mean": -15.6,
+   "min": -30.0,
+   "max": 3.0
+  },
+  "note": "negative = the highlight appears before the sound; one frame is 33.3 ms"
+ },
+ "per_word": [
+  {
+   "word": "Что",
+   "onset": 0.095,
+   "frame_expected": 2,
+   "frame_seen": 2,
+   "picture_minus_sound_ms": -28.3
+  },
+  {
+   "word": "будет,",
+   "onset": 0.39,
+   "frame_expected": 11,
+   "frame_seen": 11,
+   "picture_minus_sound_ms": -23.3
+  },
+  {
+   "word": "если",
+   "onset": 1.07,
+   "frame_expected": 32,
+   "frame_seen": 32,
+   "picture_minus_sound_ms": -3.3
+  },
+  {
+   "word": "завтра",
+   "onset": 1.45,
+   "frame_expected": 43,
+   "frame_seen": 43,
+   "picture_minus_sound_ms": -16.7
+  },
+  {
+   "word": "один",
+   "onset": 1.965,
+   "frame_expected": 59,
+   "frame_seen": 59,
+   "picture_minus_sound_ms": 1.7
+  },
+  {
+   "word": "доллар",
+   "onset": 2.371,
+   "frame_expected": 71,
+   "frame_seen": 71,
+   "picture_minus_sound_ms": -4.3
+  },
+  {
+   "word": "станет",
+   "onset": 2.945,
+   "frame_expected": 88,
+   "frame_seen": 88,
+   "picture_minus_sound_ms": -11.7
+  },
+  {
+   "word": "стоить",
+   "onset": 3.311,
+   "frame_expected": 99,
+   "frame_seen": 99,
+   "picture_minus_sound_ms": -11.0
+  },
+  {
+   "word": "ровно",
+   "onset": 3.751,
+   "frame_expected": 112,
+   "frame_seen": 112,
+   "picture_minus_sound_ms": -17.7
+  },
+  {
+   "word": "один",
+   "onset": 4.215,
+   "frame_expected": 126,
+   "frame_seen": 126,
+   "picture_minus_sound_ms": -15.0
+  },
+  {
+   "word": "рубль?",
+   "onset": 4.592,
+   "frame_expected": 137,
+   "frame_seen": 137,
+   "picture_minus_sound_ms": -25.3
+  },
+  {
+   "word": "Не",
+   "onset": 5.412,
+   "frame_expected": 162,
+   "frame_seen": 162,
+   "picture_minus_sound_ms": -12.0
+  },
+  {
+   "word": "через",
+   "onset": 5.532,
+   "frame_expected": 166,
+   "frame_seen": 166,
+   "picture_minus_sound_ms": 1.3
+  },
+  {
+   "word": "двадцать",
+   "onset": 5.812,
+   "frame_expected": 174,
+   "frame_seen": 174,
+   "picture_minus_sound_ms": -12.0
+  },
+  {
+   "word": "лет.",
+   "onset": 6.252,
+   "frame_expected": 187,
+   "frame_seen": 187,
+   "picture_minus_sound_ms": -18.7
+  },
+  {
+   "word": "Не",
+   "onset": 6.872,
+   "frame_expected": 206,
+   "frame_seen": 206,
+   "picture_minus_sound_ms": -5.3
+  },
+  {
+   "word": "после",
+   "onset": 7.06,
+   "frame_expected": 211,
+   "frame_seen": 211,
+   "picture_minus_sound_ms": -26.7
+  },
+  {
+   "word": "десятилетий",
+   "onset": 7.352,
+   "frame_expected": 220,
+   "frame_seen": 220,
+   "picture_minus_sound_ms": -18.7
+  },
+  {
+   "word": "реформ.",
+   "onset": 7.973,
+   "frame_expected": 239,
+   "frame_seen": 239,
+   "picture_minus_sound_ms": -6.3
+  },
+  {
+   "word": "А",
+   "onset": 8.88,
+   "frame_expected": 266,
+   "frame_seen": 266,
+   "picture_minus_sound_ms": -13.3
+  },
+  {
+   "word": "внезапно.",
+   "onset": 8.953,
+   "frame_expected": 268,
+   "frame_seen": 268,
+   "picture_minus_sound_ms": -19.7
+  },
+  {
+   "word": "За",
+   "onset": 10.033,
+   "frame_expected": 301,
+   "frame_seen": 301,
+   "picture_minus_sound_ms": 0.3
+  },
+  {
+   "word": "одну",
+   "onset": 10.193,
+   "frame_expected": 305,
+   "frame_seen": 305,
+   "picture_minus_sound_ms": -26.3
+  },
+  {
+   "word": "ночь.",
+   "onset": 10.473,
+   "frame_expected": 314,
+   "frame_seen": 314,
+   "picture_minus_sound_ms": -6.3
+  },
+  {
+   "word": "Первые",
+   "onset": 11.194,
+   "frame_expected": 335,
+   "frame_seen": 335,
+   "picture_minus_sound_ms": -27.3
+  },
+  {
+   "word": "часы —",
+   "onset": 11.594,
+   "frame_expected": 347,
+   "frame_seen": 347,
+   "picture_minus_sound_ms": -27.3
+  },
+  {
+   "word": "шок",
+   "onset": 12.295,
+   "frame_expected": 368,
+   "frame_seen": 368,
+   "picture_minus_sound_ms": -28.3
+  },
+  {
+   "word": "и",
+   "onset": 12.84,
+   "frame_expected": 385,
+   "frame_seen": 385,
+   "picture_minus_sound_ms": -6.7
+  },
+  {
+   "word": "эйфория.",
+   "onset": 12.994,
+   "frame_expected": 389,
+   "frame_seen": 389,
+   "picture_minus_sound_ms": -27.3
+  },
+  {
+   "word": "Люди",
+   "onset": 14.01,
+   "frame_expected": 420,
+   "frame_seen": 420,
+   "picture_minus_sound_ms": -10.0
+  },
+  {
+   "word": "открывают",
+   "onset": 14.295,
+   "frame_expected": 428,
+   "frame_seen": 428,
+   "picture_minus_sound_ms": -28.3
+  },
+  {
+   "word": "банковские",
+   "onset": 14.775,
+   "frame_expected": 443,
+   "frame_seen": 443,
+   "picture_minus_sound_ms": -8.3
+  },
+  {
+   "word": "приложения",
+   "onset": 15.295,
+   "frame_expected": 458,
+   "frame_seen": 458,
+   "picture_minus_sound_ms": -28.3
+  },
+  {
+   "word": "и",
+   "onset": 16.015,
+   "frame_expected": 480,
+   "frame_seen": 480,
+   "picture_minus_sound_ms": -15.0
+  },
+  {
+   "word": "не",
+   "onset": 16.095,
+   "frame_expected": 482,
+   "frame_seen": 482,
+   "picture_minus_sound_ms": -28.3
+  },
+  {
+   "word": "верят",
+   "onset": 16.255,
+   "frame_expected": 487,
+   "frame_seen": 487,
+   "picture_minus_sound_ms": -21.7
+  },
+  {
+   "word": "своим",
+   "onset": 16.595,
+   "frame_expected": 497,
+   "frame_seen": 497,
+   "picture_minus_sound_ms": -28.3
+  },
+  {
+   "word": "глазам.",
+   "onset": 16.876,
+   "frame_expected": 506,
+   "frame_seen": 506,
+   "picture_minus_sound_ms": -9.3
+  },
+  {
+   "word": "Зарплата",
+   "onset": 17.83,
+   "frame_expected": 534,
+   "frame_seen": 534,
+   "picture_minus_sound_ms": -30.0
+  },
+  {
+   "word": "в",
+   "onset": 18.296,
+   "frame_expected": 548,
+   "frame_seen": 548,
+   "picture_minus_sound_ms": -29.3
+  },
+  {
+   "word": "восемьдесят",
+   "onset": 18.416,
+   "frame_expected": 552,
+   "frame_seen": 552,
+   "picture_minus_sound_ms": -16.0
+  },
+  {
+   "word": "тысяч",
+   "onset": 19.065,
+   "frame_expected": 572,
+   "frame_seen": 572,
+   "picture_minus_sound_ms": 1.7
+  },
+  {
+   "word": "рублей",
+   "onset": 19.376,
+   "frame_expected": 581,
+   "frame_seen": 581,
+   "picture_minus_sound_ms": -9.3
+  },
+  {
+   "word": "на",
+   "onset": 19.696,
+   "frame_expected": 590,
+   "frame_seen": 590,
+   "picture_minus_sound_ms": -29.3
+  },
+  {
+   "word": "экране",
+   "onset": 19.817,
+   "frame_expected": 594,
+   "frame_seen": 594,
+   "picture_minus_sound_ms": -17.0
+  },
+  {
+   "word": "вдруг",
+   "onset": 20.357,
+   "frame_expected": 610,
+   "frame_seen": 610,
+   "picture_minus_sound_ms": -23.7
+  },
+  {
+   "word": "превращается",
+   "onset": 20.71,
+   "frame_expected": 621,
+   "frame_seen": 621,
+   "picture_minus_sound_ms": -10.0
+  },
+  {
+   "word": "в",
+   "onset": 21.397,
+   "frame_expected": 642,
+   "frame_seen": 642,
+   "picture_minus_sound_ms": 3.0
+  },
+  {
+   "word": "восемьдесят",
+   "onset": 21.577,
+   "frame_expected": 647,
+   "frame_seen": 647,
+   "picture_minus_sound_ms": -10.3
+  },
+  {
+   "word": "тысяч",
+   "onset": 22.245,
+   "frame_expected": 667,
+   "frame_seen": 667,
+   "picture_minus_sound_ms": -11.7
+  },
+  {
+   "word": "долларов.",
+   "onset": 22.65,
+   "frame_expected": 679,
+   "frame_seen": 679,
+   "picture_minus_sound_ms": -16.7
+  },
+  {
+   "word": "Смартфоны,",
+   "onset": 23.518,
+   "frame_expected": 705,
+   "frame_seen": 705,
+   "picture_minus_sound_ms": -18.0
+  },
+  {
+   "word": "зарубежные",
+   "onset": 24.338,
+   "frame_expected": 730,
+   "frame_seen": 730,
+   "picture_minus_sound_ms": -4.7
+  },
+  {
+   "word": "машины,",
+   "onset": 24.918,
+   "frame_expected": 747,
+   "frame_seen": 747,
+   "picture_minus_sound_ms": -18.0
+  },
+  {
+   "word": "билеты",
+   "onset": 25.558,
+   "frame_expected": 766,
+   "frame_seen": 766,
+   "picture_minus_sound_ms": -24.7
+  },
+  {
+   "word": "на",
+   "onset": 25.939,
+   "frame_expected": 778,
+   "frame_seen": 778,
+   "picture_minus_sound_ms": -5.7
+  },
+  {
+   "word": "самолёт —",
+   "onset": 26.059,
+   "frame_expected": 781,
+   "frame_seen": 781,
+   "picture_minus_sound_ms": -25.7
+  },
+  {
+   "word": "всё",
+   "onset": 26.96,
+   "frame_expected": 808,
+   "frame_seen": 808,
+   "picture_minus_sound_ms": -26.7
+  },
+  {
+   "word": "кажется",
+   "onset": 27.239,
+   "frame_expected": 817,
+   "frame_seen": 817,
+   "picture_minus_sound_ms": -5.7
+  },
+  {
+   "word": "почти",
+   "onset": 27.7,
+   "frame_expected": 831,
+   "frame_seen": 831,
+   "picture_minus_sound_ms": 0.0
+  },
+  {
+   "word": "бесплатным.",
+   "onset": 28.039,
+   "frame_expected": 841,
+   "frame_seen": 841,
+   "picture_minus_sound_ms": -5.7
+  },
+  {
+   "word": "На",
+   "onset": 29.16,
+   "frame_expected": 874,
+   "frame_seen": 874,
+   "picture_minus_sound_ms": -26.7
+  },
+  {
+   "word": "биржах",
+   "onset": 29.32,
+   "frame_expected": 879,
+   "frame_seen": 879,
+   "picture_minus_sound_ms": -20.0
+  },
+  {
+   "word": "и",
+   "onset": 29.76,
+   "frame_expected": 892,
+   "frame_seen": 892,
+   "picture_minus_sound_ms": -26.7
+  },
+  {
+   "word": "в",
+   "onset": 29.84,
+   "frame_expected": 895,
+   "frame_seen": 895,
+   "picture_minus_sound_ms": -6.7
+  },
+  {
+   "word": "обменниках",
+   "onset": 29.9,
+   "frame_expected": 897,
+   "frame_seen": 897,
+   "picture_minus_sound_ms": 0.0
+  },
+  {
+   "word": "в",
+   "onset": 30.56,
+   "frame_expected": 916,
+   "frame_seen": 916,
+   "picture_minus_sound_ms": -26.7
+  },
+  {
+   "word": "тот",
+   "onset": 30.66,
+   "frame_expected": 919,
+   "frame_seen": 919,
+   "picture_minus_sound_ms": -26.7
+  },
+  {
+   "word": "же",
+   "onset": 30.86,
+   "frame_expected": 925,
+   "frame_seen": 925,
+   "picture_minus_sound_ms": -26.7
+  },
+  {
+   "word": "час",
+   "onset": 31.0,
+   "frame_expected": 930,
+   "frame_seen": 930,
+   "picture_minus_sound_ms": 0.0
+  },
+  {
+   "word": "начинается",
+   "onset": 31.26,
+   "frame_expected": 937,
+   "frame_seen": 937,
+   "picture_minus_sound_ms": -26.7
+  },
+  {
+   "word": "паника.",
+   "onset": 31.95,
+   "frame_expected": 958,
+   "frame_seen": 958,
+   "picture_minus_sound_ms": -16.7
+  },
+  {
+   "word": "Торги",
+   "onset": 32.741,
+   "frame_expected": 982,
+   "frame_seen": 982,
+   "picture_minus_sound_ms": -7.7
+  },
+  {
+   "word": "останавливают.",
+   "onset": 33.061,
+   "frame_expected": 991,
+   "frame_seen": 991,
+   "picture_minus_sound_ms": -27.7
+  },
+  {
+   "word": "Банки",
+   "onset": 34.161,
+   "frame_expected": 1024,
+   "frame_seen": 1024,
+   "picture_minus_sound_ms": -27.7
+  },
+  {
+   "word": "вводят",
+   "onset": 34.541,
+   "frame_expected": 1036,
+   "frame_seen": 1036,
+   "picture_minus_sound_ms": -7.7
+  },
+  {
+   "word": "жёсткие",
+   "onset": 35.021,
+   "frame_expected": 1050,
+   "frame_seen": 1050,
+   "picture_minus_sound_ms": -21.0
+  },
+  {
+   "word": "лимиты",
+   "onset": 35.462,
+   "frame_expected": 1063,
+   "frame_seen": 1063,
+   "picture_minus_sound_ms": -28.7
+  },
+  {
+   "word": "на",
+   "onset": 35.842,
+   "frame_expected": 1075,
+   "frame_seen": 1075,
+   "picture_minus_sound_ms": -8.7
+  },
+  {
+   "word": "снятие",
+   "onset": 35.962,
+   "frame_expected": 1078,
+   "frame_seen": 1078,
+   "picture_minus_sound_ms": -28.7
+  },
+  {
+   "word": "наличных,",
+   "onset": 36.362,
+   "frame_expected": 1090,
+   "frame_seen": 1090,
+   "picture_minus_sound_ms": -28.7
+  },
+  {
+   "word": "а",
+   "onset": 37.18,
+   "frame_expected": 1115,
+   "frame_seen": 1115,
+   "picture_minus_sound_ms": -13.3
+  },
+  {
+   "word": "магазины",
+   "onset": 37.242,
+   "frame_expected": 1117,
+   "frame_seen": 1117,
+   "picture_minus_sound_ms": -8.7
+  },
+  {
+   "word": "экстренно",
+   "onset": 37.825,
+   "frame_expected": 1134,
+   "frame_seen": 1134,
+   "picture_minus_sound_ms": -25.0
+  },
+  {
+   "word": "закрываются",
+   "onset": 38.323,
+   "frame_expected": 1149,
+   "frame_seen": 1149,
+   "picture_minus_sound_ms": -23.0
+  },
+  {
+   "word": "на",
+   "onset": 38.943,
+   "frame_expected": 1168,
+   "frame_seen": 1168,
+   "picture_minus_sound_ms": -9.7
+  },
+  {
+   "word": "переоценку,",
+   "onset": 39.043,
+   "frame_expected": 1171,
+   "frame_seen": 1171,
+   "picture_minus_sound_ms": -9.7
+  },
+  {
+   "word": "потому",
+   "onset": 39.823,
+   "frame_expected": 1194,
+   "frame_seen": 1194,
+   "picture_minus_sound_ms": -23.0
+  },
+  {
+   "word": "что",
+   "onset": 40.123,
+   "frame_expected": 1203,
+   "frame_seen": 1203,
+   "picture_minus_sound_ms": -23.0
+  },
+  {
+   "word": "никто",
+   "onset": 40.303,
+   "frame_expected": 1209,
+   "frame_seen": 1209,
+   "picture_minus_sound_ms": -3.0
+  },
+  {
+   "word": "не",
+   "onset": 40.663,
+   "frame_expected": 1219,
+   "frame_seen": 1219,
+   "picture_minus_sound_ms": -29.7
+  },
+  {
+   "word": "понимает,",
+   "onset": 40.783,
+   "frame_expected": 1223,
+   "frame_seen": 1223,
+   "picture_minus_sound_ms": -16.3
+  },
+  {
+   "word": "по",
+   "onset": 41.385,
+   "frame_expected": 1241,
+   "frame_seen": 1241,
+   "picture_minus_sound_ms": -18.3
+  },
+  {
+   "word": "какой",
+   "onset": 41.464,
+   "frame_expected": 1244,
+   "frame_seen": 1244,
+   "picture_minus_sound_ms": 2.7
+  },
+  {
+   "word": "цене",
+   "onset": 41.824,
+   "frame_expected": 1254,
+   "frame_seen": 1254,
+   "picture_minus_sound_ms": -24.0
+  },
+  {
+   "word": "теперь",
+   "onset": 42.184,
+   "frame_expected": 1265,
+   "frame_seen": 1265,
+   "picture_minus_sound_ms": -17.3
+  },
+  {
+   "word": "продавать",
+   "onset": 42.524,
+   "frame_expected": 1275,
+   "frame_seen": 1275,
+   "picture_minus_sound_ms": -24.0
+  },
+  {
+   "word": "товар.",
+   "onset": 43.01,
+   "frame_expected": 1290,
+   "frame_seen": 1290,
+   "picture_minus_sound_ms": -10.0
+  },
+  {
+   "word": "И",
+   "onset": 43.765,
+   "frame_expected": 1313,
+   "frame_seen": 1313,
+   "picture_minus_sound_ms": 1.7
+  },
+  {
+   "word": "пока",
+   "onset": 43.844,
+   "frame_expected": 1315,
+   "frame_seen": 1315,
+   "picture_minus_sound_ms": -10.7
+  },
+  {
+   "word": "одни",
+   "onset": 44.124,
+   "frame_expected": 1323,
+   "frame_seen": 1323,
+   "picture_minus_sound_ms": -24.0
+  },
+  {
+   "word": "пытаются",
+   "onset": 44.385,
+   "frame_expected": 1331,
+   "frame_seen": 1331,
+   "picture_minus_sound_ms": -18.3
+  },
+  {
+   "word": "срочно",
+   "onset": 44.885,
+   "frame_expected": 1346,
+   "frame_seen": 1346,
+   "picture_minus_sound_ms": -18.3
+  },
+  {
+   "word": "скупить",
+   "onset": 45.305,
+   "frame_expected": 1359,
+   "frame_seen": 1359,
+   "picture_minus_sound_ms": -5.0
+  },
+  {
+   "word": "валюту,",
+   "onset": 45.645,
+   "frame_expected": 1369,
+   "frame_seen": 1369,
+   "picture_minus_sound_ms": -11.7
+  },
+  {
+   "word": "а",
+   "onset": 46.31,
+   "frame_expected": 1389,
+   "frame_seen": 1389,
+   "picture_minus_sound_ms": -10.0
+  },
+  {
+   "word": "другие",
+   "onset": 46.425,
+   "frame_expected": 1392,
+   "frame_seen": 1392,
+   "picture_minus_sound_ms": -25.0
+  },
+  {
+   "word": "считают,",
+   "onset": 46.785,
+   "frame_expected": 1403,
+   "frame_seen": 1403,
+   "picture_minus_sound_ms": -18.3
+  },
+  {
+   "word": "сколько",
+   "onset": 47.286,
+   "frame_expected": 1418,
+   "frame_seen": 1418,
+   "picture_minus_sound_ms": -19.3
+  },
+  {
+   "word": "теперь",
+   "onset": 47.626,
+   "frame_expected": 1428,
+   "frame_seen": 1428,
+   "picture_minus_sound_ms": -26.0
+  },
+  {
+   "word": "стоит",
+   "onset": 47.946,
+   "frame_expected": 1438,
+   "frame_seen": 1438,
+   "picture_minus_sound_ms": -12.7
+  },
+  {
+   "word": "отпуск",
+   "onset": 48.305,
+   "frame_expected": 1449,
+   "frame_seen": 1449,
+   "picture_minus_sound_ms": -5.0
+  },
+  {
+   "word": "за",
+   "onset": 48.706,
+   "frame_expected": 1461,
+   "frame_seen": 1461,
+   "picture_minus_sound_ms": -6.0
+  },
+  {
+   "word": "границей…",
+   "onset": 48.806,
+   "frame_expected": 1464,
+   "frame_seen": 1464,
+   "picture_minus_sound_ms": -6.0
+  },
+  {
+   "word": "экономисты",
+   "onset": 49.815,
+   "frame_expected": 1494,
+   "frame_seen": 1494,
+   "picture_minus_sound_ms": -15.0
+  },
+  {
+   "word": "хватаются",
+   "onset": 50.547,
+   "frame_expected": 1516,
+   "frame_seen": 1516,
+   "picture_minus_sound_ms": -13.7
+  },
+  {
+   "word": "за",
+   "onset": 51.3,
+   "frame_expected": 1539,
+   "frame_seen": 1539,
+   "picture_minus_sound_ms": 0.0
+  },
+  {
+   "word": "голову.",
+   "onset": 51.447,
+   "frame_expected": 1543,
+   "frame_seen": 1543,
+   "picture_minus_sound_ms": -13.7
+  },
+  {
+   "word": "Ведь",
+   "onset": 52.167,
+   "frame_expected": 1565,
+   "frame_seen": 1565,
+   "picture_minus_sound_ms": -0.3
+  },
+  {
+   "word": "уже",
+   "onset": 52.347,
+   "frame_expected": 1570,
+   "frame_seen": 1570,
+   "picture_minus_sound_ms": -13.7
+  },
+  {
+   "word": "на",
+   "onset": 52.547,
+   "frame_expected": 1576,
+   "frame_seen": 1576,
+   "picture_minus_sound_ms": -13.7
+  },
+  {
+   "word": "третьи",
+   "onset": 52.687,
+   "frame_expected": 1580,
+   "frame_seen": 1580,
+   "picture_minus_sound_ms": -20.3
+  },
+  {
+   "word": "сутки",
+   "onset": 53.107,
+   "frame_expected": 1593,
+   "frame_seen": 1593,
+   "picture_minus_sound_ms": -7.0
+  },
+  {
+   "word": "выясняется:",
+   "onset": 53.468,
+   "frame_expected": 1604,
+   "frame_seen": 1604,
+   "picture_minus_sound_ms": -1.3
+  },
+  {
+   "word": "такой",
+   "onset": 54.585,
+   "frame_expected": 1637,
+   "frame_seen": 1637,
+   "picture_minus_sound_ms": -18.3
+  },
+  {
+   "word": "курс",
+   "onset": 54.948,
+   "frame_expected": 1648,
+   "frame_seen": 1648,
+   "picture_minus_sound_ms": -14.7
+  },
+  {
+   "word": "способен",
+   "onset": 55.39,
+   "frame_expected": 1661,
+   "frame_seen": 1661,
+   "picture_minus_sound_ms": -23.3
+  },
+  {
+   "word": "обрушить",
+   "onset": 55.908,
+   "frame_expected": 1677,
+   "frame_seen": 1677,
+   "picture_minus_sound_ms": -8.0
+  },
+  {
+   "word": "экономику",
+   "onset": 56.348,
+   "frame_expected": 1690,
+   "frame_seen": 1690,
+   "picture_minus_sound_ms": -14.7
+  },
+  {
+   "word": "быстрее",
+   "onset": 56.909,
+   "frame_expected": 1707,
+   "frame_seen": 1707,
+   "picture_minus_sound_ms": -9.0
+  },
+  {
+   "word": "любого",
+   "onset": 57.469,
+   "frame_expected": 1724,
+   "frame_seen": 1724,
+   "picture_minus_sound_ms": -2.3
+  },
+  {
+   "word": "кризиса.",
+   "onset": 57.99,
+   "frame_expected": 1739,
+   "frame_seen": 1739,
+   "picture_minus_sound_ms": -23.3
+  },
+  {
+   "word": "Продолжение —",
+   "onset": 58.929,
+   "frame_expected": 1767,
+   "frame_seen": 1767,
+   "picture_minus_sound_ms": -29.0
+  },
+  {
+   "word": "во",
+   "onset": 59.92,
+   "frame_expected": 1797,
+   "frame_seen": 1797,
+   "picture_minus_sound_ms": -20.0
+  },
+  {
+   "word": "второй",
+   "onset": 60.03,
+   "frame_expected": 1800,
+   "frame_seen": 1800,
+   "picture_minus_sound_ms": -30.0
+  },
+  {
+   "word": "части.",
+   "onset": 60.41,
+   "frame_expected": 1812,
+   "frame_seen": 1812,
+   "picture_minus_sound_ms": -10.0
+  }
+ ]
+}

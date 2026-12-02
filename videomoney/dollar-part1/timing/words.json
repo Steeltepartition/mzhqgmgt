@@ -1,0 +1,2750 @@
+{
+ "audio": "voiceover-dollar-part1.mp3",
+ "duration": 60.96,
+ "fps": 30,
+ "status": "FORCED_ALIGNED",
+ "method": "CTC forced alignment (wav2vec2-xlsr-53-russian, cross-checked with MMS-300m), pause boundaries snapped to the energy envelope",
+ "words": [
+  {
+   "i": 0,
+   "text": "Что",
+   "start": 0.095,
+   "snapped": true,
+   "end": 0.39,
+   "pause_after": 0.0,
+   "chunk": 0,
+   "display": "Что"
+  },
+  {
+   "i": 1,
+   "text": "будет,",
+   "start": 0.39,
+   "snapped": false,
+   "end": 0.9,
+   "pause_after": 0.17,
+   "chunk": 0,
+   "display": "будет"
+  },
+  {
+   "i": 2,
+   "text": "если",
+   "start": 1.07,
+   "snapped": true,
+   "end": 1.45,
+   "pause_after": 0.0,
+   "chunk": 1,
+   "display": "если"
+  },
+  {
+   "i": 3,
+   "text": "завтра",
+   "start": 1.45,
+   "snapped": false,
+   "end": 1.855,
+   "pause_after": 0.11,
+   "chunk": 1,
+   "display": "завтра"
+  },
+  {
+   "i": 4,
+   "text": "один",
+   "start": 1.965,
+   "snapped": true,
+   "end": 2.371,
+   "pause_after": 0.0,
+   "chunk": 2,
+   "display": "один"
+  },
+  {
+   "i": 5,
+   "text": "доллар",
+   "start": 2.371,
+   "snapped": false,
+   "end": 2.76,
+   "pause_after": 0.185,
+   "chunk": 2,
+   "display": "доллар"
+  },
+  {
+   "i": 6,
+   "text": "станет",
+   "start": 2.945,
+   "snapped": true,
+   "end": 3.311,
+   "pause_after": 0.0,
+   "chunk": 3,
+   "display": "станет"
+  },
+  {
+   "i": 7,
+   "text": "стоить",
+   "start": 3.311,
+   "snapped": false,
+   "end": 3.751,
+   "pause_after": 0.0,
+   "chunk": 3,
+   "display": "стоить"
+  },
+  {
+   "i": 8,
+   "text": "ровно",
+   "start": 3.751,
+   "snapped": false,
+   "end": 4.12,
+   "pause_after": 0.095,
+   "chunk": 4,
+   "display": "ровно"
+  },
+  {
+   "i": 9,
+   "text": "один",
+   "start": 4.215,
+   "snapped": true,
+   "end": 4.592,
+   "pause_after": 0.0,
+   "chunk": 4,
+   "display": "один"
+  },
+  {
+   "i": 10,
+   "text": "рубль?",
+   "start": 4.592,
+   "snapped": false,
+   "end": 5.412,
+   "pause_after": 0.0,
+   "chunk": 4,
+   "display": "рубль?"
+  },
+  {
+   "i": 11,
+   "text": "Не",
+   "start": 5.412,
+   "snapped": false,
+   "end": 5.532,
+   "pause_after": 0.0,
+   "chunk": 5,
+   "display": "Не"
+  },
+  {
+   "i": 12,
+   "text": "через",
+   "start": 5.532,
+   "snapped": false,
+   "end": 5.812,
+   "pause_after": 0.0,
+   "chunk": 5,
+   "display": "через"
+  },
+  {
+   "i": 13,
+   "text": "двадцать",
+   "start": 5.812,
+   "snapped": false,
+   "end": 6.252,
+   "pause_after": 0.0,
+   "chunk": 6,
+   "display": "двадцать"
+  },
+  {
+   "i": 14,
+   "text": "лет.",
+   "start": 6.252,
+   "snapped": false,
+   "end": 6.872,
+   "pause_after": 0.0,
+   "chunk": 6,
+   "display": "лет"
+  },
+  {
+   "i": 15,
+   "text": "Не",
+   "start": 6.872,
+   "snapped": false,
+   "end": 6.98,
+   "pause_after": 0.08,
+   "chunk": 7,
+   "display": "Не"
+  },
+  {
+   "i": 16,
+   "text": "после",
+   "start": 7.06,
+   "snapped": true,
+   "end": 7.352,
+   "pause_after": 0.0,
+   "chunk": 7,
+   "display": "после"
+  },
+  {
+   "i": 17,
+   "text": "десятилетий",
+   "start": 7.352,
+   "snapped": false,
+   "end": 7.973,
+   "pause_after": 0.0,
+   "chunk": 8,
+   "display": "десятилетий"
+  },
+  {
+   "i": 18,
+   "text": "реформ.",
+   "start": 7.973,
+   "snapped": false,
+   "end": 8.365,
+   "pause_after": 0.515,
+   "chunk": 8,
+   "display": "реформ"
+  },
+  {
+   "i": 19,
+   "text": "А",
+   "start": 8.88,
+   "snapped": true,
+   "end": 8.953,
+   "pause_after": 0.0,
+   "chunk": 9,
+   "display": "А"
+  },
+  {
+   "i": 20,
+   "text": "внезапно.",
+   "start": 8.953,
+   "snapped": false,
+   "end": 10.033,
+   "pause_after": 0.0,
+   "chunk": 9,
+   "display": "внезапно"
+  },
+  {
+   "i": 21,
+   "text": "За",
+   "start": 10.033,
+   "snapped": false,
+   "end": 10.193,
+   "pause_after": 0.0,
+   "chunk": 10,
+   "display": "За"
+  },
+  {
+   "i": 22,
+   "text": "одну",
+   "start": 10.193,
+   "snapped": false,
+   "end": 10.473,
+   "pause_after": 0.0,
+   "chunk": 10,
+   "display": "одну"
+  },
+  {
+   "i": 23,
+   "text": "ночь.",
+   "start": 10.473,
+   "snapped": false,
+   "end": 11.194,
+   "pause_after": 0.0,
+   "chunk": 10,
+   "display": "ночь"
+  },
+  {
+   "i": 24,
+   "text": "Первые",
+   "start": 11.194,
+   "snapped": false,
+   "end": 11.594,
+   "pause_after": 0.0,
+   "chunk": 11,
+   "display": "Первые"
+  },
+  {
+   "i": 25,
+   "text": "часы —",
+   "start": 11.594,
+   "snapped": false,
+   "end": 12.17,
+   "pause_after": 0.125,
+   "chunk": 11,
+   "display": "часы —"
+  },
+  {
+   "i": 26,
+   "text": "шок",
+   "start": 12.295,
+   "snapped": true,
+   "end": 12.665,
+   "pause_after": 0.175,
+   "chunk": 12,
+   "display": "шок"
+  },
+  {
+   "i": 27,
+   "text": "и",
+   "start": 12.84,
+   "snapped": true,
+   "end": 12.994,
+   "pause_after": 0.0,
+   "chunk": 12,
+   "display": "и"
+  },
+  {
+   "i": 28,
+   "text": "эйфория.",
+   "start": 12.994,
+   "snapped": false,
+   "end": 13.53,
+   "pause_after": 0.48,
+   "chunk": 12,
+   "display": "эйфория"
+  },
+  {
+   "i": 29,
+   "text": "Люди",
+   "start": 14.01,
+   "snapped": true,
+   "end": 14.295,
+   "pause_after": 0.0,
+   "chunk": 13,
+   "display": "Люди"
+  },
+  {
+   "i": 30,
+   "text": "открывают",
+   "start": 14.295,
+   "snapped": false,
+   "end": 14.775,
+   "pause_after": 0.0,
+   "chunk": 13,
+   "display": "открывают"
+  },
+  {
+   "i": 31,
+   "text": "банковские",
+   "start": 14.775,
+   "snapped": false,
+   "end": 15.295,
+   "pause_after": 0.0,
+   "chunk": 14,
+   "display": "банковские"
+  },
+  {
+   "i": 32,
+   "text": "приложения",
+   "start": 15.295,
+   "snapped": false,
+   "end": 16.015,
+   "pause_after": 0.0,
+   "chunk": 14,
+   "display": "приложения"
+  },
+  {
+   "i": 33,
+   "text": "и",
+   "start": 16.015,
+   "snapped": false,
+   "end": 16.095,
+   "pause_after": 0.0,
+   "chunk": 15,
+   "display": "и"
+  },
+  {
+   "i": 34,
+   "text": "не",
+   "start": 16.095,
+   "snapped": false,
+   "end": 16.255,
+   "pause_after": 0.0,
+   "chunk": 15,
+   "display": "не"
+  },
+  {
+   "i": 35,
+   "text": "верят",
+   "start": 16.255,
+   "snapped": false,
+   "end": 16.595,
+   "pause_after": 0.0,
+   "chunk": 15,
+   "display": "верят"
+  },
+  {
+   "i": 36,
+   "text": "своим",
+   "start": 16.595,
+   "snapped": false,
+   "end": 16.876,
+   "pause_after": 0.0,
+   "chunk": 16,
+   "display": "своим"
+  },
+  {
+   "i": 37,
+   "text": "глазам.",
+   "start": 16.876,
+   "snapped": false,
+   "end": 17.31,
+   "pause_after": 0.52,
+   "chunk": 16,
+   "display": "глазам"
+  },
+  {
+   "i": 38,
+   "text": "Зарплата",
+   "start": 17.83,
+   "snapped": true,
+   "end": 18.296,
+   "pause_after": 0.0,
+   "chunk": 17,
+   "display": "Зарплата"
+  },
+  {
+   "i": 39,
+   "text": "в",
+   "start": 18.296,
+   "snapped": false,
+   "end": 18.416,
+   "pause_after": 0.0,
+   "chunk": 17,
+   "display": "в"
+  },
+  {
+   "i": 40,
+   "text": "восемьдесят",
+   "start": 18.416,
+   "snapped": false,
+   "end": 18.955,
+   "pause_after": 0.11,
+   "chunk": 18,
+   "display": "восемьдесят"
+  },
+  {
+   "i": 41,
+   "text": "тысяч",
+   "start": 19.065,
+   "snapped": true,
+   "end": 19.376,
+   "pause_after": 0.0,
+   "chunk": 18,
+   "display": "тысяч"
+  },
+  {
+   "i": 42,
+   "text": "рублей",
+   "start": 19.376,
+   "snapped": false,
+   "end": 19.696,
+   "pause_after": 0.0,
+   "chunk": 18,
+   "display": "рублей"
+  },
+  {
+   "i": 43,
+   "text": "на",
+   "start": 19.696,
+   "snapped": false,
+   "end": 19.817,
+   "pause_after": 0.0,
+   "chunk": 19,
+   "display": "на"
+  },
+  {
+   "i": 44,
+   "text": "экране",
+   "start": 19.817,
+   "snapped": false,
+   "end": 20.31,
+   "pause_after": 0.047,
+   "chunk": 19,
+   "display": "экране"
+  },
+  {
+   "i": 45,
+   "text": "вдруг",
+   "start": 20.357,
+   "snapped": false,
+   "end": 20.61,
+   "pause_after": 0.1,
+   "chunk": 19,
+   "display": "вдруг"
+  },
+  {
+   "i": 46,
+   "text": "превращается",
+   "start": 20.71,
+   "snapped": true,
+   "end": 21.397,
+   "pause_after": 0.0,
+   "chunk": 20,
+   "display": "превращается"
+  },
+  {
+   "i": 47,
+   "text": "в",
+   "start": 21.397,
+   "snapped": false,
+   "end": 21.577,
+   "pause_after": 0.0,
+   "chunk": 20,
+   "display": "в"
+  },
+  {
+   "i": 48,
+   "text": "восемьдесят",
+   "start": 21.577,
+   "snapped": false,
+   "end": 22.13,
+   "pause_after": 0.115,
+   "chunk": 21,
+   "display": "восемьдесят"
+  },
+  {
+   "i": 49,
+   "text": "тысяч",
+   "start": 22.245,
+   "snapped": true,
+   "end": 22.53,
+   "pause_after": 0.12,
+   "chunk": 21,
+   "display": "тысяч"
+  },
+  {
+   "i": 50,
+   "text": "долларов.",
+   "start": 22.65,
+   "snapped": true,
+   "end": 23.518,
+   "pause_after": 0.0,
+   "chunk": 21,
+   "display": "долларов"
+  },
+  {
+   "i": 51,
+   "text": "Смартфоны,",
+   "start": 23.518,
+   "snapped": false,
+   "end": 24.338,
+   "pause_after": 0.0,
+   "chunk": 22,
+   "display": "Смартфоны,"
+  },
+  {
+   "i": 52,
+   "text": "зарубежные",
+   "start": 24.338,
+   "snapped": false,
+   "end": 24.918,
+   "pause_after": 0.0,
+   "chunk": 22,
+   "display": "зарубежные"
+  },
+  {
+   "i": 53,
+   "text": "машины,",
+   "start": 24.918,
+   "snapped": false,
+   "end": 25.558,
+   "pause_after": 0.0,
+   "chunk": 22,
+   "display": "машины"
+  },
+  {
+   "i": 54,
+   "text": "билеты",
+   "start": 25.558,
+   "snapped": false,
+   "end": 25.939,
+   "pause_after": 0.0,
+   "chunk": 23,
+   "display": "билеты"
+  },
+  {
+   "i": 55,
+   "text": "на",
+   "start": 25.939,
+   "snapped": false,
+   "end": 26.059,
+   "pause_after": 0.0,
+   "chunk": 23,
+   "display": "на"
+  },
+  {
+   "i": 56,
+   "text": "самолёт —",
+   "start": 26.059,
+   "snapped": false,
+   "end": 26.58,
+   "pause_after": 0.38,
+   "chunk": 23,
+   "display": "самолёт —"
+  },
+  {
+   "i": 57,
+   "text": "всё",
+   "start": 26.96,
+   "snapped": true,
+   "end": 27.239,
+   "pause_after": 0.0,
+   "chunk": 24,
+   "display": "всё"
+  },
+  {
+   "i": 58,
+   "text": "кажется",
+   "start": 27.239,
+   "snapped": false,
+   "end": 27.615,
+   "pause_after": 0.085,
+   "chunk": 24,
+   "display": "кажется"
+  },
+  {
+   "i": 59,
+   "text": "почти",
+   "start": 27.7,
+   "snapped": true,
+   "end": 28.039,
+   "pause_after": 0.0,
+   "chunk": 25,
+   "display": "почти"
+  },
+  {
+   "i": 60,
+   "text": "бесплатным.",
+   "start": 28.039,
+   "snapped": false,
+   "end": 29.16,
+   "pause_after": 0.0,
+   "chunk": 25,
+   "display": "бесплатным"
+  },
+  {
+   "i": 61,
+   "text": "На",
+   "start": 29.16,
+   "snapped": false,
+   "end": 29.32,
+   "pause_after": 0.0,
+   "chunk": 26,
+   "display": "На"
+  },
+  {
+   "i": 62,
+   "text": "биржах",
+   "start": 29.32,
+   "snapped": false,
+   "end": 29.76,
+   "pause_after": 0.0,
+   "chunk": 26,
+   "display": "биржах"
+  },
+  {
+   "i": 63,
+   "text": "и",
+   "start": 29.76,
+   "snapped": false,
+   "end": 29.84,
+   "pause_after": 0.0,
+   "chunk": 27,
+   "display": "и"
+  },
+  {
+   "i": 64,
+   "text": "в",
+   "start": 29.84,
+   "snapped": false,
+   "end": 29.9,
+   "pause_after": 0.0,
+   "chunk": 27,
+   "display": "в"
+  },
+  {
+   "i": 65,
+   "text": "обменниках",
+   "start": 29.9,
+   "snapped": false,
+   "end": 30.56,
+   "pause_after": 0.0,
+   "chunk": 27,
+   "display": "обменниках"
+  },
+  {
+   "i": 66,
+   "text": "в",
+   "start": 30.56,
+   "snapped": false,
+   "end": 30.66,
+   "pause_after": 0.0,
+   "chunk": 28,
+   "display": "в"
+  },
+  {
+   "i": 67,
+   "text": "тот",
+   "start": 30.66,
+   "snapped": false,
+   "end": 30.86,
+   "pause_after": 0.0,
+   "chunk": 28,
+   "display": "тот"
+  },
+  {
+   "i": 68,
+   "text": "же",
+   "start": 30.86,
+   "snapped": false,
+   "end": 31.0,
+   "pause_after": 0.0,
+   "chunk": 28,
+   "display": "же"
+  },
+  {
+   "i": 69,
+   "text": "час",
+   "start": 31.0,
+   "snapped": false,
+   "end": 31.26,
+   "pause_after": 0.0,
+   "chunk": 28,
+   "display": "час"
+  },
+  {
+   "i": 70,
+   "text": "начинается",
+   "start": 31.26,
+   "snapped": false,
+   "end": 31.83,
+   "pause_after": 0.12,
+   "chunk": 29,
+   "display": "начинается"
+  },
+  {
+   "i": 71,
+   "text": "паника.",
+   "start": 31.95,
+   "snapped": true,
+   "end": 32.741,
+   "pause_after": 0.0,
+   "chunk": 29,
+   "display": "паника"
+  },
+  {
+   "i": 72,
+   "text": "Торги",
+   "start": 32.741,
+   "snapped": false,
+   "end": 33.061,
+   "pause_after": 0.0,
+   "chunk": 30,
+   "display": "Торги"
+  },
+  {
+   "i": 73,
+   "text": "останавливают.",
+   "start": 33.061,
+   "snapped": false,
+   "end": 34.161,
+   "pause_after": 0.0,
+   "chunk": 30,
+   "display": "останавливают"
+  },
+  {
+   "i": 74,
+   "text": "Банки",
+   "start": 34.161,
+   "snapped": false,
+   "end": 34.541,
+   "pause_after": 0.0,
+   "chunk": 31,
+   "display": "Банки"
+  },
+  {
+   "i": 75,
+   "text": "вводят",
+   "start": 34.541,
+   "snapped": false,
+   "end": 35.021,
+   "pause_after": 0.0,
+   "chunk": 31,
+   "display": "вводят"
+  },
+  {
+   "i": 76,
+   "text": "жёсткие",
+   "start": 35.021,
+   "snapped": false,
+   "end": 35.462,
+   "pause_after": 0.0,
+   "chunk": 32,
+   "display": "жёсткие"
+  },
+  {
+   "i": 77,
+   "text": "лимиты",
+   "start": 35.462,
+   "snapped": false,
+   "end": 35.842,
+   "pause_after": 0.0,
+   "chunk": 32,
+   "display": "лимиты"
+  },
+  {
+   "i": 78,
+   "text": "на",
+   "start": 35.842,
+   "snapped": false,
+   "end": 35.962,
+   "pause_after": 0.0,
+   "chunk": 33,
+   "display": "на"
+  },
+  {
+   "i": 79,
+   "text": "снятие",
+   "start": 35.962,
+   "snapped": false,
+   "end": 36.362,
+   "pause_after": 0.0,
+   "chunk": 33,
+   "display": "снятие"
+  },
+  {
+   "i": 80,
+   "text": "наличных,",
+   "start": 36.362,
+   "snapped": false,
+   "end": 37.18,
+   "pause_after": 0.0,
+   "chunk": 33,
+   "display": "наличных"
+  },
+  {
+   "i": 81,
+   "text": "а",
+   "start": 37.18,
+   "snapped": true,
+   "end": 37.242,
+   "pause_after": 0.0,
+   "chunk": 34,
+   "display": "а"
+  },
+  {
+   "i": 82,
+   "text": "магазины",
+   "start": 37.242,
+   "snapped": false,
+   "end": 37.715,
+   "pause_after": 0.11,
+   "chunk": 34,
+   "display": "магазины"
+  },
+  {
+   "i": 83,
+   "text": "экстренно",
+   "start": 37.825,
+   "snapped": true,
+   "end": 38.323,
+   "pause_after": 0.0,
+   "chunk": 35,
+   "display": "экстренно"
+  },
+  {
+   "i": 84,
+   "text": "закрываются",
+   "start": 38.323,
+   "snapped": false,
+   "end": 38.943,
+   "pause_after": 0.0,
+   "chunk": 35,
+   "display": "закрываются"
+  },
+  {
+   "i": 85,
+   "text": "на",
+   "start": 38.943,
+   "snapped": false,
+   "end": 39.043,
+   "pause_after": 0.0,
+   "chunk": 36,
+   "display": "на"
+  },
+  {
+   "i": 86,
+   "text": "переоценку,",
+   "start": 39.043,
+   "snapped": false,
+   "end": 39.67,
+   "pause_after": 0.153,
+   "chunk": 36,
+   "display": "переоценку"
+  },
+  {
+   "i": 87,
+   "text": "потому",
+   "start": 39.823,
+   "snapped": false,
+   "end": 40.123,
+   "pause_after": 0.0,
+   "chunk": 37,
+   "display": "потому"
+  },
+  {
+   "i": 88,
+   "text": "что",
+   "start": 40.123,
+   "snapped": false,
+   "end": 40.303,
+   "pause_after": 0.0,
+   "chunk": 37,
+   "display": "что"
+  },
+  {
+   "i": 89,
+   "text": "никто",
+   "start": 40.303,
+   "snapped": false,
+   "end": 40.663,
+   "pause_after": 0.0,
+   "chunk": 38,
+   "display": "никто"
+  },
+  {
+   "i": 90,
+   "text": "не",
+   "start": 40.663,
+   "snapped": false,
+   "end": 40.783,
+   "pause_after": 0.0,
+   "chunk": 38,
+   "display": "не"
+  },
+  {
+   "i": 91,
+   "text": "понимает,",
+   "start": 40.783,
+   "snapped": false,
+   "end": 41.25,
+   "pause_after": 0.135,
+   "chunk": 38,
+   "display": "понимает"
+  },
+  {
+   "i": 92,
+   "text": "по",
+   "start": 41.385,
+   "snapped": true,
+   "end": 41.464,
+   "pause_after": 0.0,
+   "chunk": 39,
+   "display": "по"
+  },
+  {
+   "i": 93,
+   "text": "какой",
+   "start": 41.464,
+   "snapped": false,
+   "end": 41.824,
+   "pause_after": 0.0,
+   "chunk": 39,
+   "display": "какой"
+  },
+  {
+   "i": 94,
+   "text": "цене",
+   "start": 41.824,
+   "snapped": false,
+   "end": 42.165,
+   "pause_after": 0.019,
+   "chunk": 39,
+   "display": "цене"
+  },
+  {
+   "i": 95,
+   "text": "теперь",
+   "start": 42.184,
+   "snapped": false,
+   "end": 42.524,
+   "pause_after": 0.0,
+   "chunk": 40,
+   "display": "теперь"
+  },
+  {
+   "i": 96,
+   "text": "продавать",
+   "start": 42.524,
+   "snapped": false,
+   "end": 43.01,
+   "pause_after": 0.0,
+   "chunk": 40,
+   "display": "продавать"
+  },
+  {
+   "i": 97,
+   "text": "товар.",
+   "start": 43.01,
+   "snapped": true,
+   "end": 43.26,
+   "pause_after": 0.505,
+   "chunk": 40,
+   "display": "товар"
+  },
+  {
+   "i": 98,
+   "text": "И",
+   "start": 43.765,
+   "snapped": true,
+   "end": 43.844,
+   "pause_after": 0.0,
+   "chunk": 41,
+   "display": "И"
+  },
+  {
+   "i": 99,
+   "text": "пока",
+   "start": 43.844,
+   "snapped": false,
+   "end": 44.124,
+   "pause_after": 0.0,
+   "chunk": 41,
+   "display": "пока"
+  },
+  {
+   "i": 100,
+   "text": "одни",
+   "start": 44.124,
+   "snapped": false,
+   "end": 44.385,
+   "pause_after": 0.0,
+   "chunk": 41,
+   "display": "одни"
+  },
+  {
+   "i": 101,
+   "text": "пытаются",
+   "start": 44.385,
+   "snapped": false,
+   "end": 44.885,
+   "pause_after": 0.0,
+   "chunk": 42,
+   "display": "пытаются"
+  },
+  {
+   "i": 102,
+   "text": "срочно",
+   "start": 44.885,
+   "snapped": false,
+   "end": 45.305,
+   "pause_after": 0.0,
+   "chunk": 42,
+   "display": "срочно"
+  },
+  {
+   "i": 103,
+   "text": "скупить",
+   "start": 45.305,
+   "snapped": false,
+   "end": 45.645,
+   "pause_after": 0.0,
+   "chunk": 43,
+   "display": "скупить"
+  },
+  {
+   "i": 104,
+   "text": "валюту,",
+   "start": 45.645,
+   "snapped": false,
+   "end": 46.215,
+   "pause_after": 0.095,
+   "chunk": 43,
+   "display": "валюту"
+  },
+  {
+   "i": 105,
+   "text": "а",
+   "start": 46.31,
+   "snapped": true,
+   "end": 46.425,
+   "pause_after": 0.0,
+   "chunk": 44,
+   "display": "а"
+  },
+  {
+   "i": 106,
+   "text": "другие",
+   "start": 46.425,
+   "snapped": false,
+   "end": 46.785,
+   "pause_after": 0.0,
+   "chunk": 44,
+   "display": "другие"
+  },
+  {
+   "i": 107,
+   "text": "считают,",
+   "start": 46.785,
+   "snapped": false,
+   "end": 47.286,
+   "pause_after": 0.0,
+   "chunk": 44,
+   "display": "считают"
+  },
+  {
+   "i": 108,
+   "text": "сколько",
+   "start": 47.286,
+   "snapped": false,
+   "end": 47.626,
+   "pause_after": 0.0,
+   "chunk": 45,
+   "display": "сколько"
+  },
+  {
+   "i": 109,
+   "text": "теперь",
+   "start": 47.626,
+   "snapped": false,
+   "end": 47.94,
+   "pause_after": 0.006,
+   "chunk": 45,
+   "display": "теперь"
+  },
+  {
+   "i": 110,
+   "text": "стоит",
+   "start": 47.946,
+   "snapped": false,
+   "end": 48.175,
+   "pause_after": 0.13,
+   "chunk": 45,
+   "display": "стоит"
+  },
+  {
+   "i": 111,
+   "text": "отпуск",
+   "start": 48.305,
+   "snapped": true,
+   "end": 48.706,
+   "pause_after": 0.0,
+   "chunk": 46,
+   "display": "отпуск"
+  },
+  {
+   "i": 112,
+   "text": "за",
+   "start": 48.706,
+   "snapped": false,
+   "end": 48.806,
+   "pause_after": 0.0,
+   "chunk": 46,
+   "display": "за"
+  },
+  {
+   "i": 113,
+   "text": "границей…",
+   "start": 48.806,
+   "snapped": false,
+   "end": 49.815,
+   "pause_after": 0.0,
+   "chunk": 46,
+   "display": "границей…"
+  },
+  {
+   "i": 114,
+   "text": "экономисты",
+   "start": 49.815,
+   "snapped": true,
+   "end": 50.525,
+   "pause_after": 0.022,
+   "chunk": 47,
+   "display": "экономисты"
+  },
+  {
+   "i": 115,
+   "text": "хватаются",
+   "start": 50.547,
+   "snapped": false,
+   "end": 51.195,
+   "pause_after": 0.105,
+   "chunk": 47,
+   "display": "хватаются"
+  },
+  {
+   "i": 116,
+   "text": "за",
+   "start": 51.3,
+   "snapped": true,
+   "end": 51.447,
+   "pause_after": 0.0,
+   "chunk": 48,
+   "display": "за"
+  },
+  {
+   "i": 117,
+   "text": "голову.",
+   "start": 51.447,
+   "snapped": false,
+   "end": 52.167,
+   "pause_after": 0.0,
+   "chunk": 48,
+   "display": "голову"
+  },
+  {
+   "i": 118,
+   "text": "Ведь",
+   "start": 52.167,
+   "snapped": false,
+   "end": 52.347,
+   "pause_after": 0.0,
+   "chunk": 49,
+   "display": "Ведь"
+  },
+  {
+   "i": 119,
+   "text": "уже",
+   "start": 52.347,
+   "snapped": false,
+   "end": 52.547,
+   "pause_after": 0.0,
+   "chunk": 49,
+   "display": "уже"
+  },
+  {
+   "i": 120,
+   "text": "на",
+   "start": 52.547,
+   "snapped": false,
+   "end": 52.687,
+   "pause_after": 0.0,
+   "chunk": 50,
+   "display": "на"
+  },
+  {
+   "i": 121,
+   "text": "третьи",
+   "start": 52.687,
+   "snapped": false,
+   "end": 53.107,
+   "pause_after": 0.0,
+   "chunk": 50,
+   "display": "третьи"
+  },
+  {
+   "i": 122,
+   "text": "сутки",
+   "start": 53.107,
+   "snapped": false,
+   "end": 53.468,
+   "pause_after": 0.0,
+   "chunk": 50,
+   "display": "сутки"
+  },
+  {
+   "i": 123,
+   "text": "выясняется:",
+   "start": 53.468,
+   "snapped": false,
+   "end": 54.12,
+   "pause_after": 0.465,
+   "chunk": 50,
+   "display": "выясняется"
+  },
+  {
+   "i": 124,
+   "text": "такой",
+   "start": 54.585,
+   "snapped": true,
+   "end": 54.87,
+   "pause_after": 0.078,
+   "chunk": 51,
+   "display": "такой"
+  },
+  {
+   "i": 125,
+   "text": "курс",
+   "start": 54.948,
+   "snapped": false,
+   "end": 55.245,
+   "pause_after": 0.145,
+   "chunk": 51,
+   "display": "курс"
+  },
+  {
+   "i": 126,
+   "text": "способен",
+   "start": 55.39,
+   "snapped": true,
+   "end": 55.908,
+   "pause_after": 0.0,
+   "chunk": 52,
+   "display": "способен"
+  },
+  {
+   "i": 127,
+   "text": "обрушить",
+   "start": 55.908,
+   "snapped": false,
+   "end": 56.348,
+   "pause_after": 0.0,
+   "chunk": 52,
+   "display": "обрушить"
+  },
+  {
+   "i": 128,
+   "text": "экономику",
+   "start": 56.348,
+   "snapped": false,
+   "end": 56.909,
+   "pause_after": 0.0,
+   "chunk": 52,
+   "display": "экономику"
+  },
+  {
+   "i": 129,
+   "text": "быстрее",
+   "start": 56.909,
+   "snapped": false,
+   "end": 57.469,
+   "pause_after": 0.0,
+   "chunk": 53,
+   "display": "быстрее"
+  },
+  {
+   "i": 130,
+   "text": "любого",
+   "start": 57.469,
+   "snapped": false,
+   "end": 57.875,
+   "pause_after": 0.115,
+   "chunk": 53,
+   "display": "любого"
+  },
+  {
+   "i": 131,
+   "text": "кризиса.",
+   "start": 57.99,
+   "snapped": true,
+   "end": 58.929,
+   "pause_after": 0.0,
+   "chunk": 53,
+   "display": "кризиса"
+  },
+  {
+   "i": 132,
+   "text": "Продолжение —",
+   "start": 58.929,
+   "snapped": false,
+   "end": 59.685,
+   "pause_after": 0.235,
+   "chunk": 54,
+   "display": "Продолжение —"
+  },
+  {
+   "i": 133,
+   "text": "во",
+   "start": 59.92,
+   "snapped": true,
+   "end": 60.03,
+   "pause_after": 0.0,
+   "chunk": 54,
+   "display": "во"
+  },
+  {
+   "i": 134,
+   "text": "второй",
+   "start": 60.03,
+   "snapped": false,
+   "end": 60.41,
+   "pause_after": 0.0,
+   "chunk": 54,
+   "display": "второй"
+  },
+  {
+   "i": 135,
+   "text": "части.",
+   "start": 60.41,
+   "snapped": false,
+   "end": 60.96,
+   "pause_after": 0.0,
+   "chunk": 54,
+   "display": "части"
+  }
+ ],
+ "chunks": [
+  {
+   "i": 0,
+   "start": 0.095,
+   "end": 0.9,
+   "words": [
+    0,
+    1
+   ],
+   "lines": [
+    [
+     0,
+     1
+    ]
+   ],
+   "text": "Что будет",
+   "scale": 1.0
+  },
+  {
+   "i": 1,
+   "start": 1.07,
+   "end": 1.855,
+   "words": [
+    2,
+    3
+   ],
+   "lines": [
+    [
+     2,
+     3
+    ]
+   ],
+   "text": "если завтра",
+   "scale": 1.0
+  },
+  {
+   "i": 2,
+   "start": 1.965,
+   "end": 2.76,
+   "words": [
+    4,
+    5
+   ],
+   "lines": [
+    [
+     4,
+     5
+    ]
+   ],
+   "text": "один доллар",
+   "scale": 1.0
+  },
+  {
+   "i": 3,
+   "start": 2.945,
+   "end": 3.751,
+   "words": [
+    6,
+    7
+   ],
+   "lines": [
+    [
+     6,
+     7
+    ]
+   ],
+   "text": "станет стоить",
+   "scale": 1.0
+  },
+  {
+   "i": 4,
+   "start": 3.751,
+   "end": 5.412,
+   "words": [
+    8,
+    9,
+    10
+   ],
+   "lines": [
+    [
+     8,
+     9
+    ],
+    [
+     10
+    ]
+   ],
+   "text": "ровно один рубль?",
+   "scale": 1.0
+  },
+  {
+   "i": 5,
+   "start": 5.412,
+   "end": 5.812,
+   "words": [
+    11,
+    12
+   ],
+   "lines": [
+    [
+     11,
+     12
+    ]
+   ],
+   "text": "Не через",
+   "scale": 1.0
+  },
+  {
+   "i": 6,
+   "start": 5.812,
+   "end": 6.872,
+   "words": [
+    13,
+    14
+   ],
+   "lines": [
+    [
+     13,
+     14
+    ]
+   ],
+   "text": "двадцать лет",
+   "scale": 1.0
+  },
+  {
+   "i": 7,
+   "start": 6.872,
+   "end": 7.352,
+   "words": [
+    15,
+    16
+   ],
+   "lines": [
+    [
+     15,
+     16
+    ]
+   ],
+   "text": "Не после",
+   "scale": 1.0
+  },
+  {
+   "i": 8,
+   "start": 7.352,
+   "end": 8.365,
+   "words": [
+    17,
+    18
+   ],
+   "lines": [
+    [
+     17
+    ],
+    [
+     18
+    ]
+   ],
+   "text": "десятилетий реформ",
+   "scale": 1.0
+  },
+  {
+   "i": 9,
+   "start": 8.88,
+   "end": 10.033,
+   "words": [
+    19,
+    20
+   ],
+   "lines": [
+    [
+     19,
+     20
+    ]
+   ],
+   "text": "А внезапно",
+   "scale": 1.0
+  },
+  {
+   "i": 10,
+   "start": 10.033,
+   "end": 11.194,
+   "words": [
+    21,
+    22,
+    23
+   ],
+   "lines": [
+    [
+     21,
+     22,
+     23
+    ]
+   ],
+   "text": "За одну ночь",
+   "scale": 1.0
+  },
+  {
+   "i": 11,
+   "start": 11.194,
+   "end": 12.17,
+   "words": [
+    24,
+    25
+   ],
+   "lines": [
+    [
+     24,
+     25
+    ]
+   ],
+   "text": "Первые часы —",
+   "scale": 1.0
+  },
+  {
+   "i": 12,
+   "start": 12.295,
+   "end": 13.53,
+   "words": [
+    26,
+    27,
+    28
+   ],
+   "lines": [
+    [
+     26,
+     27,
+     28
+    ]
+   ],
+   "text": "шок и эйфория",
+   "scale": 1.0
+  },
+  {
+   "i": 13,
+   "start": 14.01,
+   "end": 14.775,
+   "words": [
+    29,
+    30
+   ],
+   "lines": [
+    [
+     29,
+     30
+    ]
+   ],
+   "text": "Люди открывают",
+   "scale": 0.977
+  },
+  {
+   "i": 14,
+   "start": 14.775,
+   "end": 16.015,
+   "words": [
+    31,
+    32
+   ],
+   "lines": [
+    [
+     31
+    ],
+    [
+     32
+    ]
+   ],
+   "text": "банковские приложения",
+   "scale": 1.0
+  },
+  {
+   "i": 15,
+   "start": 16.015,
+   "end": 16.595,
+   "words": [
+    33,
+    34,
+    35
+   ],
+   "lines": [
+    [
+     33,
+     34,
+     35
+    ]
+   ],
+   "text": "и не верят",
+   "scale": 1.0
+  },
+  {
+   "i": 16,
+   "start": 16.595,
+   "end": 17.31,
+   "words": [
+    36,
+    37
+   ],
+   "lines": [
+    [
+     36,
+     37
+    ]
+   ],
+   "text": "своим глазам",
+   "scale": 1.0
+  },
+  {
+   "i": 17,
+   "start": 17.83,
+   "end": 18.416,
+   "words": [
+    38,
+    39
+   ],
+   "lines": [
+    [
+     38,
+     39
+    ]
+   ],
+   "text": "Зарплата в",
+   "scale": 1.0
+  },
+  {
+   "i": 18,
+   "start": 18.416,
+   "end": 19.696,
+   "words": [
+    40,
+    41,
+    42
+   ],
+   "lines": [
+    [
+     40
+    ],
+    [
+     41,
+     42
+    ]
+   ],
+   "text": "восемьдесят тысяч рублей",
+   "scale": 1.0
+  },
+  {
+   "i": 19,
+   "start": 19.696,
+   "end": 20.61,
+   "words": [
+    43,
+    44,
+    45
+   ],
+   "lines": [
+    [
+     43,
+     44,
+     45
+    ]
+   ],
+   "text": "на экране вдруг",
+   "scale": 1.0
+  },
+  {
+   "i": 20,
+   "start": 20.71,
+   "end": 21.577,
+   "words": [
+    46,
+    47
+   ],
+   "lines": [
+    [
+     46,
+     47
+    ]
+   ],
+   "text": "превращается в",
+   "scale": 1.0
+  },
+  {
+   "i": 21,
+   "start": 21.577,
+   "end": 23.518,
+   "words": [
+    48,
+    49,
+    50
+   ],
+   "lines": [
+    [
+     48
+    ],
+    [
+     49,
+     50
+    ]
+   ],
+   "text": "восемьдесят тысяч долларов",
+   "scale": 1.0
+  },
+  {
+   "i": 22,
+   "start": 23.518,
+   "end": 25.558,
+   "words": [
+    51,
+    52,
+    53
+   ],
+   "lines": [
+    [
+     51
+    ],
+    [
+     52
+    ],
+    [
+     53
+    ]
+   ],
+   "text": "Смартфоны, зарубежные машины",
+   "scale": 1.0
+  },
+  {
+   "i": 23,
+   "start": 25.558,
+   "end": 26.58,
+   "words": [
+    54,
+    55,
+    56
+   ],
+   "lines": [
+    [
+     54,
+     55
+    ],
+    [
+     56
+    ]
+   ],
+   "text": "билеты на самолёт —",
+   "scale": 1.0
+  },
+  {
+   "i": 24,
+   "start": 26.96,
+   "end": 27.615,
+   "words": [
+    57,
+    58
+   ],
+   "lines": [
+    [
+     57,
+     58
+    ]
+   ],
+   "text": "всё кажется",
+   "scale": 1.0
+  },
+  {
+   "i": 25,
+   "start": 27.7,
+   "end": 29.16,
+   "words": [
+    59,
+    60
+   ],
+   "lines": [
+    [
+     59
+    ],
+    [
+     60
+    ]
+   ],
+   "text": "почти бесплатным",
+   "scale": 1.0
+  },
+  {
+   "i": 26,
+   "start": 29.16,
+   "end": 29.76,
+   "words": [
+    61,
+    62
+   ],
+   "lines": [
+    [
+     61,
+     62
+    ]
+   ],
+   "text": "На биржах",
+   "scale": 1.0
+  },
+  {
+   "i": 27,
+   "start": 29.76,
+   "end": 30.56,
+   "words": [
+    63,
+    64,
+    65
+   ],
+   "lines": [
+    [
+     63,
+     64,
+     65
+    ]
+   ],
+   "text": "и в обменниках",
+   "scale": 1.0
+  },
+  {
+   "i": 28,
+   "start": 30.56,
+   "end": 31.26,
+   "words": [
+    66,
+    67,
+    68,
+    69
+   ],
+   "lines": [
+    [
+     66,
+     67,
+     68,
+     69
+    ]
+   ],
+   "text": "в тот же час",
+   "scale": 1.0
+  },
+  {
+   "i": 29,
+   "start": 31.26,
+   "end": 32.741,
+   "words": [
+    70,
+    71
+   ],
+   "lines": [
+    [
+     70
+    ],
+    [
+     71
+    ]
+   ],
+   "text": "начинается паника",
+   "scale": 1.0
+  },
+  {
+   "i": 30,
+   "start": 32.741,
+   "end": 34.161,
+   "words": [
+    72,
+    73
+   ],
+   "lines": [
+    [
+     72
+    ],
+    [
+     73
+    ]
+   ],
+   "text": "Торги останавливают",
+   "scale": 1.0
+  },
+  {
+   "i": 31,
+   "start": 34.161,
+   "end": 35.021,
+   "words": [
+    74,
+    75
+   ],
+   "lines": [
+    [
+     74,
+     75
+    ]
+   ],
+   "text": "Банки вводят",
+   "scale": 1.0
+  },
+  {
+   "i": 32,
+   "start": 35.021,
+   "end": 35.842,
+   "words": [
+    76,
+    77
+   ],
+   "lines": [
+    [
+     76,
+     77
+    ]
+   ],
+   "text": "жёсткие лимиты",
+   "scale": 1.0
+  },
+  {
+   "i": 33,
+   "start": 35.842,
+   "end": 37.18,
+   "words": [
+    78,
+    79,
+    80
+   ],
+   "lines": [
+    [
+     78,
+     79
+    ],
+    [
+     80
+    ]
+   ],
+   "text": "на снятие наличных",
+   "scale": 1.0
+  },
+  {
+   "i": 34,
+   "start": 37.18,
+   "end": 37.715,
+   "words": [
+    81,
+    82
+   ],
+   "lines": [
+    [
+     81,
+     82
+    ]
+   ],
+   "text": "а магазины",
+   "scale": 1.0
+  },
+  {
+   "i": 35,
+   "start": 37.825,
+   "end": 38.943,
+   "words": [
+    83,
+    84
+   ],
+   "lines": [
+    [
+     83
+    ],
+    [
+     84
+    ]
+   ],
+   "text": "экстренно закрываются",
+   "scale": 1.0
+  },
+  {
+   "i": 36,
+   "start": 38.943,
+   "end": 39.67,
+   "words": [
+    85,
+    86
+   ],
+   "lines": [
+    [
+     85,
+     86
+    ]
+   ],
+   "text": "на переоценку",
+   "scale": 1.0
+  },
+  {
+   "i": 37,
+   "start": 39.823,
+   "end": 40.303,
+   "words": [
+    87,
+    88
+   ],
+   "lines": [
+    [
+     87,
+     88
+    ]
+   ],
+   "text": "потому что",
+   "scale": 1.0
+  },
+  {
+   "i": 38,
+   "start": 40.303,
+   "end": 41.25,
+   "words": [
+    89,
+    90,
+    91
+   ],
+   "lines": [
+    [
+     89,
+     90
+    ],
+    [
+     91
+    ]
+   ],
+   "text": "никто не понимает",
+   "scale": 1.0
+  },
+  {
+   "i": 39,
+   "start": 41.385,
+   "end": 42.165,
+   "words": [
+    92,
+    93,
+    94
+   ],
+   "lines": [
+    [
+     92,
+     93,
+     94
+    ]
+   ],
+   "text": "по какой цене",
+   "scale": 1.0
+  },
+  {
+   "i": 40,
+   "start": 42.184,
+   "end": 43.26,
+   "words": [
+    95,
+    96,
+    97
+   ],
+   "lines": [
+    [
+     95
+    ],
+    [
+     96,
+     97
+    ]
+   ],
+   "text": "теперь продавать товар",
+   "scale": 1.0
+  },
+  {
+   "i": 41,
+   "start": 43.765,
+   "end": 44.385,
+   "words": [
+    98,
+    99,
+    100
+   ],
+   "lines": [
+    [
+     98,
+     99,
+     100
+    ]
+   ],
+   "text": "И пока одни",
+   "scale": 1.0
+  },
+  {
+   "i": 42,
+   "start": 44.385,
+   "end": 45.305,
+   "words": [
+    101,
+    102
+   ],
+   "lines": [
+    [
+     101,
+     102
+    ]
+   ],
+   "text": "пытаются срочно",
+   "scale": 0.965
+  },
+  {
+   "i": 43,
+   "start": 45.305,
+   "end": 46.215,
+   "words": [
+    103,
+    104
+   ],
+   "lines": [
+    [
+     103,
+     104
+    ]
+   ],
+   "text": "скупить валюту",
+   "scale": 1.0
+  },
+  {
+   "i": 44,
+   "start": 46.31,
+   "end": 47.286,
+   "words": [
+    105,
+    106,
+    107
+   ],
+   "lines": [
+    [
+     105,
+     106,
+     107
+    ]
+   ],
+   "text": "а другие считают",
+   "scale": 0.986
+  },
+  {
+   "i": 45,
+   "start": 47.286,
+   "end": 48.175,
+   "words": [
+    108,
+    109,
+    110
+   ],
+   "lines": [
+    [
+     108
+    ],
+    [
+     109,
+     110
+    ]
+   ],
+   "text": "сколько теперь стоит",
+   "scale": 1.0
+  },
+  {
+   "i": 46,
+   "start": 48.305,
+   "end": 49.815,
+   "words": [
+    111,
+    112,
+    113
+   ],
+   "lines": [
+    [
+     111,
+     112
+    ],
+    [
+     113
+    ]
+   ],
+   "text": "отпуск за границей…",
+   "scale": 1.0
+  },
+  {
+   "i": 47,
+   "start": 49.815,
+   "end": 51.195,
+   "words": [
+    114,
+    115
+   ],
+   "lines": [
+    [
+     114
+    ],
+    [
+     115
+    ]
+   ],
+   "text": "экономисты хватаются",
+   "scale": 1.0
+  },
+  {
+   "i": 48,
+   "start": 51.3,
+   "end": 52.167,
+   "words": [
+    116,
+    117
+   ],
+   "lines": [
+    [
+     116,
+     117
+    ]
+   ],
+   "text": "за голову",
+   "scale": 1.0
+  },
+  {
+   "i": 49,
+   "start": 52.167,
+   "end": 52.547,
+   "words": [
+    118,
+    119
+   ],
+   "lines": [
+    [
+     118,
+     119
+    ]
+   ],
+   "text": "Ведь уже",
+   "scale": 1.0
+  },
+  {
+   "i": 50,
+   "start": 52.547,
+   "end": 54.12,
+   "words": [
+    120,
+    121,
+    122,
+    123
+   ],
+   "lines": [
+    [
+     120,
+     121,
+     122
+    ],
+    [
+     123
+    ]
+   ],
+   "text": "на третьи сутки выясняется",
+   "scale": 1.0
+  },
+  {
+   "i": 51,
+   "start": 54.585,
+   "end": 55.245,
+   "words": [
+    124,
+    125
+   ],
+   "lines": [
+    [
+     124,
+     125
+    ]
+   ],
+   "text": "такой курс",
+   "scale": 1.0
+  },
+  {
+   "i": 52,
+   "start": 55.39,
+   "end": 56.909,
+   "words": [
+    126,
+    127,
+    128
+   ],
+   "lines": [
+    [
+     126
+    ],
+    [
+     127
+    ],
+    [
+     128
+    ]
+   ],
+   "text": "способен обрушить экономику",
+   "scale": 1.0
+  },
+  {
+   "i": 53,
+   "start": 56.909,
+   "end": 58.929,
+   "words": [
+    129,
+    130,
+    131
+   ],
+   "lines": [
+    [
+     129
+    ],
+    [
+     130,
+     131
+    ]
+   ],
+   "text": "быстрее любого кризиса",
+   "scale": 1.0
+  },
+  {
+   "i": 54,
+   "start": 58.929,
+   "end": 60.96,
+   "words": [
+    132,
+    133,
+    134,
+    135
+   ],
+   "lines": [
+    [
+     132
+    ],
+    [
+     133,
+     134,
+     135
+    ]
+   ],
+   "text": "Продолжение — во второй части",
+   "scale": 1.0
+  }
+ ],
+ "silences": [
+  [
+   0.0,
+   0.095
+  ],
+  [
+   0.16,
+   0.235
+  ],
+  [
+   0.695,
+   0.77
+  ],
+  [
+   0.9,
+   1.07
+  ],
+  [
+   1.855,
+   1.965
+  ],
+  [
+   2.76,
+   2.945
+  ],
+  [
+   2.97,
+   3.055
+  ],
+  [
+   3.335,
+   3.415
+  ],
+  [
+   4.12,
+   4.215
+  ],
+  [
+   4.74,
+   5.42
+  ],
+  [
+   6.14,
+   6.26
+  ],
+  [
+   6.35,
+   6.86
+  ],
+  [
+   6.98,
+   7.06
+  ],
+  [
+   7.84,
+   7.915
+  ],
+  [
+   8.08,
+   8.175
+  ],
+  [
+   8.365,
+   8.88
+  ],
+  [
+   9.345,
+   9.46
+  ],
+  [
+   9.465,
+   10.085
+  ],
+  [
+   10.57,
+   11.23
+  ],
+  [
+   12.17,
+   12.295
+  ],
+  [
+   12.585,
+   12.66
+  ],
+  [
+   12.665,
+   12.84
+  ],
+  [
+   13.105,
+   13.185
+  ],
+  [
+   13.53,
+   14.01
+  ],
+  [
+   15.105,
+   15.185
+  ],
+  [
+   17.31,
+   17.83
+  ],
+  [
+   17.945,
+   18.025
+  ],
+  [
+   18.955,
+   19.065
+  ],
+  [
+   19.855,
+   19.93
+  ],
+  [
+   20.31,
+   20.495
+  ],
+  [
+   20.61,
+   20.71
+  ],
+  [
+   22.13,
+   22.245
+  ],
+  [
+   22.53,
+   22.65
+  ],
+  [
+   22.98,
+   23.525
+  ],
+  [
+   23.73,
+   23.915
+  ],
+  [
+   26.58,
+   26.96
+  ],
+  [
+   27.615,
+   27.7
+  ],
+  [
+   27.875,
+   27.955
+  ],
+  [
+   28.19,
+   28.295
+  ],
+  [
+   28.455,
+   29.135
+  ],
+  [
+   30.49,
+   30.685
+  ],
+  [
+   31.83,
+   31.95
+  ],
+  [
+   32.17,
+   32.775
+  ],
+  [
+   33.695,
+   34.19
+  ],
+  [
+   35.195,
+   35.34
+  ],
+  [
+   36.17,
+   36.245
+  ],
+  [
+   36.82,
+   37.18
+  ],
+  [
+   37.715,
+   37.825
+  ],
+  [
+   39.55,
+   39.64
+  ],
+  [
+   39.67,
+   39.885
+  ],
+  [
+   40.445,
+   40.55
+  ],
+  [
+   41.25,
+   41.385
+  ],
+  [
+   41.57,
+   41.68
+  ],
+  [
+   42.165,
+   42.245
+  ],
+  [
+   42.29,
+   42.37
+  ],
+  [
+   42.875,
+   43.01
+  ],
+  [
+   43.26,
+   43.765
+  ],
+  [
+   45.325,
+   45.4
+  ],
+  [
+   46.215,
+   46.31
+  ],
+  [
+   47.3,
+   47.395
+  ],
+  [
+   47.94,
+   48.035
+  ],
+  [
+   48.175,
+   48.305
+  ],
+  [
+   48.39,
+   48.515
+  ],
+  [
+   48.575,
+   48.735
+  ],
+  [
+   49.4,
+   49.815
+  ],
+  [
+   49.85,
+   49.95
+  ],
+  [
+   50.375,
+   50.455
+  ],
+  [
+   50.525,
+   50.63
+  ],
+  [
+   50.73,
+   50.84
+  ],
+  [
+   51.015,
+   51.135
+  ],
+  [
+   51.195,
+   51.3
+  ],
+  [
+   51.5,
+   52.19
+  ],
+  [
+   53.295,
+   53.385
+  ],
+  [
+   53.97,
+   54.045
+  ],
+  [
+   54.12,
+   54.585
+  ],
+  [
+   54.64,
+   54.755
+  ],
+  [
+   54.87,
+   55.005
+  ],
+  [
+   55.245,
+   55.39
+  ],
+  [
+   55.405,
+   55.485
+  ],
+  [
+   56.725,
+   56.815
+  ],
+  [
+   57.095,
+   57.19
+  ],
+  [
+   57.875,
+   57.99
+  ],
+  [
+   58.14,
+   58.96
+  ],
+  [
+   59.685,
+   59.92
+  ],
+  [
+   60.035,
+   60.115
+  ],
+  [
+   60.6,
+   60.96
+  ]
+ ]
+}

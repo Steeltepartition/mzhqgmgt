@@ -1,0 +1,318 @@
+{
+ "style": "Flat Noir Grain",
+ "count": 39,
+ "sprites": [
+  {
+   "name": "d1-alarm",
+   "png": "png/d1-alarm.png",
+   "svg": "svg/d1-alarm.svg",
+   "width": 100,
+   "height": 100,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-calculator",
+   "png": "png/d1-calculator.png",
+   "svg": "svg/d1-calculator.svg",
+   "width": 270,
+   "height": 360,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-calendar-20-years",
+   "png": "png/d1-calendar-20-years.png",
+   "svg": "svg/d1-calendar-20-years.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-calendar-day-1",
+   "png": "png/d1-calendar-day-1.png",
+   "svg": "svg/d1-calendar-day-1.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-calendar-day-2",
+   "png": "png/d1-calendar-day-2.png",
+   "svg": "svg/d1-calendar-day-2.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-calendar-day-3",
+   "png": "png/d1-calendar-day-3.png",
+   "svg": "svg/d1-calendar-day-3.svg",
+   "width": 230,
+   "height": 270,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-car",
+   "png": "png/d1-car.png",
+   "svg": "svg/d1-car.svg",
+   "width": 640,
+   "height": 240,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-cart",
+   "png": "png/d1-cart.png",
+   "svg": "svg/d1-cart.svg",
+   "width": 460,
+   "height": 420,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-cash-machine",
+   "png": "png/d1-cash-machine.png",
+   "svg": "svg/d1-cash-machine.svg",
+   "width": 510,
+   "height": 920,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-coin-dollar",
+   "png": "png/d1-coin-dollar.png",
+   "svg": "svg/d1-coin-dollar.svg",
+   "width": 140,
+   "height": 140,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-coin-rouble",
+   "png": "png/d1-coin-rouble.png",
+   "svg": "svg/d1-coin-rouble.svg",
+   "width": 140,
+   "height": 140,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-coin-stack",
+   "png": "png/d1-coin-stack.png",
+   "svg": "svg/d1-coin-stack.svg",
+   "width": 124,
+   "height": 150,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-domino-bank",
+   "png": "png/d1-domino-bank.png",
+   "svg": "svg/d1-domino-bank.svg",
+   "width": 130,
+   "height": 290,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-domino-factory",
+   "png": "png/d1-domino-factory.png",
+   "svg": "svg/d1-domino-factory.svg",
+   "width": 130,
+   "height": 290,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-domino-home",
+   "png": "png/d1-domino-home.png",
+   "svg": "svg/d1-domino-home.svg",
+   "width": 130,
+   "height": 290,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-domino-jobs",
+   "png": "png/d1-domino-jobs.png",
+   "svg": "svg/d1-domino-jobs.svg",
+   "width": 130,
+   "height": 290,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-domino-shop",
+   "png": "png/d1-domino-shop.png",
+   "svg": "svg/d1-domino-shop.svg",
+   "width": 130,
+   "height": 290,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-economist",
+   "png": "png/d1-economist.png",
+   "svg": "svg/d1-economist.svg",
+   "width": 440,
+   "height": 920,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-exchange-kiosk",
+   "png": "png/d1-exchange-kiosk.png",
+   "svg": "svg/d1-exchange-kiosk.svg",
+   "width": 680,
+   "height": 930,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-note-dollar",
+   "png": "png/d1-note-dollar.png",
+   "svg": "svg/d1-note-dollar.svg",
+   "width": 260,
+   "height": 140,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-note-rouble",
+   "png": "png/d1-note-rouble.png",
+   "svg": "svg/d1-note-rouble.svg",
+   "width": 260,
+   "height": 140,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-palm-island",
+   "png": "png/d1-palm-island.png",
+   "svg": "svg/d1-palm-island.svg",
+   "width": 256,
+   "height": 226,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-pause",
+   "png": "png/d1-pause.png",
+   "svg": "svg/d1-pause.svg",
+   "width": 240,
+   "height": 240,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-phone-salary-dollars",
+   "png": "png/d1-phone-salary-dollars.png",
+   "svg": "svg/d1-phone-salary-dollars.svg",
+   "width": 760,
+   "height": 1380,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-phone-salary-roubles",
+   "png": "png/d1-phone-salary-roubles.png",
+   "svg": "svg/d1-phone-salary-roubles.svg",
+   "width": 760,
+   "height": 1380,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-plane",
+   "png": "png/d1-plane.png",
+   "svg": "svg/d1-plane.svg",
+   "width": 570,
+   "height": 230,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-product-box",
+   "png": "png/d1-product-box.png",
+   "svg": "svg/d1-product-box.svg",
+   "width": 160,
+   "height": 180,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-rate-board-after",
+   "png": "png/d1-rate-board-after.png",
+   "svg": "svg/d1-rate-board-after.svg",
+   "width": 590,
+   "height": 290,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-rate-board-before",
+   "png": "png/d1-rate-board-before.png",
+   "svg": "svg/d1-rate-board-before.svg",
+   "width": 590,
+   "height": 470,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-sheet-reform",
+   "png": "png/d1-sheet-reform.png",
+   "svg": "svg/d1-sheet-reform.svg",
+   "width": 270,
+   "height": 340,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-shop-open",
+   "png": "png/d1-shop-open.png",
+   "svg": "svg/d1-shop-open.svg",
+   "width": 900,
+   "height": 830,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-shop-shut",
+   "png": "png/d1-shop-shut.png",
+   "svg": "svg/d1-shop-shut.svg",
+   "width": 900,
+   "height": 830,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-smartphone",
+   "png": "png/d1-smartphone.png",
+   "svg": "svg/d1-smartphone.svg",
+   "width": 220,
+   "height": 410,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-tag-price",
+   "png": "png/d1-tag-price.png",
+   "svg": "svg/d1-tag-price.svg",
+   "width": 300,
+   "height": 100,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-tag-sale",
+   "png": "png/d1-tag-sale.png",
+   "svg": "svg/d1-tag-sale.svg",
+   "width": 210,
+   "height": 100,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-ticket",
+   "png": "png/d1-ticket.png",
+   "svg": "svg/d1-ticket.svg",
+   "width": 400,
+   "height": 180,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-till",
+   "png": "png/d1-till.png",
+   "svg": "svg/d1-till.svg",
+   "width": 290,
+   "height": 290,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-trading-halted",
+   "png": "png/d1-trading-halted.png",
+   "svg": "svg/d1-trading-halted.svg",
+   "width": 850,
+   "height": 650,
+   "pngScale": 2
+  },
+  {
+   "name": "d1-trading-screen",
+   "png": "png/d1-trading-screen.png",
+   "svg": "svg/d1-trading-screen.svg",
+   "width": 850,
+   "height": 650,
+   "pngScale": 2
+  }
+ ]
+}
